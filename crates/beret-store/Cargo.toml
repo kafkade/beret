@@ -1,0 +1,15 @@
+[package]
+name = "beret-store"
+description = "beret's saved data, encrypted at rest through kafkade-core. Never opens without a key."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+# Dependencies (kafkade-store, SQLCipher) arrive with the store itself (tasks T080–T081).
+[dependencies]
+
+[lints]
+workspace = true

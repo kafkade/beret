@@ -1,0 +1,16 @@
+{
+  "role": "AXWindow",
+  "pid": 100,
+  "bundleID": "com.apple.MenuBarAgent",
+  "frame": [[0, 0], [1728, 33]],
+  "children": [
+    {
+      "role": "AXGroup", "pid": 100, "bundleID": "com.apple.MenuBarAgent",
+      "frame": [[1300, 0], [26, 33]],
+      "children": [
+        { "role": "AXRemoteStatusView", "pid": 300, "bundleID": "com.kafkade.beret",
+          "frame": [[1300, 4], [26, 24]], "children": [] }
+      ]
+    }
+  ]
+}

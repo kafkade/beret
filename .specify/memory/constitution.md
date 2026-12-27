@@ -66,7 +66,7 @@ policy in `AGENTS.md`.
 - Architecture boundaries
 - Spec-Driven Workflow
 - Specs and releases
-- Git policy
+- Git Policy
 - Pull requests and changelog
 - CI and branch protection
 - ADRs

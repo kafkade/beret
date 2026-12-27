@@ -48,6 +48,9 @@ notarised, with Sparkle updates), not through the Mac App Store.
 | [PRODUCT.md](PRODUCT.md) | Users, purpose, positioning, principles |
 | [docs/concept.md](docs/concept.md) | Decisions, market, how it works on macOS 27, roadmap, architecture |
 | [docs/spike-report.md](docs/spike-report.md) | Phase 0 feasibility results on macOS 27.3 |
+| [docs/roadmap.md](docs/roadmap.md) | The alpha's issues in order, and what comes after |
+| [docs/adr/](docs/adr/) | Architecture decisions |
+| [docs/ci-self-hosted-mac.md](docs/ci-self-hosted-mac.md) | CI's Apple job on the maintainer's Mac |
 | [specs/](specs/) | Spec Kit features, starting with v1 |
 | [brand/brand-guidelines.md](brand/brand-guidelines.md) | The mark, colour, and assets |
 | [AGENTS.md](AGENTS.md) | How AI agents work in this repository |

@@ -1,0 +1,17 @@
+// Shared build settings for beret's Apple targets (ADR 0003).
+//
+// Put your own settings in the ignored Local.xcconfig next to this file:
+//   DEVELOPMENT_TEAM = <your team ID>
+// A stable signing identity keeps the Accessibility grant across rebuilds. Builds
+// that leave the Mac are signed with Developer ID and notarised.
+
+MACOSX_DEPLOYMENT_TARGET = 27.0
+ARCHS = arm64
+SWIFT_VERSION = 6.0
+SWIFT_STRICT_CONCURRENCY = complete
+ENABLE_HARDENED_RUNTIME = YES
+ENABLE_APP_SANDBOX = NO
+CODE_SIGN_STYLE = Automatic
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"

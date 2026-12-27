@@ -33,7 +33,16 @@ even where their licence would allow it.
 ```sh
 npm ci --ignore-scripts --no-fund --no-audit
 npm run lint:markdown
+bash scripts/check-rust.sh
+bash scripts/build-beretkit.sh
+bash scripts/test-beretkit.sh
+xcodegen --spec apple/project.yml
+xcodebuild test -project apple/beret.xcodeproj -scheme beret -destination 'platform=macOS'
 ```
+
+The Rust checks run on any host with rustup, which installs the toolchain pinned in
+`rust-toolchain.toml`. Everything else needs Apple silicon macOS 27 with Xcode 27 and
+XcodeGen. Put your team id in the ignored `apple/Config/Local.xcconfig`.
 
 ## Security
 
