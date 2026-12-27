@@ -1,6 +1,6 @@
 # 0001: The macOS 27 menu bar mechanism
 
-**Status**: Proposed (2026-12-26). Issue [#7](https://github.com/kafkade/beret/issues/7).
+**Status**: Accepted (2026-12-27; proposed 2026-12-26). Issue [#7](https://github.com/kafkade/beret/issues/7).
 
 ## Context
 

@@ -72,9 +72,9 @@ must-pass tests (P0-1 to P0-8, [spike report](spike-report.md))
    Planning starts only after this.
 2. ✓ [#6](https://github.com/kafkade/beret/issues/6) CI: markdown lint and the `CI Pass`
    aggregate job, then the gate in github-infra.
-3. [#7](https://github.com/kafkade/beret/issues/7) ADR: the macOS 27 menu bar mechanism
+3. ✓ [#7](https://github.com/kafkade/beret/issues/7) ADR: the macOS 27 menu bar mechanism
    (`ItemController`).
-4. [#8](https://github.com/kafkade/beret/issues/8) ADR: the Rust core boundary and crate
+4. ✓ [#8](https://github.com/kafkade/beret/issues/8) ADR: the Rust core boundary and crate
    layout.
 5. [#9](https://github.com/kafkade/beret/issues/9) Xcode project: a signed menu bar
    agent and Accessibility onboarding.

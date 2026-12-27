@@ -18,4 +18,16 @@ All notable changes to this project are documented here. The format follows
 - The panel, in development: beret asks for Accessibility (never Screen Recording) and
   opens a panel beneath the notch, from a shortcut or its own icon, listing every menu
   bar icon that's out of reach; choosing one opens its menu without moving the pointer.
-  Nothing is hidden or moved yet.
+  Nothing is hidden or moved yet. Development builds ask for the shortcut on every
+  launch until kafkade-core's encrypted storage exists.
+- The panel's look: Hidden and Overflowed sections, the selected icon in velvet, an
+  ember dot on icons behind the notch, and its keys along the bottom.
+
+### Fixed
+
+- beret recovers as soon as the menu bar can be read again, instead of waiting until
+  its "can't read this menu bar" notice is dismissed; the notice now appears only if
+  the problem persists, and closes itself on recovery.
+- beret no longer falls back to showing everything when macOS shows the location arrow
+  next to Control Center, or when it checks the bar at launch before macOS lists
+  beret's own icon.

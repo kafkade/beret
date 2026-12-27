@@ -424,6 +424,33 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
   adding to kafkade-core's roadmap and names policy as an adopting app.
 - **Status**: Decided 2026-12-26 (maintainer): A. Build on kafkade-store with test data only; the alpha waits for kafkade-core's encrypted storage, and beret joins kafkade-core's adopting apps.
 
+### D5: A bar that briefly can't be read while it changes
+
+- **Context**: while an app adds or removes an item, MenuBarAgent's tree briefly fails
+  the shape check (an element with an empty role; 3 times in 10 s on 27.3,
+  2026-12-27). Today beret releases the divider, checks again after 1 s and recovers.
+  With nothing hidden that's invisible; once beret hides, every such change would
+  flash the hidden icons back for about a second. Quit, crash, lost permission and a
+  missing observer stay outside this decision: they always release at once.
+- **Options**: A: keep releasing on every failed read (safest; hidden icons flash back
+  on each change). B: hold for up to 1 s: on a failed read while `ready` and not
+  applying, freeze the divider at its last length, read again on the next change
+  notification or after 1 s, and release if that read fails too. C: B, but hold only
+  for the signature seen mid-change (the only fault is an element with an empty role;
+  the rest of the tree parses and beret's item and divider are where they were); any
+  other failure releases at once. D: parse tolerantly, skipping empty-role elements
+  as if they weren't there (no hold, but the self-check accepts a partly unknown
+  tree).
+- **Trade-offs**: B and C can leave the divider at a stale length for up to 1 s, so a
+  removed item can briefly push one shown icon into the overflow, or a new one stay
+  hidden; nothing is lost and the next good read corrects it. C ties the hold to a
+  27.3 quirk, so it lives in `ItemController` and is re-measured on each release. D
+  weakens the self-check that guards constraint 1.
+- **Recommendation**: C. It removes the flash for the one failure seen, keeps
+  "release when in doubt" for everything else, and bounds the doubt to 1 s.
+- **Status**: Decided 2026-12-27 (maintainer): C. Hold for up to 1 s only for the
+  mid-change signature; any other failure releases at once (T049, #20).
+
 ## Approval
 
 <!--
@@ -436,3 +463,4 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
 | Date | Gate | Decision |
 | --- | --- | --- |
 | 2026-12-26 | Spec | Accepted by the maintainer, with D1–D4 as recommended |
+| 2026-12-27 | Decision | D5 decided by the maintainer: C, as recommended |
