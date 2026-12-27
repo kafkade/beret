@@ -46,6 +46,35 @@ import Testing
         }
     }
 
+    @Test func anIndicatorBesideAnAppleModuleIsNotAnItem() throws {
+        // macOS 27.3 draws the location arrow inside Control Center's hosting view.
+        var window = try FixtureAXTreeSource(named: "overflowed-bar").readAgentWindow()
+        let index = try #require(window.children.firstIndex { $0.children.first?.subrole == "AXHostingView" })
+        let before = try BarParser.parse(window, beretBundleID: beret)
+        window.children[index].children[0].children.insert(
+            AXNode(
+                role: "AXImage", identifier: "location.fill", pid: 100, bundleID: "com.apple.MenuBarAgent",
+                frame: CGRect(x: 1590, y: 8, width: 10, height: 16)),
+            at: 0)
+        let scan = try BarParser.parse(window, beretBundleID: beret)
+        #expect(scan.items == before.items.map { item in
+            var item = item
+            if item.path.count == 3 && item.path[0] == index { item.path[2] = 1 }
+            return item
+        })
+        #expect(scan.systemElements == before.systemElements + 1)
+    }
+
+    @Test func aHostingViewWithTwoItemsFailsTheSelfCheck() throws {
+        var window = try FixtureAXTreeSource(named: "overflowed-bar").readAgentWindow()
+        let index = try #require(window.children.firstIndex { $0.children.first?.subrole == "AXHostingView" })
+        let hosting = window.children[index].children[0]
+        window.children[index].children[0].children.append(hosting.children[0])
+        #expect(throws: SelfCheckFailure.unexpectedElement(role: "AXHostingView")) {
+            try BarParser.parse(window, beretBundleID: beret)
+        }
+    }
+
     @Test func beretsDividerMustBeLeftOfItsItem() throws {
         var window = try FixtureAXTreeSource(named: "overflowed-bar").readAgentWindow()
         let divider = AXNode(

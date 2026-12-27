@@ -93,9 +93,14 @@ enum BarParser {
                 var element = child.children[0]
                 var path = [index, 0]
                 if element.role == "AXGroup", element.subrole == "AXHostingView" {
-                    guard element.children.count == 1 else { throw .unexpectedElement(role: "AXHostingView") }
-                    element = element.children[0]
-                    path.append(0)
+                    // One item, plus the indicators macOS draws beside it (the location
+                    // arrow next to Control Center, `AXImage` "location.fill" on 27.3).
+                    let indicators = element.children.filter { $0.role == "AXImage" }
+                    let others = element.children.indices.filter { element.children[$0].role != "AXImage" }
+                    guard others.count == 1 else { throw .unexpectedElement(role: "AXHostingView") }
+                    systemElements += indicators.count
+                    path.append(others[0])
+                    element = element.children[others[0]]
                 }
                 guard itemRoles.contains(element.role) else {
                     throw .unexpectedElement(role: element.role)

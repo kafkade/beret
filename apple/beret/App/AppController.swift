@@ -19,6 +19,7 @@ final class AppController {
     private let model: MenuBarModel
     private let panel: PanelController
     private let startup = StartupWindows()
+    private let notices = StartupWindows()
     private let settingsWindow = SettingsWindow()
     private var session: Int?
     private var watcher: BarWatcher?
@@ -30,6 +31,8 @@ final class AppController {
     /// A read failed while the bar was changing: one recovery self-check is pending, and
     /// the notice waits for its result.
     private var recovering = false
+    /// Ties each scheduled retry to the failure that scheduled it.
+    private var recoveryToken = 0
     /// This session has been ready at least once (so a failed read is likely transient).
     private var wasReady = false
     /// Refusals since macOS last reported a trust change; stops a restart loop. Only a
@@ -113,8 +116,9 @@ final class AppController {
     }
 
     private enum Read {
-        /// Valid only while the observer attachment it was queued for is current.
-        case selfCheck(attachment: Int)
+        /// Valid only while the observer attachment it was queued for is current. A retry
+        /// is the one recovery check after a failed read; only its result shows the notice.
+        case selfCheck(attachment: Int, retry: Bool = false)
         case refresh
     }
 
@@ -131,8 +135,13 @@ final class AppController {
             await previous?.value
             guard self?.session == current, !Task.isCancelled else { return }
             switch kind {
-            case .selfCheck(let attachment):
-                guard self?.attached(attachment) == true else { return }
+            case .selfCheck(let attachment, let retry):
+                guard self?.attached(attachment) == true else {
+                    // The observer changed since the retry was asked for; its own
+                    // attachment runs a fresh check. Don't leave the retry pending.
+                    if retry { self?.recovering = false }
+                    return
+                }
                 await model.start()
                 guard self?.session == current else { return }
                 // The observer went away during the check: never ready without one.
@@ -144,7 +153,11 @@ final class AppController {
                 await model.refresh()
             }
             guard self?.session == current else { return }
-            self?.afterRead()
+            if case .selfCheck(_, retry: true) = kind {
+                self?.afterRead(retry: true)
+            } else {
+                self?.afterRead()
+            }
         }
         readChain = task
         await task.value
@@ -200,21 +213,33 @@ final class AppController {
         enterSafeMode(.watcherUnavailable)
     }
 
-    private func afterRead() {
+    private func afterRead(retry: Bool = false) {
         switch model.phase {
         case .ready:
             wasReady = true
+            notices.close()
             setUpHotkeyIfNeeded()
-        case .safeMode(.selfCheckFailed) where !recovering && wasReady:
-            // A read failed after beret had been ready: often the bar was mid-change.
-            // Show everything now, check once more shortly; say so only if it persists.
+        case .safeMode(.selfCheckFailed(let failure)) where !recovering && (wasReady || failure == .beretItemMissing):
+            // A read failed after beret had been ready (often the bar was mid-change), or
+            // at launch before macOS listed beret's own item. Show everything now, check
+            // once more shortly; say so only if it persists.
             releaseForSafeMode()
             recovering = true
+            recoveryToken += 1
             let current = session
+            let token = recoveryToken
             DispatchQueue.main.asyncAfter(deadline: .now() + 1) { [weak self] in
-                guard let self, session == current, let attachment = watcher?.attachment else { return }
-                Task { await self.read(.selfCheck(attachment: attachment)) }
+                guard let self, session == current, recovering, recoveryToken == token else { return }
+                guard let attachment = watcher?.attachment else {
+                    recovering = false
+                    return
+                }
+                Task { await self.read(.selfCheck(attachment: attachment, retry: true)) }
             }
+        case .safeMode(.selfCheckFailed) where recovering && !retry:
+            // A change-driven check failed while the retry is pending: the bar is still
+            // changing. Stay released and let the retry decide.
+            releaseForSafeMode()
         case .safeMode:
             enterSafeMode(nil)
         default:
@@ -264,16 +289,6 @@ final class AppController {
     private func showSafeModeNoticeOnce() {
         guard !safeModeNoticeShown else { return }
         safeModeNoticeShown = true
-        NSApp.activate()
-        let alert = NSAlert()
-        alert.messageText = "beret can't read this version of the menu bar yet"
-        alert.informativeText = "So it's showing every icon and changing nothing. An update will fix it."
-        alert.addButton(withTitle: "OK")
-        alert.addButton(withTitle: "Report It…")
-        if alert.runModal() == .alertSecondButtonReturn,
-            let url = URL(string: "https://github.com/kafkade/beret/issues/new?template=bug.yml")
-        {
-            NSWorkspace.shared.open(url)
-        }
+        notices.showSafeModeNotice()
     }
 }

@@ -32,7 +32,7 @@ struct AccessibilityOnboardingView: View {
     }
 }
 
-/// Small windows beret shows at the start: onboarding and the hotkey setup.
+/// Small windows beret shows: onboarding, the hotkey setup and the safe-mode notice.
 @MainActor
 final class StartupWindows {
     private var window: NSWindow?
@@ -51,6 +51,19 @@ final class StartupWindows {
                 self?.close()
                 done(combo)
             })
+    }
+
+    func showSafeModeNotice() {
+        show(
+            title: "beret",
+            content: SafeModeNoticeView(
+                report: { [weak self] in
+                    self?.close()
+                    if let url = URL(string: "https://github.com/kafkade/beret/issues/new?template=bug.yml") {
+                        NSWorkspace.shared.open(url)
+                    }
+                },
+                dismiss: { [weak self] in self?.close() }))
     }
 
     func close() {

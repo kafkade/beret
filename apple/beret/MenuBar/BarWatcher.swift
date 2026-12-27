@@ -141,7 +141,7 @@ final class BarWatcher {
                     guard generation == self.setupGeneration else { return }
                     switch result {
                     case .success(let box):
-                        CFRunLoopAddSource(CFRunLoopGetMain(), AXObserverGetRunLoopSource(box.observer), .defaultMode)
+                        CFRunLoopAddSource(CFRunLoopGetMain(), AXObserverGetRunLoopSource(box.observer), .commonModes)
                         self.observer = box
                         self.attachment += 1
                         self.onAttached?()
@@ -200,7 +200,7 @@ final class BarWatcher {
     private func removeObserver() {
         guard let observer else { return }
         attachment += 1
-        CFRunLoopRemoveSource(CFRunLoopGetMain(), AXObserverGetRunLoopSource(observer.observer), .defaultMode)
+        CFRunLoopRemoveSource(CFRunLoopGetMain(), AXObserverGetRunLoopSource(observer.observer), .commonModes)
         self.observer = nil
     }
 }

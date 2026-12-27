@@ -195,12 +195,12 @@ implementation.
 | FR-006 | `cargo test -p beret-core identity` (proptest); Q3 relaunch of the multi-item test app | Pending | |
 | FR-007 | Fixture test of coalescing; Q2: a test item added and removed shows within 1 s (signpost) | Pending | |
 | FR-008 | Q2 (built-in) and Q5 (external) panel positions | Pending | |
-| FR-009 | Q2: hidden and overflowed test items listed and marked | Pending | |
-| FR-010 | Q2: a multi-item app's entries distinguishable | Pending | |
-| FR-011 | Q2 with `beret-diagnostics pointer-trace`: zero movement | Pending | |
-| FR-012 | Q2 with the opt-in off and on | Pending | |
-| FR-013 | Q2 keyboard only, and with VoiceOver | Pending | |
-| FR-014 | Q2: hotkey changed in Settings and used; beret's item opens the panel | Pending | |
+| FR-009 | Q2: hidden and overflowed test items listed and marked | Partial | 2026-12-27, macOS 27.3, test items only: overflowed test items listed under Overflowed with the ember dot; nothing is hidden before US2, so Hidden is untested |
+| FR-010 | Q2: a multi-item app's entries distinguishable | Pass | 2026-12-27, macOS 27.3, test items only: one app's six items read T1–T6; repeated titles get their position, e.g. "T1 (6)" |
+| FR-011 | Q2 with `beret-diagnostics pointer-trace`: zero movement | Pass (keyboard) | 2026-12-27, macOS 27.3, test items only: `beret-diagnostics pointer-trace` logged 0 moves across the 32 timed keyboard activations; mouse activation not run |
+| FR-012 | Q2 with the opt-in off and on | Partial | 2026-12-27, macOS 27.3, test items only: ⌥Return with the opt-in off shows the opt-in note and opens nothing; opt-in on waits for simulated clicks |
+| FR-013 | Q2 keyboard only, and with VoiceOver | Partial | 2026-12-27, macOS 27.3, test items only: ↑↓, Return, Esc and ⌥Return driven through System Events; each row exposes its label ("beret test items, T3, overflowed"), AXPress and "Show secondary menu"; the live VoiceOver walkthrough needs the maintainer |
+| FR-014 | Q2: hotkey changed in Settings and used; beret's item opens the panel | Partial | 2026-12-27, macOS 27.3, test items only: ⌃⌘B confirmed at setup opens and closes the panel, TextEdit stays active and gets the next typing; changing it in Settings not rerun |
 | FR-015 | Q3: drag between and within sections; `cargo test -p beret-core planner` | Pending | |
 | FR-016 | Q3: Clock and Control Center marked fixed with the link | Pending | |
 | FR-017 | `cargo test -p beret-core fit`; Q3 fit warning | Pending | |
@@ -219,8 +219,8 @@ implementation.
 | FR-030 | Q5 idle hour with `top` and `powermetrics`; no repeating timers in code review | Pending | |
 | FR-031 | `cargo test -p beret-store` (refuses to open without a key; the file is unreadable without it); `strings` on the database shows no bundle ids | Blocked: the app path needs kafkade-core's keychain package | |
 | FR-032 | Schema review; `beret-store` test that only identities, order and sections are stored | Pending | |
-| SC-001 | Q2 over every reachable test item | Pending | |
-| SC-002 | Q2 signposts over 20 runs, median and worst | Pending | |
+| SC-001 | Q2 over every reachable test item | Partial | 2026-12-27, macOS 27.3, test items only: every reachable test item (5 menus, 1 popover) opened from the panel; mouse not run |
+| SC-002 | Q2 signposts over 20 runs, median and worst | Pass | 2026-12-27, macOS 27.3, test items only, 20 runs: `panel.open` median 8 ms, worst 12 ms (hotkey handler to window shown); choice to menu open median 112 ms, worst 158 ms (beret's `Item chosen` to the test app's `menu opened`, one log stream) |
 | SC-003 | Q5 idle hour; typing and scrolling baseline in #27 | Pending | |
 | SC-004 | A day of use with pointer-trace logging: zero beret-caused moves outside applies | Pending | |
 | SC-005 | Q4 table, every fault, three runs each | Pending | |
@@ -249,6 +249,29 @@ implementation.
   across reads on the live bar), not on a re-derived position. Recorded in
   contracts/item-controller.md. Reviewed by GPT-6.2 Sol (plan, then six implementation
   rounds) until no blocking issues remained.
+
+- **Proposed 2026-12-27 (T043), awaiting the maintainer: an indicator inside an Apple
+  module's hosting view.** While an app uses Location Services, macOS 27.3 draws the
+  location arrow inside Control Center's `AXHostingView`, next to its `AXMenuBarItem`,
+  as an `AXImage` with identifier `location.fill`. The parser required exactly one child
+  there, so beret fell into safe mode whenever the arrow appeared (twice in one hour of
+  T043, each time for seconds; captured live with a throwaway AX watcher). Proposal:
+  accept `AXImage` children beside the one item, count them as system elements, and
+  keep refusing any other extra child. Implemented in `BarParser` with two fixture tests
+  so T043 could continue; drop it before committing if not approved. ADR 0001's
+  self-check list is updated once approved.
+- **Fixed 2026-12-27 (T043): recovery after a failed read.** Live runs found that the
+  safe-mode notice was a modal `NSAlert` shown inside the read chain, so no read (not
+  the 1 s retry, not change-driven checks) ran until someone dismissed it; that a
+  change-driven check failing during the retry window showed the notice at once; and
+  that the AX observer only fired in the default run-loop mode. Now: the notice is a
+  plain window that closes on recovery; only the retry's failure shows it; a retry that
+  can't run clears the pending state; the observer is added in the common modes; and a
+  launch-time `beretItemMissing` (macOS hadn't listed beret's item yet, seen twice) gets
+  the same single retry before the notice. Verified live with `BERET_SELFCHECK_FAULT=1`
+  (notice shown once as a window; a bar change still triggers a check) and on a real
+  launch (`beretItemMissing`, then passed 1.1 s later, no notice). Reviewed twice by the
+  code-review agent.
 
 ## Approval
 
