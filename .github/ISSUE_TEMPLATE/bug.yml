@@ -1,0 +1,36 @@
+name: Bug report
+description: Something doesn't work, or beret left the menu bar broken.
+labels: [bug, triage]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: broken-bar
+    attributes:
+      label: Is your menu bar broken right now?
+      description: An icon you can't reach, icons that didn't come back after quitting beret, or a key or mouse button stuck.
+      options: ["No", "Yes, and quitting beret didn't fix it"]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: macOS version and build, and beret build
+      placeholder: macOS 27.3 (26C62), beret 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Displays
+      description: Built-in notched display, external displays, menu bar auto-hide, full-screen apps.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Please don't paste a full list or screenshot of your menu bar; name only the apps involved.

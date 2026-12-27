@@ -1,0 +1,1896 @@
+symbol
+MBCampoTakeoverClientController.createTakeoverAssertion(display:)
+MBCampoTakeoverClientController.invalidate()
+MBCampoTakeoverClientController.activate()
+MBCampoTakeoverClientController.delegate.modify
+MBCampoTakeoverClientController.delegate.getter
+property descriptor for MBCampoTakeoverClientController.delegate
+MBCampoTakeoverClientController.delegate.setter
+MBCampoTakeoverClientController.__allocating_init()
+dispatch thunk of MBCampoTakeoverClientController.__allocating_init()
+method descriptor for MBCampoTakeoverClientController.__allocating_init()
+MBCampoTakeoverClientController.init()
+type metadata accessor for MBCampoTakeoverClientController
+metaclass for MBCampoTakeoverClientController
+nominal type descriptor for MBCampoTakeoverClientController
+class metadata base offset for MBCampoTakeoverClientController
+method lookup function for MBCampoTakeoverClientController
+type metadata for MBCampoTakeoverClientController
+MBCampoTakeoverClientController.__deallocating_deinit
+MBCampoTakeoverClientController.deinit
+MBCampoTakeoverClientProperties.contentFrame.modify
+MBCampoTakeoverClientProperties.contentFrame.getter
+property descriptor for MBCampoTakeoverClientProperties.contentFrame
+MBCampoTakeoverClientProperties.contentFrame.setter
+MBCampoTakeoverClientProperties.init(presentationState:contentFrame:contentFrameSpring:)
+MBCampoTakeoverClientProperties.presentationState.modify
+MBCampoTakeoverClientProperties.presentationState.getter
+property descriptor for MBCampoTakeoverClientProperties.presentationState
+MBCampoTakeoverClientProperties.presentationState.setter
+MBCampoTakeoverClientProperties.contentFrameSpring.modify
+MBCampoTakeoverClientProperties.contentFrameSpring.getter
+property descriptor for MBCampoTakeoverClientProperties.contentFrameSpring
+MBCampoTakeoverClientProperties.contentFrameSpring.setter
+static MBCampoTakeoverClientProperties.== infix(_:_:)
+type metadata accessor for MBCampoTakeoverClientProperties
+nominal type descriptor for MBCampoTakeoverClientProperties
+type metadata for MBCampoTakeoverClientProperties
+protocol conformance descriptor for MBCampoTakeoverClientProperties
+enum case for MBCampoTakeoverClientPresentationState.dismissing(_:)
+enum case for MBCampoTakeoverClientPresentationState.presenting(_:)
+static MBCampoTakeoverClientPresentationState.allCases.getter
+property descriptor for static MBCampoTakeoverClientPresentationState.allCases
+MBCampoTakeoverClientPresentationState.init(rawValue:)
+MBCampoTakeoverClientPresentationState.rawValue.getter
+property descriptor for MBCampoTakeoverClientPresentationState.rawValue
+enum case for MBCampoTakeoverClientPresentationState.dismissed(_:)
+enum case for MBCampoTakeoverClientPresentationState.presented(_:)
+type metadata accessor for MBCampoTakeoverClientPresentationState
+nominal type descriptor for MBCampoTakeoverClientPresentationState
+type metadata for MBCampoTakeoverClientPresentationState
+protocol conformance descriptor for MBCampoTakeoverClientPresentationState
+protocol conformance descriptor for MBCampoTakeoverClientPresentationState
+protocol conformance descriptor for MBCampoTakeoverClientPresentationState
+protocol conformance descriptor for MBCampoTakeoverClientPresentationState
+protocol conformance descriptor for MBCampoTakeoverClientPresentationState
+protocol conformance descriptor for MBCampoTakeoverClientPresentationState
+protocol descriptor for MBCampoTakeoverClientControllerDelegate
+dispatch thunk of MBCampoTakeoverClientControllerDelegate.campoTakeoverClientController(_:didInvalidateWith:)
+method descriptor for MBCampoTakeoverClientControllerDelegate.campoTakeoverClientController(_:didInvalidateWith:)
+dispatch thunk of MBCampoTakeoverClientControllerDelegate.campoTakeoverClientController(_:didUpdateDisplayConfigurations:)
+method descriptor for MBCampoTakeoverClientControllerDelegate.campoTakeoverClientController(_:didUpdateDisplayConfigurations:)
+protocol requirements base descriptor for MBCampoTakeoverClientControllerDelegate
+MBControlCenterMenuBarDragListener.setDragSessionRequestHandler(_:)
+MBControlCenterMenuBarDragListener.invalidate()
+MBControlCenterMenuBarDragListener.setRemoveDisplayableHandler(_:)
+MBControlCenterMenuBarDragListener.activate()
+MBControlCenterMenuBarDragListener.__allocating_init()
+dispatch thunk of MBControlCenterMenuBarDragListener.__allocating_init()
+method descriptor for MBControlCenterMenuBarDragListener.__allocating_init()
+MBControlCenterMenuBarDragListener.init()
+type metadata accessor for MBControlCenterMenuBarDragListener
+metaclass for MBControlCenterMenuBarDragListener
+nominal type descriptor for MBControlCenterMenuBarDragListener
+class metadata base offset for MBControlCenterMenuBarDragListener
+method lookup function for MBControlCenterMenuBarDragListener
+type metadata for MBControlCenterMenuBarDragListener
+MBControlCenterMenuBarDragListener.__deallocating_deinit
+MBControlCenterMenuBarDragListener.deinit
+MBCenterHUDPrimaryTakeoverClientController.makeTakeoverAssertion(display:acquisitionUrgency:clientProperties:)
+MBCenterHUDPrimaryTakeoverClientController.invalidate()
+MBCenterHUDPrimaryTakeoverClientController.activate()
+MBCenterHUDPrimaryTakeoverClientController.delegate.modify
+MBCenterHUDPrimaryTakeoverClientController.delegate.getter
+property descriptor for MBCenterHUDPrimaryTakeoverClientController.delegate
+MBCenterHUDPrimaryTakeoverClientController.delegate.setter
+MBCenterHUDPrimaryTakeoverClientController.__allocating_init()
+dispatch thunk of MBCenterHUDPrimaryTakeoverClientController.__allocating_init()
+method descriptor for MBCenterHUDPrimaryTakeoverClientController.__allocating_init()
+MBCenterHUDPrimaryTakeoverClientController.init()
+type metadata accessor for MBCenterHUDPrimaryTakeoverClientController
+metaclass for MBCenterHUDPrimaryTakeoverClientController
+nominal type descriptor for MBCenterHUDPrimaryTakeoverClientController
+class metadata base offset for MBCenterHUDPrimaryTakeoverClientController
+method lookup function for MBCenterHUDPrimaryTakeoverClientController
+type metadata for MBCenterHUDPrimaryTakeoverClientController
+MBCenterHUDPrimaryTakeoverClientController.__deallocating_deinit
+MBCenterHUDPrimaryTakeoverClientController.deinit
+MBCenterHUDPrimaryTakeoverClientProperties.contentFrame.modify
+MBCenterHUDPrimaryTakeoverClientProperties.contentFrame.getter
+property descriptor for MBCenterHUDPrimaryTakeoverClientProperties.contentFrame
+MBCenterHUDPrimaryTakeoverClientProperties.contentFrame.setter
+MBCenterHUDPrimaryTakeoverClientProperties.contentSpring.modify
+MBCenterHUDPrimaryTakeoverClientProperties.contentSpring.getter
+property descriptor for MBCenterHUDPrimaryTakeoverClientProperties.contentSpring
+MBCenterHUDPrimaryTakeoverClientProperties.contentSpring.setter
+static MBCenterHUDPrimaryTakeoverClientProperties.== infix(_:_:)
+MBCenterHUDPrimaryTakeoverClientProperties.init(phase:contentFrame:contentSpring:)
+MBCenterHUDPrimaryTakeoverClientProperties.phase.modify
+MBCenterHUDPrimaryTakeoverClientProperties.phase.getter
+property descriptor for MBCenterHUDPrimaryTakeoverClientProperties.phase
+MBCenterHUDPrimaryTakeoverClientProperties.phase.setter
+type metadata accessor for MBCenterHUDPrimaryTakeoverClientProperties
+nominal type descriptor for MBCenterHUDPrimaryTakeoverClientProperties
+type metadata for MBCenterHUDPrimaryTakeoverClientProperties
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverClientProperties
+protocol descriptor for MBCenterHUDPrimaryTakeoverClientControllerDelegate
+dispatch thunk of MBCenterHUDPrimaryTakeoverClientControllerDelegate.centerHUDPrimaryTakeoverClientController(_:didInvalidateWith:)
+method descriptor for MBCenterHUDPrimaryTakeoverClientControllerDelegate.centerHUDPrimaryTakeoverClientController(_:didInvalidateWith:)
+dispatch thunk of MBCenterHUDPrimaryTakeoverClientControllerDelegate.centerHUDPrimaryTakeoverClientController(_:didUpdateDisplayConfigurations:)
+method descriptor for MBCenterHUDPrimaryTakeoverClientControllerDelegate.centerHUDPrimaryTakeoverClientController(_:didUpdateDisplayConfigurations:)
+protocol requirements base descriptor for MBCenterHUDPrimaryTakeoverClientControllerDelegate
+enum case for MBCenterHUDPrimaryTakeoverClientPhase.dismissing(_:)
+enum case for MBCenterHUDPrimaryTakeoverClientPhase.presenting(_:)
+static MBCenterHUDPrimaryTakeoverClientPhase.== infix(_:_:)
+MBCenterHUDPrimaryTakeoverClientPhase.init(from:)
+MBCenterHUDPrimaryTakeoverClientPhase.encode(to:)
+enum case for MBCenterHUDPrimaryTakeoverClientPhase.pending(_:)
+enum case for MBCenterHUDPrimaryTakeoverClientPhase.dismissed(_:)
+enum case for MBCenterHUDPrimaryTakeoverClientPhase.presented(_:)
+type metadata accessor for MBCenterHUDPrimaryTakeoverClientPhase
+nominal type descriptor for MBCenterHUDPrimaryTakeoverClientPhase
+type metadata for MBCenterHUDPrimaryTakeoverClientPhase
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverClientPhase
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverClientPhase
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverClientPhase
+enum case for MBCenterHUDPrimaryTakeoverClientPhaseXPC.dismissing(_:)
+enum case for MBCenterHUDPrimaryTakeoverClientPhaseXPC.presenting(_:)
+enum case for MBCenterHUDPrimaryTakeoverClientPhaseXPC.presentingByDirectGesture(_:)
+enum case for MBCenterHUDPrimaryTakeoverClientPhaseXPC.pending(_:)
+MBCenterHUDPrimaryTakeoverClientPhaseXPC.init(rawValue:)
+MBCenterHUDPrimaryTakeoverClientPhaseXPC.rawValue.getter
+property descriptor for MBCenterHUDPrimaryTakeoverClientPhaseXPC.rawValue
+enum case for MBCenterHUDPrimaryTakeoverClientPhaseXPC.dismissed(_:)
+enum case for MBCenterHUDPrimaryTakeoverClientPhaseXPC.presented(_:)
+type metadata accessor for MBCenterHUDPrimaryTakeoverClientPhaseXPC
+nominal type descriptor for MBCenterHUDPrimaryTakeoverClientPhaseXPC
+type metadata for MBCenterHUDPrimaryTakeoverClientPhaseXPC
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverClientPhaseXPC
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverClientPhaseXPC
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverClientPhaseXPC
+dispatch thunk of HostedMenuBarItemComponent.menuBarHeight.getter
+method descriptor for HostedMenuBarItemComponent.menuBarHeight.getter
+property descriptor for HostedMenuBarItemComponent.menuBarHeight
+dispatch thunk of HostedMenuBarItemComponent.contentHeight.getter
+method descriptor for HostedMenuBarItemComponent.contentHeight.getter
+property descriptor for HostedMenuBarItemComponent.contentHeight
+HostedMenuBarItemComponent.__allocating_init()
+HostedMenuBarItemComponent.init()
+type metadata accessor for HostedMenuBarItemComponent
+nominal type descriptor for HostedMenuBarItemComponent
+class metadata base offset for HostedMenuBarItemComponent
+method lookup function for HostedMenuBarItemComponent
+type metadata for HostedMenuBarItemComponent
+HostedMenuBarItemComponent.__deallocating_deinit
+HostedMenuBarItemExtension.__allocating_init()
+HostedMenuBarItemExtension.init()
+type metadata accessor for HostedMenuBarItemExtension
+nominal type descriptor for HostedMenuBarItemExtension
+class metadata base offset for HostedMenuBarItemExtension
+type metadata for HostedMenuBarItemExtension
+HostedMenuBarItemExtension.__deallocating_deinit
+HostedMetrics.maximumSize.getter
+property descriptor for HostedMetrics.maximumSize
+HostedMetrics.init(minimumSize:maximumSize:cornerRadius:firstTextBaselineFromTop:resizeAnimation:)
+HostedMetrics.minimumSize.getter
+property descriptor for HostedMetrics.minimumSize
+HostedMetrics.cornerRadius.getter
+property descriptor for HostedMetrics.cornerRadius
+HostedMetrics.resizeAnimation.getter
+property descriptor for HostedMetrics.resizeAnimation
+HostedMetrics.firstTextBaselineFromTop.getter
+property descriptor for HostedMetrics.firstTextBaselineFromTop
+static HostedMetrics.== infix(_:_:)
+type metadata accessor for HostedMetrics
+nominal type descriptor for HostedMetrics
+type metadata for HostedMetrics
+protocol conformance descriptor for HostedMetrics
+static MBDisplayUUID.== infix(_:_:)
+MBDisplayUUID.init(from:)
+MBDisplayUUID.hash(into:)
+MBDisplayUUID.encode(to:)
+MBDisplayUUID.init(rawValue:)
+MBDisplayUUID.rawValue.modify
+MBDisplayUUID.rawValue.getter
+property descriptor for MBDisplayUUID.rawValue
+MBDisplayUUID.rawValue.setter
+MBDisplayUUID.hashValue.getter
+property descriptor for MBDisplayUUID.hashValue
+type metadata accessor for MBDisplayUUID
+nominal type descriptor for MBDisplayUUID
+type metadata for MBDisplayUUID
+protocol conformance descriptor for MBDisplayUUID
+protocol conformance descriptor for MBDisplayUUID
+protocol conformance descriptor for MBDisplayUUID
+protocol conformance descriptor for MBDisplayUUID
+MBCampoSession.dragSession(_:didUpdate:)
+MBCampoSession.showSearch()
+MBCampoSession.AccessoryID.id.getter
+property descriptor for MBCampoSession.AccessoryID.id
+MBCampoSession.AccessoryID.init(rawValue:)
+MBCampoSession.AccessoryID.rawValue.getter
+property descriptor for MBCampoSession.AccessoryID.rawValue
+type metadata accessor for MBCampoSession.AccessoryID
+nominal type descriptor for MBCampoSession.AccessoryID
+type metadata for MBCampoSession.AccessoryID
+protocol conformance descriptor for MBCampoSession.AccessoryID
+protocol conformance descriptor for MBCampoSession.AccessoryID
+protocol conformance descriptor for MBCampoSession.AccessoryID
+protocol conformance descriptor for MBCampoSession.AccessoryID
+MBCampoSession.showCompact()
+MBCampoSession.addAccessory<A>(with:view:)
+MBCampoSession.showExpanded()
+MBCampoSession.showResponse()
+MBCampoSession.showThinking()
+MBCampoSession.setAudioFrame(_:)
+MBCampoSession.handoverToHost(_:)
+MBCampoSession.audioPowerLevel.modify
+MBCampoSession.audioPowerLevel.getter
+property descriptor for MBCampoSession.audioPowerLevel
+MBCampoSession.audioPowerLevel.setter
+MBCampoSession.siriWaveOptions.modify
+MBCampoSession.siriWaveOptions.getter
+property descriptor for MBCampoSession.siriWaveOptions
+MBCampoSession.siriWaveOptions.setter
+enum case for MBCampoSession.AccessoryAlignment.center(_:)
+enum case for MBCampoSession.AccessoryAlignment.leading(_:)
+MBCampoSession.AccessoryAlignment.init(rawValue:)
+MBCampoSession.AccessoryAlignment.rawValue.getter
+property descriptor for MBCampoSession.AccessoryAlignment.rawValue
+enum case for MBCampoSession.AccessoryAlignment.trailing(_:)
+type metadata accessor for MBCampoSession.AccessoryAlignment
+nominal type descriptor for MBCampoSession.AccessoryAlignment
+type metadata for MBCampoSession.AccessoryAlignment
+protocol conformance descriptor for MBCampoSession.AccessoryAlignment
+protocol conformance descriptor for MBCampoSession.AccessoryAlignment
+protocol conformance descriptor for MBCampoSession.AccessoryAlignment
+MBCampoSession.visibleAccessories.modify
+MBCampoSession.visibleAccessories.getter
+property descriptor for MBCampoSession.visibleAccessories
+MBCampoSession.visibleAccessories.setter
+MBCampoSession.invalidationHandler.modify
+MBCampoSession.invalidationHandler.getter
+property descriptor for MBCampoSession.invalidationHandler
+MBCampoSession.invalidationHandler.setter
+MBCampoSession.showDetachedCompact(at:)
+MBCampoSession.showDetachedExpanded(at:)
+MBCampoSession.AccessoryConfiguration.dictionary.getter
+property descriptor for MBCampoSession.AccessoryConfiguration.dictionary
+static MBCampoSession.AccessoryConfiguration.== infix(_:_:)
+MBCampoSession.AccessoryConfiguration.init(id:alignment:spacing:)
+MBCampoSession.AccessoryConfiguration.id.modify
+MBCampoSession.AccessoryConfiguration.id.getter
+property descriptor for MBCampoSession.AccessoryConfiguration.id
+MBCampoSession.AccessoryConfiguration.id.setter
+MBCampoSession.AccessoryConfiguration.init(from:)
+MBCampoSession.AccessoryConfiguration.spacing.modify
+MBCampoSession.AccessoryConfiguration.spacing.getter
+property descriptor for MBCampoSession.AccessoryConfiguration.spacing
+MBCampoSession.AccessoryConfiguration.spacing.setter
+MBCampoSession.AccessoryConfiguration.alignment.modify
+MBCampoSession.AccessoryConfiguration.alignment.getter
+property descriptor for MBCampoSession.AccessoryConfiguration.alignment
+MBCampoSession.AccessoryConfiguration.alignment.setter
+type metadata accessor for MBCampoSession.AccessoryConfiguration
+nominal type descriptor for MBCampoSession.AccessoryConfiguration
+type metadata for MBCampoSession.AccessoryConfiguration
+protocol conformance descriptor for MBCampoSession.AccessoryConfiguration
+MBCampoSession.__allocating_init<A, B, C, D>(accessoryConfiguration:search:response:thinking:accessory:)
+dispatch thunk of MBCampoSession.__allocating_init<A, B, C, D>(accessoryConfiguration:search:response:thinking:accessory:)
+method descriptor for MBCampoSession.__allocating_init<A, B, C, D>(accessoryConfiguration:search:response:thinking:accessory:)
+MBCampoSession.init<A, B, C, D>(accessoryConfiguration:search:response:thinking:accessory:)
+MBCampoSession.__allocating_init<A, B, C, D, E>(accessoryConfiguration:minimal:compactLeading:compactTrailing:expanded:accessory:)
+dispatch thunk of MBCampoSession.__allocating_init<A, B, C, D, E>(accessoryConfiguration:minimal:compactLeading:compactTrailing:expanded:accessory:)
+method descriptor for MBCampoSession.__allocating_init<A, B, C, D, E>(accessoryConfiguration:minimal:compactLeading:compactTrailing:expanded:accessory:)
+MBCampoSession.init<A, B, C, D, E>(accessoryConfiguration:minimal:compactLeading:compactTrailing:expanded:accessory:)
+MBCampoSession.hide()
+MBCampoSession.swap(to:completion:)
+MBCampoSession.swap(from:completion:)
+MBCampoSession.state.getter
+property descriptor for MBCampoSession.state
+MBCampoSession.scenes.getter
+property descriptor for MBCampoSession.scenes
+opaque type descriptor for <<opaque return type of MBCampoSession.scenes>>
+MBCampoSession.__allocating_init<A, B, C>(search:response:thinking:)
+dispatch thunk of MBCampoSession.__allocating_init<A, B, C>(search:response:thinking:)
+method descriptor for MBCampoSession.__allocating_init<A, B, C>(search:response:thinking:)
+MBCampoSession.init<A, B, C>(search:response:thinking:)
+MBCampoSession.__allocating_init<A, B, C, D>(minimal:compactLeading:compactTrailing:expanded:)
+dispatch thunk of MBCampoSession.__allocating_init<A, B, C, D>(minimal:compactLeading:compactTrailing:expanded:)
+method descriptor for MBCampoSession.__allocating_init<A, B, C, D>(minimal:compactLeading:compactTrailing:expanded:)
+MBCampoSession.init<A, B, C, D>(minimal:compactLeading:compactTrailing:expanded:)
+MBCampoSession.activate(registerScenes:)
+MBCampoSession.activate()
+MBCampoSession.delegate.modify
+MBCampoSession.delegate.getter
+property descriptor for MBCampoSession.delegate
+MBCampoSession.delegate.setter
+MBCampoSession.showVoice()
+type metadata accessor for MBCampoSession
+metaclass for MBCampoSession
+nominal type descriptor for MBCampoSession
+class metadata base offset for MBCampoSession
+method lookup function for MBCampoSession
+type metadata for MBCampoSession
+MBCampoSession.__deallocating_deinit
+MBCampoSession.deinit
+MBCampoDragInfo.dropRegion.getter
+property descriptor for MBCampoDragInfo.dropRegion
+MBCampoDragInfo.isHandoverToHostRequired.getter
+property descriptor for MBCampoDragInfo.isHandoverToHostRequired
+type metadata accessor for MBCampoDragInfo
+nominal type descriptor for MBCampoDragInfo
+type metadata for MBCampoDragInfo
+static HostedEdgeInsets.== infix(_:_:)
+HostedEdgeInsets.top.modify
+HostedEdgeInsets.top.getter
+property descriptor for HostedEdgeInsets.top
+HostedEdgeInsets.top.setter
+HostedEdgeInsets.init(top:leading:bottom:trailing:)
+HostedEdgeInsets.init(from:)
+HostedEdgeInsets.hash(into:)
+HostedEdgeInsets.bottom.modify
+HostedEdgeInsets.bottom.getter
+property descriptor for HostedEdgeInsets.bottom
+HostedEdgeInsets.bottom.setter
+HostedEdgeInsets.encode(to:)
+HostedEdgeInsets.leading.modify
+HostedEdgeInsets.leading.getter
+property descriptor for HostedEdgeInsets.leading
+HostedEdgeInsets.leading.setter
+HostedEdgeInsets.trailing.modify
+HostedEdgeInsets.trailing.getter
+property descriptor for HostedEdgeInsets.trailing
+HostedEdgeInsets.trailing.setter
+HostedEdgeInsets.hashValue.getter
+property descriptor for HostedEdgeInsets.hashValue
+type metadata accessor for HostedEdgeInsets
+nominal type descriptor for HostedEdgeInsets
+type metadata for HostedEdgeInsets
+protocol conformance descriptor for HostedEdgeInsets
+protocol conformance descriptor for HostedEdgeInsets
+protocol conformance descriptor for HostedEdgeInsets
+protocol conformance descriptor for HostedEdgeInsets
+HostedEdgeInsets.init(_:)
+enum case for MBCampoDragPhase.beganWithSource(_:)
+enum case for MBCampoDragPhase.began(_:)
+enum case for MBCampoDragPhase.ended(_:)
+enum case for MBCampoDragPhase.changed(_:)
+enum case for MBCampoDragPhase.cancelled(_:)
+type metadata accessor for MBCampoDragPhase
+nominal type descriptor for MBCampoDragPhase
+type metadata for MBCampoDragPhase
+static MBCampoSceneRole.campoSearch.getter
+property descriptor for static MBCampoSceneRole.campoSearch
+static MBCampoSceneRole.campoResponse.getter
+property descriptor for static MBCampoSceneRole.campoResponse
+static MBCampoSceneRole.campoThinking.getter
+property descriptor for static MBCampoSceneRole.campoThinking
+static MBCampoSceneRole.defaultAccessory.getter
+property descriptor for static MBCampoSceneRole.defaultAccessory
+static MBCampoSceneRole.integratedMinimal.getter
+property descriptor for static MBCampoSceneRole.integratedMinimal
+static MBCampoSceneRole.integratedExpanded.getter
+property descriptor for static MBCampoSceneRole.integratedExpanded
+static MBCampoSceneRole.integratedCompactLeading.getter
+property descriptor for static MBCampoSceneRole.integratedCompactLeading
+static MBCampoSceneRole.integratedCompactTrailing.getter
+property descriptor for static MBCampoSceneRole.integratedCompactTrailing
+MBCampoSceneRole.init(rawValue:)
+MBCampoSceneRole.rawValue.getter
+property descriptor for MBCampoSceneRole.rawValue
+type metadata accessor for MBCampoSceneRole
+nominal type descriptor for MBCampoSceneRole
+type metadata for MBCampoSceneRole
+protocol conformance descriptor for MBCampoSceneRole
+protocol conformance descriptor for MBCampoSceneRole
+protocol conformance descriptor for MBCampoSceneRole
+MBSystemBannerID.description.getter
+property descriptor for MBSystemBannerID.description
+static MBSystemBannerID.== infix(_:_:)
+MBSystemBannerID.init(from:)
+MBSystemBannerID.hash(into:)
+MBSystemBannerID.encode(to:)
+MBSystemBannerID.rawValue.modify
+MBSystemBannerID.rawValue.getter
+property descriptor for MBSystemBannerID.rawValue
+MBSystemBannerID.rawValue.setter
+MBSystemBannerID.hashValue.getter
+property descriptor for MBSystemBannerID.hashValue
+MBSystemBannerID.init()
+type metadata accessor for MBSystemBannerID
+nominal type descriptor for MBSystemBannerID
+type metadata for MBSystemBannerID
+protocol conformance descriptor for MBSystemBannerID
+protocol conformance descriptor for MBSystemBannerID
+protocol conformance descriptor for MBSystemBannerID
+protocol conformance descriptor for MBSystemBannerID
+protocol conformance descriptor for MBSystemBannerID
+MBSystemBannerID.init(_:)
+HostedObstruction.AnchorStyle.init(rawValue:)
+HostedObstruction.AnchorStyle.rawValue.getter
+property descriptor for HostedObstruction.AnchorStyle.rawValue
+enum case for HostedObstruction.AnchorStyle.topCenter(_:)
+type metadata accessor for HostedObstruction.AnchorStyle
+nominal type descriptor for HostedObstruction.AnchorStyle
+type metadata for HostedObstruction.AnchorStyle
+protocol conformance descriptor for HostedObstruction.AnchorStyle
+protocol conformance descriptor for HostedObstruction.AnchorStyle
+protocol conformance descriptor for HostedObstruction.AnchorStyle
+HostedObstruction.anchorStyle.modify
+HostedObstruction.anchorStyle.getter
+property descriptor for HostedObstruction.anchorStyle
+HostedObstruction.anchorStyle.setter
+HostedObstruction.cornerRadius.modify
+HostedObstruction.cornerRadius.getter
+property descriptor for HostedObstruction.cornerRadius
+HostedObstruction.cornerRadius.setter
+static HostedObstruction.== infix(_:_:)
+HostedObstruction.hash(into:)
+HostedObstruction.rect(for:in:)
+HostedObstruction.size.getter
+property descriptor for HostedObstruction.size
+HostedObstruction.hashValue.getter
+property descriptor for HostedObstruction.hashValue
+type metadata accessor for HostedObstruction
+nominal type descriptor for HostedObstruction
+type metadata for HostedObstruction
+protocol conformance descriptor for HostedObstruction
+protocol conformance descriptor for HostedObstruction
+MBCampoAudioFrame.bandAmplitudes.modify
+MBCampoAudioFrame.bandAmplitudes.getter
+property descriptor for MBCampoAudioFrame.bandAmplitudes
+MBCampoAudioFrame.bandAmplitudes.setter
+MBCampoAudioFrame.init(widebandPowerDB:bandAmplitudes:)
+MBCampoAudioFrame.widebandPowerDB.modify
+MBCampoAudioFrame.widebandPowerDB.getter
+property descriptor for MBCampoAudioFrame.widebandPowerDB
+MBCampoAudioFrame.widebandPowerDB.setter
+static MBCampoAudioFrame.== infix(_:_:)
+type metadata accessor for MBCampoAudioFrame
+nominal type descriptor for MBCampoAudioFrame
+type metadata for MBCampoAudioFrame
+protocol conformance descriptor for MBCampoAudioFrame
+enum case for MBCampoDragSource.hudContent(_:)
+enum case for MBCampoDragSource.detachedWindow(_:)
+static MBCampoDragSource.== infix(_:_:)
+MBCampoDragSource.hash(into:)
+MBCampoDragSource.hashValue.getter
+property descriptor for MBCampoDragSource.hashValue
+type metadata accessor for MBCampoDragSource
+nominal type descriptor for MBCampoDragSource
+type metadata for MBCampoDragSource
+protocol conformance descriptor for MBCampoDragSource
+protocol conformance descriptor for MBCampoDragSource
+MBCampoDragSession.handoverToClient.getter
+property descriptor for MBCampoDragSession.handoverToClient
+MBCampoDragSession.init(handover:)
+type metadata accessor for MBCampoDragSession
+nominal type descriptor for MBCampoDragSession
+type metadata for MBCampoDragSession
+MBEditModeAssertion.invalidate()
+MBEditModeAssertion.id.getter
+property descriptor for MBEditModeAssertion.id
+MBEditModeAssertion.activate()
+MBEditModeAssertion.__allocating_init()
+dispatch thunk of MBEditModeAssertion.__allocating_init()
+method descriptor for MBEditModeAssertion.__allocating_init()
+MBEditModeAssertion.init()
+type metadata accessor for MBEditModeAssertion
+metaclass for MBEditModeAssertion
+nominal type descriptor for MBEditModeAssertion
+class metadata base offset for MBEditModeAssertion
+method lookup function for MBEditModeAssertion
+type metadata for MBEditModeAssertion
+MBEditModeAssertion.__deallocating_deinit
+MBEditModeAssertion.deinit
+enum case for HostedContainerShape.roundedRectangle(_:)
+enum case for HostedContainerShape.capsule(_:)
+HostedContainerShape.init(rawValue:)
+HostedContainerShape.rawValue.getter
+property descriptor for HostedContainerShape.rawValue
+type metadata accessor for HostedContainerShape
+nominal type descriptor for HostedContainerShape
+type metadata for HostedContainerShape
+protocol conformance descriptor for HostedContainerShape
+protocol conformance descriptor for HostedContainerShape
+protocol conformance descriptor for HostedContainerShape
+MBControlCenterItemID.description.getter
+property descriptor for MBControlCenterItemID.description
+static MBControlCenterItemID.== infix(_:_:)
+MBControlCenterItemID.init(from:)
+MBControlCenterItemID.hash(into:)
+MBControlCenterItemID.encode(to:)
+MBControlCenterItemID.rawValue.modify
+MBControlCenterItemID.rawValue.getter
+property descriptor for MBControlCenterItemID.rawValue
+MBControlCenterItemID.rawValue.setter
+MBControlCenterItemID.hashValue.getter
+property descriptor for MBControlCenterItemID.hashValue
+MBControlCenterItemID.init()
+type metadata accessor for MBControlCenterItemID
+nominal type descriptor for MBControlCenterItemID
+type metadata for MBControlCenterItemID
+protocol conformance descriptor for MBControlCenterItemID
+protocol conformance descriptor for MBControlCenterItemID
+protocol conformance descriptor for MBControlCenterItemID
+protocol conformance descriptor for MBControlCenterItemID
+protocol conformance descriptor for MBControlCenterItemID
+MBControlCenterItemID.init(_:)
+enum case for MBSiriWavePersonality.responding(_:)
+static MBSiriWavePersonality.allCases.getter
+property descriptor for static MBSiriWavePersonality.allCases
+MBSiriWavePersonality.init(rawValue:)
+MBSiriWavePersonality.rawValue.getter
+property descriptor for MBSiriWavePersonality.rawValue
+enum case for MBSiriWavePersonality.thinking(_:)
+enum case for MBSiriWavePersonality.attending(_:)
+type metadata accessor for MBSiriWavePersonality
+nominal type descriptor for MBSiriWavePersonality
+type metadata for MBSiriWavePersonality
+protocol conformance descriptor for MBSiriWavePersonality
+protocol conformance descriptor for MBSiriWavePersonality
+protocol conformance descriptor for MBSiriWavePersonality
+protocol conformance descriptor for MBSiriWavePersonality
+SystemBannerSceneRole.nsSceneSessionRole.getter
+property descriptor for SystemBannerSceneRole.nsSceneSessionRole
+SystemBannerSceneRole.disableEventMask.getter
+property descriptor for SystemBannerSceneRole.disableEventMask
+enum case for SystemBannerSceneRole.integratedMinimal(_:)
+enum case for SystemBannerSceneRole.integratedExpanded(_:)
+enum case for SystemBannerSceneRole.integratedCompactLeading(_:)
+enum case for SystemBannerSceneRole.integratedCompactTrailing(_:)
+enum case for SystemBannerSceneRole.banner(_:)
+static SystemBannerSceneRole.allCases.getter
+property descriptor for static SystemBannerSceneRole.allCases
+SystemBannerSceneRole.init(rawValue:)
+SystemBannerSceneRole.rawValue.getter
+property descriptor for SystemBannerSceneRole.rawValue
+type metadata accessor for SystemBannerSceneRole
+nominal type descriptor for SystemBannerSceneRole
+type metadata for SystemBannerSceneRole
+protocol conformance descriptor for SystemBannerSceneRole
+protocol conformance descriptor for SystemBannerSceneRole
+protocol conformance descriptor for SystemBannerSceneRole
+protocol conformance descriptor for SystemBannerSceneRole
+dispatch thunk of HostedMetricsComponent.maximumSize.getter
+method descriptor for HostedMetricsComponent.maximumSize.getter
+property descriptor for HostedMetricsComponent.maximumSize
+dispatch thunk of HostedMetricsComponent.minimumSize.getter
+method descriptor for HostedMetricsComponent.minimumSize.getter
+property descriptor for HostedMetricsComponent.minimumSize
+dispatch thunk of HostedMetricsComponent.cornerRadius.getter
+method descriptor for HostedMetricsComponent.cornerRadius.getter
+property descriptor for HostedMetricsComponent.cornerRadius
+dispatch thunk of HostedMetricsComponent.layoutMargins.getter
+method descriptor for HostedMetricsComponent.layoutMargins.getter
+property descriptor for HostedMetricsComponent.layoutMargins
+dispatch thunk of HostedMetricsComponent.resizeAnimation.getter
+method descriptor for HostedMetricsComponent.resizeAnimation.getter
+property descriptor for HostedMetricsComponent.resizeAnimation
+dispatch thunk of HostedMetricsComponent.resizeAnimationSettings.getter
+method descriptor for HostedMetricsComponent.resizeAnimationSettings.getter
+property descriptor for HostedMetricsComponent.resizeAnimationSettings
+dispatch thunk of HostedMetricsComponent.firstTextBaselineFromTop.getter
+method descriptor for HostedMetricsComponent.firstTextBaselineFromTop.getter
+property descriptor for HostedMetricsComponent.firstTextBaselineFromTop
+HostedMetricsComponent.__allocating_init()
+HostedMetricsComponent.init()
+type metadata accessor for HostedMetricsComponent
+nominal type descriptor for HostedMetricsComponent
+class metadata base offset for HostedMetricsComponent
+method lookup function for HostedMetricsComponent
+type metadata for HostedMetricsComponent
+HostedMetricsComponent.__deallocating_deinit
+HostedMetricsExtension.__allocating_init()
+HostedMetricsExtension.init()
+type metadata accessor for HostedMetricsExtension
+nominal type descriptor for HostedMetricsExtension
+class metadata base offset for HostedMetricsExtension
+type metadata for HostedMetricsExtension
+HostedMetricsExtension.__deallocating_deinit
+IntegratedViewProvider.init(minimal:compactLeading:compactTrailing:expanded:)
+type metadata accessor for IntegratedViewProvider
+nominal type descriptor for IntegratedViewProvider
+protocol descriptor for MBCampoSessionDelegate
+dispatch thunk of MBCampoSessionDelegate.campoSessionDidChangeToState(_:state:)
+method descriptor for MBCampoSessionDelegate.campoSessionDidChangeToState(_:state:)
+protocol requirements base descriptor for MBCampoSessionDelegate
+MBCampoSiriWaveOptions.init(personality:audioPowerLevel:)
+MBCampoSiriWaveOptions.personality.modify
+MBCampoSiriWaveOptions.personality.getter
+property descriptor for MBCampoSiriWaveOptions.personality
+MBCampoSiriWaveOptions.personality.setter
+MBCampoSiriWaveOptions.audioPowerLevel.modify
+MBCampoSiriWaveOptions.audioPowerLevel.getter
+property descriptor for MBCampoSiriWaveOptions.audioPowerLevel
+MBCampoSiriWaveOptions.audioPowerLevel.setter
+static MBCampoSiriWaveOptions.== infix(_:_:)
+type metadata accessor for MBCampoSiriWaveOptions
+nominal type descriptor for MBCampoSiriWaveOptions
+type metadata for MBCampoSiriWaveOptions
+protocol conformance descriptor for MBCampoSiriWaveOptions
+dispatch thunk of HostedAVModuleComponent.associatedBundleID.getter
+method descriptor for HostedAVModuleComponent.associatedBundleID.getter
+property descriptor for HostedAVModuleComponent.associatedBundleID
+HostedAVModuleComponent.__allocating_init()
+HostedAVModuleComponent.init()
+type metadata accessor for HostedAVModuleComponent
+nominal type descriptor for HostedAVModuleComponent
+class metadata base offset for HostedAVModuleComponent
+method lookup function for HostedAVModuleComponent
+type metadata for HostedAVModuleComponent
+HostedAVModuleComponent.__deallocating_deinit
+HostedAVModuleExtension.__allocating_init()
+HostedAVModuleExtension.init()
+type metadata accessor for HostedAVModuleExtension
+nominal type descriptor for HostedAVModuleExtension
+class metadata base offset for HostedAVModuleExtension
+type metadata for HostedAVModuleExtension
+HostedAVModuleExtension.__deallocating_deinit
+MBSystemBannerAssertion.acquireKeepAliveAssertion()
+MBSystemBannerAssertion.invalidate()
+enum case for MBSystemBannerAssertion.TimeoutMode.long(_:)
+enum case for MBSystemBannerAssertion.TimeoutMode.short(_:)
+enum case for MBSystemBannerAssertion.TimeoutMode.custom(_:)
+MBSystemBannerAssertion.TimeoutMode.init(rawValue:)
+MBSystemBannerAssertion.TimeoutMode.rawValue.getter
+property descriptor for MBSystemBannerAssertion.TimeoutMode.rawValue
+enum case for MBSystemBannerAssertion.TimeoutMode.standard(_:)
+type metadata accessor for MBSystemBannerAssertion.TimeoutMode
+nominal type descriptor for MBSystemBannerAssertion.TimeoutMode
+type metadata for MBSystemBannerAssertion.TimeoutMode
+protocol conformance descriptor for MBSystemBannerAssertion.TimeoutMode
+protocol conformance descriptor for MBSystemBannerAssertion.TimeoutMode
+MBSystemBannerAssertion.ViewProvider.init(integratedViewProvider:bannerView:)
+MBSystemBannerAssertion.ViewProvider.init(centerHUDViewProvider:bannerView:)
+type metadata accessor for MBSystemBannerAssertion.ViewProvider
+nominal type descriptor for MBSystemBannerAssertion.ViewProvider
+MBSystemBannerAssertion.Configuration.timeoutMode.modify
+MBSystemBannerAssertion.Configuration.timeoutMode.getter
+property descriptor for MBSystemBannerAssertion.Configuration.timeoutMode
+MBSystemBannerAssertion.Configuration.timeoutMode.setter
+MBSystemBannerAssertion.Configuration.viewProvider.modify
+MBSystemBannerAssertion.Configuration.viewProvider.getter
+property descriptor for MBSystemBannerAssertion.Configuration.viewProvider
+MBSystemBannerAssertion.Configuration.viewProvider.setter
+MBSystemBannerAssertion.Configuration.init(attachedItemID:kind:viewProvider:presentationVariants:preferredPresentationVariant:priority:targetDisplayID:timeoutMode:accessibilityIdentifier:trigger:)
+MBSystemBannerAssertion.Configuration.init(attachedItemID:kind:viewProvider:presentationVariants:preferredPresentationVariant:priority:targetDisplayID:timeoutMode:accessibilityIdentifier:)
+MBSystemBannerAssertion.Configuration.init(attachedItemID:kind:viewProvider:presentationVariants:preferredPresentationVariant:priority:targetDisplayID:timeoutMode:)
+MBSystemBannerAssertion.Configuration.attachedItemID.modify
+MBSystemBannerAssertion.Configuration.attachedItemID.getter
+property descriptor for MBSystemBannerAssertion.Configuration.attachedItemID
+MBSystemBannerAssertion.Configuration.attachedItemID.setter
+MBSystemBannerAssertion.Configuration.targetDisplayID.modify
+MBSystemBannerAssertion.Configuration.targetDisplayID.getter
+property descriptor for MBSystemBannerAssertion.Configuration.targetDisplayID
+MBSystemBannerAssertion.Configuration.targetDisplayID.setter
+MBSystemBannerAssertion.Configuration.presentationVariants.modify
+MBSystemBannerAssertion.Configuration.presentationVariants.getter
+property descriptor for MBSystemBannerAssertion.Configuration.presentationVariants
+MBSystemBannerAssertion.Configuration.presentationVariants.setter
+MBSystemBannerAssertion.Configuration.accessibilityIdentifier.modify
+MBSystemBannerAssertion.Configuration.accessibilityIdentifier.getter
+property descriptor for MBSystemBannerAssertion.Configuration.accessibilityIdentifier
+MBSystemBannerAssertion.Configuration.accessibilityIdentifier.setter
+MBSystemBannerAssertion.Configuration.preferredPresentationVariant.modify
+MBSystemBannerAssertion.Configuration.preferredPresentationVariant.getter
+property descriptor for MBSystemBannerAssertion.Configuration.preferredPresentationVariant
+MBSystemBannerAssertion.Configuration.preferredPresentationVariant.setter
+MBSystemBannerAssertion.Configuration.kind.modify
+MBSystemBannerAssertion.Configuration.kind.getter
+property descriptor for MBSystemBannerAssertion.Configuration.kind
+MBSystemBannerAssertion.Configuration.kind.setter
+MBSystemBannerAssertion.Configuration.trigger.modify
+MBSystemBannerAssertion.Configuration.trigger.getter
+property descriptor for MBSystemBannerAssertion.Configuration.trigger
+MBSystemBannerAssertion.Configuration.trigger.setter
+MBSystemBannerAssertion.Configuration.priority.modify
+MBSystemBannerAssertion.Configuration.priority.getter
+property descriptor for MBSystemBannerAssertion.Configuration.priority
+MBSystemBannerAssertion.Configuration.priority.setter
+type metadata accessor for MBSystemBannerAssertion.Configuration
+nominal type descriptor for MBSystemBannerAssertion.Configuration
+MBSystemBannerAssertion.__allocating_init<A, B, C, D, E>(configuration:)
+dispatch thunk of MBSystemBannerAssertion.__allocating_init<A, B, C, D, E>(configuration:)
+method descriptor for MBSystemBannerAssertion.__allocating_init<A, B, C, D, E>(configuration:)
+MBSystemBannerAssertion.init<A, B, C, D, E>(configuration:)
+MBSystemBannerAssertion.attachedItemID.getter
+property descriptor for MBSystemBannerAssertion.attachedItemID
+MBSystemBannerAssertion.extendLifetime(timeoutMode:attachedItemID:trigger:)
+MBSystemBannerAssertion.extendLifetime(timeoutMode:attachedItemID:)
+static MBSystemBannerAssertion.PresentationVariant.all.getter
+property descriptor for static MBSystemBannerAssertion.PresentationVariant.all
+static MBSystemBannerAssertion.PresentationVariant.banner.getter
+property descriptor for static MBSystemBannerAssertion.PresentationVariant.banner
+static MBSystemBannerAssertion.PresentationVariant.compact.getter
+property descriptor for static MBSystemBannerAssertion.PresentationVariant.compact
+static MBSystemBannerAssertion.PresentationVariant.minimal.getter
+property descriptor for static MBSystemBannerAssertion.PresentationVariant.minimal
+static MBSystemBannerAssertion.PresentationVariant.expanded.getter
+property descriptor for static MBSystemBannerAssertion.PresentationVariant.expanded
+MBSystemBannerAssertion.PresentationVariant.init(rawValue:)
+MBSystemBannerAssertion.PresentationVariant.rawValue.modify
+MBSystemBannerAssertion.PresentationVariant.rawValue.getter
+property descriptor for MBSystemBannerAssertion.PresentationVariant.rawValue
+MBSystemBannerAssertion.PresentationVariant.rawValue.setter
+type metadata accessor for MBSystemBannerAssertion.PresentationVariant
+nominal type descriptor for MBSystemBannerAssertion.PresentationVariant
+type metadata for MBSystemBannerAssertion.PresentationVariant
+protocol conformance descriptor for MBSystemBannerAssertion.PresentationVariant
+protocol conformance descriptor for MBSystemBannerAssertion.PresentationVariant
+protocol conformance descriptor for MBSystemBannerAssertion.PresentationVariant
+protocol conformance descriptor for MBSystemBannerAssertion.PresentationVariant
+protocol conformance descriptor for MBSystemBannerAssertion.PresentationVariant
+MBSystemBannerAssertion.invalidationHandler.modify
+MBSystemBannerAssertion.invalidationHandler.getter
+property descriptor for MBSystemBannerAssertion.invalidationHandler
+MBSystemBannerAssertion.invalidationHandler.setter
+MBSystemBannerAssertion.id.getter
+property descriptor for MBSystemBannerAssertion.id
+static MBSystemBannerAssertion.Kind.default.getter
+property descriptor for static MBSystemBannerAssertion.Kind.default
+MBSystemBannerAssertion.Kind.init(rawValue:)
+MBSystemBannerAssertion.Kind.rawValue.modify
+MBSystemBannerAssertion.Kind.rawValue.getter
+property descriptor for MBSystemBannerAssertion.Kind.rawValue
+MBSystemBannerAssertion.Kind.rawValue.setter
+type metadata accessor for MBSystemBannerAssertion.Kind
+nominal type descriptor for MBSystemBannerAssertion.Kind
+type metadata for MBSystemBannerAssertion.Kind
+protocol conformance descriptor for MBSystemBannerAssertion.Kind
+protocol conformance descriptor for MBSystemBannerAssertion.Kind
+enum case for MBSystemBannerAssertion.Trigger.userInitiated(_:)
+enum case for MBSystemBannerAssertion.Trigger.systemInitiated(_:)
+MBSystemBannerAssertion.Trigger.init(rawValue:)
+MBSystemBannerAssertion.Trigger.rawValue.getter
+property descriptor for MBSystemBannerAssertion.Trigger.rawValue
+type metadata accessor for MBSystemBannerAssertion.Trigger
+nominal type descriptor for MBSystemBannerAssertion.Trigger
+type metadata for MBSystemBannerAssertion.Trigger
+protocol conformance descriptor for MBSystemBannerAssertion.Trigger
+protocol conformance descriptor for MBSystemBannerAssertion.Trigger
+protocol conformance descriptor for MBSystemBannerAssertion.Trigger
+MBSystemBannerAssertion.dismiss()
+enum case for MBSystemBannerAssertion.Priority.low(_:)
+enum case for MBSystemBannerAssertion.Priority.high(_:)
+MBSystemBannerAssertion.Priority.init(rawValue:)
+MBSystemBannerAssertion.Priority.rawValue.getter
+property descriptor for MBSystemBannerAssertion.Priority.rawValue
+enum case for MBSystemBannerAssertion.Priority.standard(_:)
+type metadata accessor for MBSystemBannerAssertion.Priority
+nominal type descriptor for MBSystemBannerAssertion.Priority
+type metadata for MBSystemBannerAssertion.Priority
+protocol conformance descriptor for MBSystemBannerAssertion.Priority
+protocol conformance descriptor for MBSystemBannerAssertion.Priority
+protocol conformance descriptor for MBSystemBannerAssertion.Priority
+MBSystemBannerAssertion.activate()
+MBSystemBannerAssertion.delegate.modify
+MBSystemBannerAssertion.delegate.getter
+property descriptor for MBSystemBannerAssertion.delegate
+MBSystemBannerAssertion.delegate.setter
+type metadata accessor for MBSystemBannerAssertion
+metaclass for MBSystemBannerAssertion
+nominal type descriptor for MBSystemBannerAssertion
+class metadata base offset for MBSystemBannerAssertion
+method lookup function for MBSystemBannerAssertion
+type metadata for MBSystemBannerAssertion
+MBSystemBannerAssertion.__deallocating_deinit
+MBSystemBannerAssertion.deinit
+protocol conformance descriptor for MBSystemBannerAssertion
+protocol conformance descriptor for MBCampoServiceDefinition
+static MBCampoServiceDefinition.entitlement.getter
+property descriptor for static MBCampoServiceDefinition.entitlement
+static MBCampoServiceDefinition.serviceName.getter
+property descriptor for static MBCampoServiceDefinition.serviceName
+static MBCampoServiceDefinition.domain.getter
+property descriptor for static MBCampoServiceDefinition.domain
+MBCampoServiceDefinition.init()
+type metadata accessor for MBCampoServiceDefinition
+nominal type descriptor for MBCampoServiceDefinition
+type metadata for MBCampoServiceDefinition
+MBCampoTakeoverAssertion.invalidate()
+MBCampoTakeoverAssertion.ownershipState.getter
+property descriptor for MBCampoTakeoverAssertion.ownershipState
+MBCampoTakeoverAssertion.id.getter
+property descriptor for MBCampoTakeoverAssertion.id
+MBCampoTakeoverAssertion.update(clientProperties:)
+MBCampoTakeoverAssertion.display.getter
+property descriptor for MBCampoTakeoverAssertion.display
+MBCampoTakeoverAssertion.delegate.modify
+MBCampoTakeoverAssertion.delegate.getter
+property descriptor for MBCampoTakeoverAssertion.delegate
+MBCampoTakeoverAssertion.delegate.setter
+type metadata accessor for MBCampoTakeoverAssertion
+metaclass for MBCampoTakeoverAssertion
+nominal type descriptor for MBCampoTakeoverAssertion
+class metadata base offset for MBCampoTakeoverAssertion
+method lookup function for MBCampoTakeoverAssertion
+type metadata for MBCampoTakeoverAssertion
+MBCampoTakeoverAssertion.__deallocating_deinit
+MBCampoTakeoverAssertion.deinit
+protocol conformance descriptor for MBCampoTakeoverAssertion
+MBControlCenterItemFrame.cgDisplayID.modify
+MBControlCenterItemFrame.cgDisplayID.getter
+property descriptor for MBControlCenterItemFrame.cgDisplayID
+MBControlCenterItemFrame.cgDisplayID.setter
+static MBControlCenterItemFrame.== infix(_:_:)
+MBControlCenterItemFrame.frame.modify
+MBControlCenterItemFrame.frame.getter
+property descriptor for MBControlCenterItemFrame.frame
+MBControlCenterItemFrame.frame.setter
+type metadata accessor for MBControlCenterItemFrame
+nominal type descriptor for MBControlCenterItemFrame
+type metadata for MBControlCenterItemFrame
+protocol conformance descriptor for MBControlCenterItemFrame
+MBAVModuleProviderSession.invalidate()
+MBAVModuleProviderSession.associatedBundleIDs.modify
+MBAVModuleProviderSession.associatedBundleIDs.getter
+property descriptor for MBAVModuleProviderSession.associatedBundleIDs
+MBAVModuleProviderSession.associatedBundleIDs.setter
+MBAVModuleProviderSession.invalidationHandler.modify
+MBAVModuleProviderSession.invalidationHandler.getter
+property descriptor for MBAVModuleProviderSession.invalidationHandler
+MBAVModuleProviderSession.invalidationHandler.setter
+MBAVModuleProviderSession.showExpandedContent()
+MBAVModuleProviderSession.collapseExpandedContent()
+MBAVModuleProviderSession.__allocating_init<A, B, C, D, E, F, G, H>(centerHUDDetachedMinimal:centerHUDAttachedMinimal:centerHUDDetachedExpanded:centerHUDAttachedExpanded:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:)
+MBAVModuleProviderSession.__allocating_init<A, B, C, D, E, F, G, H, I, J, K, L>(centerHUDDetachedMinimal:centerHUDAttachedMinimal:centerHUDDetachedExpanded:centerHUDAttachedExpanded:centerHUDDetachedExpandedAlerted:centerHUDAttachedExpandedAlerted:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:menuBarDetachedBannerAlerted:menuBarAttachedBannerAlerted:)
+MBAVModuleProviderSession.__allocating_init<A, B, C, D, E, F, G, H>(integratedDetachedMinimal:integratedAttachedMinimal:integratedDetachedExpanded:integratedAttachedExpanded:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:)
+dispatch thunk of MBAVModuleProviderSession.__allocating_init<A, B, C, D, E, F, G, H>(integratedDetachedMinimal:integratedAttachedMinimal:integratedDetachedExpanded:integratedAttachedExpanded:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:)
+method descriptor for MBAVModuleProviderSession.__allocating_init<A, B, C, D, E, F, G, H>(integratedDetachedMinimal:integratedAttachedMinimal:integratedDetachedExpanded:integratedAttachedExpanded:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:)
+MBAVModuleProviderSession.init<A, B, C, D, E, F, G, H>(integratedDetachedMinimal:integratedAttachedMinimal:integratedDetachedExpanded:integratedAttachedExpanded:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:)
+MBAVModuleProviderSession.__allocating_init<A, B, C, D, E, F, G, H, I, J, K, L>(integratedDetachedMinimal:integratedAttachedMinimal:integratedDetachedExpanded:integratedAttachedExpanded:integratedDetachedExpandedAlerted:integratedAttachedExpandedAlerted:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:menuBarDetachedBannerAlerted:menuBarAttachedBannerAlerted:)
+dispatch thunk of MBAVModuleProviderSession.__allocating_init<A, B, C, D, E, F, G, H, I, J, K, L>(integratedDetachedMinimal:integratedAttachedMinimal:integratedDetachedExpanded:integratedAttachedExpanded:integratedDetachedExpandedAlerted:integratedAttachedExpandedAlerted:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:menuBarDetachedBannerAlerted:menuBarAttachedBannerAlerted:)
+method descriptor for MBAVModuleProviderSession.__allocating_init<A, B, C, D, E, F, G, H, I, J, K, L>(integratedDetachedMinimal:integratedAttachedMinimal:integratedDetachedExpanded:integratedAttachedExpanded:integratedDetachedExpandedAlerted:integratedAttachedExpandedAlerted:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:menuBarDetachedBannerAlerted:menuBarAttachedBannerAlerted:)
+MBAVModuleProviderSession.init<A, B, C, D, E, F, G, H, I, J, K, L>(integratedDetachedMinimal:integratedAttachedMinimal:integratedDetachedExpanded:integratedAttachedExpanded:integratedDetachedExpandedAlerted:integratedAttachedExpandedAlerted:menuBarDetachedMinimal:menuBarAttachedMinimal:menuBarDetachedBanner:menuBarAttachedBanner:menuBarDetachedBannerAlerted:menuBarAttachedBannerAlerted:)
+static MBAVModuleProviderSession.scenes(supportsBackgroundedLayout:)
+opaque type descriptor for <<opaque return type of static MBAVModuleProviderSession.scenes(supportsBackgroundedLayout:)>>
+static MBAVModuleProviderSession.scenes.getter
+property descriptor for static MBAVModuleProviderSession.scenes
+opaque type descriptor for <<opaque return type of static MBAVModuleProviderSession.scenes>>
+MBAVModuleProviderSession.activate()
+type metadata accessor for MBAVModuleProviderSession
+metaclass for MBAVModuleProviderSession
+nominal type descriptor for MBAVModuleProviderSession
+class metadata base offset for MBAVModuleProviderSession
+method lookup function for MBAVModuleProviderSession
+type metadata for MBAVModuleProviderSession
+MBAVModuleProviderSession.__deallocating_deinit
+MBAVModuleProviderSession.deinit
+enum case for MBControlCenterDragSource.menuBar(_:)
+enum case for MBControlCenterDragSource.gallery(_:)
+enum case for MBControlCenterDragSource.bentoBox(_:)
+MBControlCenterDragSource.init(rawValue:)
+MBControlCenterDragSource.rawValue.getter
+property descriptor for MBControlCenterDragSource.rawValue
+type metadata accessor for MBControlCenterDragSource
+nominal type descriptor for MBControlCenterDragSource
+type metadata for MBControlCenterDragSource
+protocol conformance descriptor for MBControlCenterDragSource
+protocol conformance descriptor for MBControlCenterDragSource
+protocol conformance descriptor for MBControlCenterDragSource
+protocol conformance descriptor for MBControlCenterDragSource
+protocol conformance descriptor for MBControlCenterDragSource
+enum case for MBControlCenterDropTarget.menuBar(_:)
+enum case for MBControlCenterDropTarget.cancel(_:)
+enum case for MBControlCenterDropTarget.remove(_:)
+enum case for MBControlCenterDropTarget.bentoBox(_:)
+MBControlCenterDropTarget.init(rawValue:)
+MBControlCenterDropTarget.rawValue.getter
+property descriptor for MBControlCenterDropTarget.rawValue
+type metadata accessor for MBControlCenterDropTarget
+nominal type descriptor for MBControlCenterDropTarget
+type metadata for MBControlCenterDropTarget
+protocol conformance descriptor for MBControlCenterDropTarget
+protocol conformance descriptor for MBControlCenterDropTarget
+protocol conformance descriptor for MBControlCenterDropTarget
+protocol conformance descriptor for MBControlCenterDropTarget
+protocol conformance descriptor for MBControlCenterDropTarget
+enum case for ControlCenterItemSceneRole.dragMenuItem(_:)
+enum case for ControlCenterItemSceneRole.menuItem(_:)
+enum case for ControlCenterItemSceneRole.dragBentoBox(_:)
+static ControlCenterItemSceneRole.allCases.getter
+property descriptor for static ControlCenterItemSceneRole.allCases
+ControlCenterItemSceneRole.init(rawValue:)
+ControlCenterItemSceneRole.rawValue.getter
+property descriptor for ControlCenterItemSceneRole.rawValue
+type metadata accessor for ControlCenterItemSceneRole
+nominal type descriptor for ControlCenterItemSceneRole
+type metadata for ControlCenterItemSceneRole
+protocol conformance descriptor for ControlCenterItemSceneRole
+protocol conformance descriptor for ControlCenterItemSceneRole
+protocol conformance descriptor for ControlCenterItemSceneRole
+protocol conformance descriptor for ControlCenterItemSceneRole
+static MBCampoTakeoverAssertionID.== infix(_:_:)
+MBCampoTakeoverAssertionID.init(from:)
+MBCampoTakeoverAssertionID.hash(into:)
+MBCampoTakeoverAssertionID.encode(to:)
+MBCampoTakeoverAssertionID.rawValue.modify
+MBCampoTakeoverAssertionID.rawValue.getter
+property descriptor for MBCampoTakeoverAssertionID.rawValue
+MBCampoTakeoverAssertionID.rawValue.setter
+MBCampoTakeoverAssertionID.init(rawValue:)
+MBCampoTakeoverAssertionID.hashValue.getter
+property descriptor for MBCampoTakeoverAssertionID.hashValue
+MBCampoTakeoverAssertionID.init()
+type metadata accessor for MBCampoTakeoverAssertionID
+nominal type descriptor for MBCampoTakeoverAssertionID
+type metadata for MBCampoTakeoverAssertionID
+protocol conformance descriptor for MBCampoTakeoverAssertionID
+protocol conformance descriptor for MBCampoTakeoverAssertionID
+protocol conformance descriptor for MBCampoTakeoverAssertionID
+protocol conformance descriptor for MBCampoTakeoverAssertionID
+static VisibilityRestrictionState.== infix(_:_:)
+VisibilityRestrictionState.hash(into:)
+enum case for VisibilityRestrictionState.active(_:)
+static VisibilityRestrictionState.allCases.getter
+property descriptor for static VisibilityRestrictionState.allCases
+enum case for VisibilityRestrictionState.inactive(_:)
+VisibilityRestrictionState.hashValue.getter
+property descriptor for VisibilityRestrictionState.hashValue
+type metadata accessor for VisibilityRestrictionState
+nominal type descriptor for VisibilityRestrictionState
+type metadata for VisibilityRestrictionState
+protocol conformance descriptor for VisibilityRestrictionState
+protocol conformance descriptor for VisibilityRestrictionState
+protocol conformance descriptor for VisibilityRestrictionState
+dispatch thunk of HostedSystemBannerComponent.systemBannerID.getter
+method descriptor for HostedSystemBannerComponent.systemBannerID.getter
+property descriptor for HostedSystemBannerComponent.systemBannerID
+HostedSystemBannerComponent.__allocating_init()
+HostedSystemBannerComponent.init()
+type metadata accessor for HostedSystemBannerComponent
+nominal type descriptor for HostedSystemBannerComponent
+class metadata base offset for HostedSystemBannerComponent
+method lookup function for HostedSystemBannerComponent
+type metadata for HostedSystemBannerComponent
+HostedSystemBannerComponent.__deallocating_deinit
+HostedSystemBannerExtension.__allocating_init()
+HostedSystemBannerExtension.init()
+type metadata accessor for HostedSystemBannerExtension
+nominal type descriptor for HostedSystemBannerExtension
+class metadata base offset for HostedSystemBannerExtension
+type metadata for HostedSystemBannerExtension
+HostedSystemBannerExtension.__deallocating_deinit
+static MBAVModuleProviderSceneRole.menuBarAttachedBanner.getter
+property descriptor for static MBAVModuleProviderSceneRole.menuBarAttachedBanner
+static MBAVModuleProviderSceneRole.menuBarDetachedBanner.getter
+property descriptor for static MBAVModuleProviderSceneRole.menuBarDetachedBanner
+static MBAVModuleProviderSceneRole.menuBarAttachedMinimal.getter
+property descriptor for static MBAVModuleProviderSceneRole.menuBarAttachedMinimal
+static MBAVModuleProviderSceneRole.menuBarDetachedMinimal.getter
+property descriptor for static MBAVModuleProviderSceneRole.menuBarDetachedMinimal
+static MBAVModuleProviderSceneRole.menuBarAttachedBannerAlerted.getter
+property descriptor for static MBAVModuleProviderSceneRole.menuBarAttachedBannerAlerted
+static MBAVModuleProviderSceneRole.menuBarDetachedBannerAlerted.getter
+property descriptor for static MBAVModuleProviderSceneRole.menuBarDetachedBannerAlerted
+static MBAVModuleProviderSceneRole.integratedAttachedMinimal.getter
+property descriptor for static MBAVModuleProviderSceneRole.integratedAttachedMinimal
+static MBAVModuleProviderSceneRole.integratedDetachedMinimal.getter
+property descriptor for static MBAVModuleProviderSceneRole.integratedDetachedMinimal
+static MBAVModuleProviderSceneRole.integratedAttachedExpanded.getter
+property descriptor for static MBAVModuleProviderSceneRole.integratedAttachedExpanded
+static MBAVModuleProviderSceneRole.integratedDetachedExpanded.getter
+property descriptor for static MBAVModuleProviderSceneRole.integratedDetachedExpanded
+static MBAVModuleProviderSceneRole.integratedAttachedExpandedAlerted.getter
+property descriptor for static MBAVModuleProviderSceneRole.integratedAttachedExpandedAlerted
+static MBAVModuleProviderSceneRole.integratedDetachedExpandedAlerted.getter
+property descriptor for static MBAVModuleProviderSceneRole.integratedDetachedExpandedAlerted
+MBAVModuleProviderSceneRole.init(rawValue:)
+MBAVModuleProviderSceneRole.rawValue.getter
+property descriptor for MBAVModuleProviderSceneRole.rawValue
+type metadata accessor for MBAVModuleProviderSceneRole
+nominal type descriptor for MBAVModuleProviderSceneRole
+type metadata for MBAVModuleProviderSceneRole
+protocol conformance descriptor for MBAVModuleProviderSceneRole
+protocol conformance descriptor for MBAVModuleProviderSceneRole
+protocol conformance descriptor for MBAVModuleProviderSceneRole
+MBCampoDisplayConfiguration.init(sensorFrame:)
+MBCampoDisplayConfiguration.sensorFrame.modify
+MBCampoDisplayConfiguration.sensorFrame.getter
+property descriptor for MBCampoDisplayConfiguration.sensorFrame
+MBCampoDisplayConfiguration.sensorFrame.setter
+static MBCampoDisplayConfiguration.== infix(_:_:)
+type metadata accessor for MBCampoDisplayConfiguration
+nominal type descriptor for MBCampoDisplayConfiguration
+type metadata for MBCampoDisplayConfiguration
+protocol conformance descriptor for MBCampoDisplayConfiguration
+MBControlCenterItemBehavior.init(rawValue:)
+MBControlCenterItemBehavior.rawValue.getter
+property descriptor for MBControlCenterItemBehavior.rawValue
+static MBControlCenterItemBehavior.clippable.getter
+property descriptor for static MBControlCenterItemBehavior.clippable
+static MBControlCenterItemBehavior.draggable.getter
+property descriptor for static MBControlCenterItemBehavior.draggable
+static MBControlCenterItemBehavior.removable.getter
+property descriptor for static MBControlCenterItemBehavior.removable
+type metadata accessor for MBControlCenterItemBehavior
+nominal type descriptor for MBControlCenterItemBehavior
+type metadata for MBControlCenterItemBehavior
+protocol conformance descriptor for MBControlCenterItemBehavior
+protocol conformance descriptor for MBControlCenterItemBehavior
+protocol conformance descriptor for MBControlCenterItemBehavior
+protocol conformance descriptor for MBControlCenterItemBehavior
+protocol conformance descriptor for MBControlCenterItemBehavior
+protocol conformance descriptor for MBControlCenterItemBehavior
+protocol conformance descriptor for MBControlCenterItemBehavior
+enum case for ControlCenterItemSceneAction.openContextMenu(_:)
+ControlCenterItemSceneAction.ContextMenuInfo.init(screenLocation:)
+ControlCenterItemSceneAction.ContextMenuInfo.screenLocation.modify
+ControlCenterItemSceneAction.ContextMenuInfo.screenLocation.getter
+property descriptor for ControlCenterItemSceneAction.ContextMenuInfo.screenLocation
+ControlCenterItemSceneAction.ContextMenuInfo.screenLocation.setter
+ControlCenterItemSceneAction.ContextMenuInfo.init(from:)
+ControlCenterItemSceneAction.ContextMenuInfo.encode(to:)
+type metadata accessor for ControlCenterItemSceneAction.ContextMenuInfo
+nominal type descriptor for ControlCenterItemSceneAction.ContextMenuInfo
+type metadata for ControlCenterItemSceneAction.ContextMenuInfo
+protocol conformance descriptor for ControlCenterItemSceneAction.ContextMenuInfo
+protocol conformance descriptor for ControlCenterItemSceneAction.ContextMenuInfo
+ControlCenterItemSceneAction.ActivationInfo.isSynthesized.modify
+ControlCenterItemSceneAction.ActivationInfo.isSynthesized.getter
+property descriptor for ControlCenterItemSceneAction.ActivationInfo.isSynthesized
+ControlCenterItemSceneAction.ActivationInfo.isSynthesized.setter
+ControlCenterItemSceneAction.ActivationInfo.init(from:)
+ControlCenterItemSceneAction.ActivationInfo.encode(to:)
+ControlCenterItemSceneAction.ActivationInfo.init(fromTouch:isSynthesized:)
+ControlCenterItemSceneAction.ActivationInfo.fromTouch.modify
+ControlCenterItemSceneAction.ActivationInfo.fromTouch.getter
+property descriptor for ControlCenterItemSceneAction.ActivationInfo.fromTouch
+ControlCenterItemSceneAction.ActivationInfo.fromTouch.setter
+type metadata accessor for ControlCenterItemSceneAction.ActivationInfo
+nominal type descriptor for ControlCenterItemSceneAction.ActivationInfo
+type metadata for ControlCenterItemSceneAction.ActivationInfo
+protocol conformance descriptor for ControlCenterItemSceneAction.ActivationInfo
+protocol conformance descriptor for ControlCenterItemSceneAction.ActivationInfo
+enum case for ControlCenterItemSceneAction.BSMutableSettingsKeys.encodedAction(_:)
+ControlCenterItemSceneAction.BSMutableSettingsKeys.init(rawValue:)
+ControlCenterItemSceneAction.BSMutableSettingsKeys.rawValue.getter
+property descriptor for ControlCenterItemSceneAction.BSMutableSettingsKeys.rawValue
+type metadata accessor for ControlCenterItemSceneAction.BSMutableSettingsKeys
+nominal type descriptor for ControlCenterItemSceneAction.BSMutableSettingsKeys
+type metadata for ControlCenterItemSceneAction.BSMutableSettingsKeys
+protocol conformance descriptor for ControlCenterItemSceneAction.BSMutableSettingsKeys
+protocol conformance descriptor for ControlCenterItemSceneAction.BSMutableSettingsKeys
+protocol conformance descriptor for ControlCenterItemSceneAction.BSMutableSettingsKeys
+enum case for ControlCenterItemSceneAction.drag(_:)
+ControlCenterItemSceneAction.init(from:)
+enum case for ControlCenterItemSceneAction.open(_:)
+enum case for ControlCenterItemSceneAction.close(_:)
+ControlCenterItemSceneAction.encode(to:)
+enum case for ControlCenterItemSceneAction.toggle(_:)
+ControlCenterItemSceneAction.DragInfo.init(screenLocation:isPressed:)
+ControlCenterItemSceneAction.DragInfo.screenLocation.modify
+ControlCenterItemSceneAction.DragInfo.screenLocation.getter
+property descriptor for ControlCenterItemSceneAction.DragInfo.screenLocation
+ControlCenterItemSceneAction.DragInfo.screenLocation.setter
+ControlCenterItemSceneAction.DragInfo.init(from:)
+ControlCenterItemSceneAction.DragInfo.encode(to:)
+ControlCenterItemSceneAction.DragInfo.isPressed.modify
+ControlCenterItemSceneAction.DragInfo.isPressed.getter
+property descriptor for ControlCenterItemSceneAction.DragInfo.isPressed
+ControlCenterItemSceneAction.DragInfo.isPressed.setter
+type metadata accessor for ControlCenterItemSceneAction.DragInfo
+nominal type descriptor for ControlCenterItemSceneAction.DragInfo
+type metadata for ControlCenterItemSceneAction.DragInfo
+protocol conformance descriptor for ControlCenterItemSceneAction.DragInfo
+protocol conformance descriptor for ControlCenterItemSceneAction.DragInfo
+type metadata accessor for ControlCenterItemSceneAction
+nominal type descriptor for ControlCenterItemSceneAction
+type metadata for ControlCenterItemSceneAction
+protocol conformance descriptor for ControlCenterItemSceneAction
+protocol conformance descriptor for ControlCenterItemSceneAction
+MBCampoWindowHandoverContext.fence.getter
+property descriptor for MBCampoWindowHandoverContext.fence
+MBCampoWindowHandoverContext.init(window:fence:)
+MBCampoWindowHandoverContext.window.getter
+property descriptor for MBCampoWindowHandoverContext.window
+type metadata accessor for MBCampoWindowHandoverContext
+nominal type descriptor for MBCampoWindowHandoverContext
+type metadata for MBCampoWindowHandoverContext
+MBControlCenterDragAssertion.DragUpdatedInfo.isOverMenuBar.modify
+MBControlCenterDragAssertion.DragUpdatedInfo.isOverMenuBar.getter
+property descriptor for MBControlCenterDragAssertion.DragUpdatedInfo.isOverMenuBar
+MBControlCenterDragAssertion.DragUpdatedInfo.isOverMenuBar.setter
+MBControlCenterDragAssertion.DragUpdatedInfo.isFarFromMenuBar.modify
+MBControlCenterDragAssertion.DragUpdatedInfo.isFarFromMenuBar.getter
+property descriptor for MBControlCenterDragAssertion.DragUpdatedInfo.isFarFromMenuBar
+MBControlCenterDragAssertion.DragUpdatedInfo.isFarFromMenuBar.setter
+MBControlCenterDragAssertion.DragUpdatedInfo.init(screenLocation:isOverMenuBar:isFarFromMenuBar:)
+MBControlCenterDragAssertion.DragUpdatedInfo.screenLocation.modify
+MBControlCenterDragAssertion.DragUpdatedInfo.screenLocation.getter
+property descriptor for MBControlCenterDragAssertion.DragUpdatedInfo.screenLocation
+MBControlCenterDragAssertion.DragUpdatedInfo.screenLocation.setter
+type metadata accessor for MBControlCenterDragAssertion.DragUpdatedInfo
+nominal type descriptor for MBControlCenterDragAssertion.DragUpdatedInfo
+type metadata for MBControlCenterDragAssertion.DragUpdatedInfo
+MBControlCenterDragAssertion.DragCompletedInfo.screenLocation.modify
+MBControlCenterDragAssertion.DragCompletedInfo.screenLocation.getter
+property descriptor for MBControlCenterDragAssertion.DragCompletedInfo.screenLocation
+MBControlCenterDragAssertion.DragCompletedInfo.screenLocation.setter
+MBControlCenterDragAssertion.DragCompletedInfo.init(result:screenLocation:)
+MBControlCenterDragAssertion.DragCompletedInfo.result.modify
+MBControlCenterDragAssertion.DragCompletedInfo.result.getter
+property descriptor for MBControlCenterDragAssertion.DragCompletedInfo.result
+MBControlCenterDragAssertion.DragCompletedInfo.result.setter
+type metadata accessor for MBControlCenterDragAssertion.DragCompletedInfo
+nominal type descriptor for MBControlCenterDragAssertion.DragCompletedInfo
+type metadata for MBControlCenterDragAssertion.DragCompletedInfo
+MBControlCenterDragAssertion.DragBeganInfo.init()
+type metadata accessor for MBControlCenterDragAssertion.DragBeganInfo
+nominal type descriptor for MBControlCenterDragAssertion.DragBeganInfo
+type metadata for MBControlCenterDragAssertion.DragBeganInfo
+MBControlCenterDragAssertion.invalidate()
+MBControlCenterDragAssertion.dragBeganHandler.modify
+MBControlCenterDragAssertion.dragBeganHandler.getter
+property descriptor for MBControlCenterDragAssertion.dragBeganHandler
+MBControlCenterDragAssertion.dragBeganHandler.setter
+MBControlCenterDragAssertion.updateDropTarget(_:)
+MBControlCenterDragAssertion.dragUpdatedHandler.modify
+MBControlCenterDragAssertion.dragUpdatedHandler.getter
+property descriptor for MBControlCenterDragAssertion.dragUpdatedHandler
+MBControlCenterDragAssertion.dragUpdatedHandler.setter
+MBControlCenterDragAssertion.dragCompletedHandler.modify
+MBControlCenterDragAssertion.dragCompletedHandler.getter
+property descriptor for MBControlCenterDragAssertion.dragCompletedHandler
+MBControlCenterDragAssertion.dragCompletedHandler.setter
+MBControlCenterDragAssertion.updateBentoGridFrame(_:)
+MBControlCenterDragAssertion.__allocating_init(id:configuration:)
+dispatch thunk of MBControlCenterDragAssertion.__allocating_init(id:configuration:)
+method descriptor for MBControlCenterDragAssertion.__allocating_init(id:configuration:)
+MBControlCenterDragAssertion.init(id:configuration:)
+MBControlCenterDragAssertion.id.getter
+property descriptor for MBControlCenterDragAssertion.id
+enum case for MBControlCenterDragAssertion.Result.droppedInMenuBar(_:)
+enum case for MBControlCenterDragAssertion.Result.droppedInBento(_:)
+enum case for MBControlCenterDragAssertion.Result.removed(_:)
+MBControlCenterDragAssertion.Result.init(rawValue:)
+MBControlCenterDragAssertion.Result.rawValue.getter
+property descriptor for MBControlCenterDragAssertion.Result.rawValue
+enum case for MBControlCenterDragAssertion.Result.cancelled(_:)
+type metadata accessor for MBControlCenterDragAssertion.Result
+nominal type descriptor for MBControlCenterDragAssertion.Result
+type metadata for MBControlCenterDragAssertion.Result
+protocol conformance descriptor for MBControlCenterDragAssertion.Result
+protocol conformance descriptor for MBControlCenterDragAssertion.Result
+protocol conformance descriptor for MBControlCenterDragAssertion.Result
+MBControlCenterDragAssertion.activate()
+type metadata accessor for MBControlCenterDragAssertion
+metaclass for MBControlCenterDragAssertion
+nominal type descriptor for MBControlCenterDragAssertion
+class metadata base offset for MBControlCenterDragAssertion
+method lookup function for MBControlCenterDragAssertion
+type metadata for MBControlCenterDragAssertion
+MBControlCenterDragAssertion.__deallocating_deinit
+MBControlCenterDragAssertion.deinit
+protocol conformance descriptor for MBControlCenterDragAssertion
+MBControlCenterItemAssertion.invalidate()
+MBControlCenterItemAssertion.setHighlight(_:)
+MBControlCenterItemAssertion.__allocating_init(configuration:)
+dispatch thunk of MBControlCenterItemAssertion.__allocating_init(configuration:)
+method descriptor for MBControlCenterItemAssertion.__allocating_init(configuration:)
+MBControlCenterItemAssertion.init(configuration:)
+MBControlCenterItemAssertion.setAccessibilityToken(_:)
+MBControlCenterItemAssertion.id.getter
+property descriptor for MBControlCenterItemAssertion.id
+MBControlCenterItemAssertion.activate()
+MBControlCenterItemAssertion.navigate(in:)
+MBControlCenterItemAssertion.highlight.getter
+property descriptor for MBControlCenterItemAssertion.highlight
+type metadata accessor for MBControlCenterItemAssertion
+metaclass for MBControlCenterItemAssertion
+nominal type descriptor for MBControlCenterItemAssertion
+class metadata base offset for MBControlCenterItemAssertion
+method lookup function for MBControlCenterItemAssertion
+type metadata for MBControlCenterItemAssertion
+MBControlCenterItemAssertion.__deallocating_deinit
+MBControlCenterItemAssertion.deinit
+protocol conformance descriptor for MBControlCenterItemAssertion
+enum case for MBControlCenterItemHighlight.toggledOff(_:)
+static MBControlCenterItemHighlight.== infix(_:_:)
+enum case for MBControlCenterItemHighlight.on(_:)
+MBControlCenterItemHighlight.init(from:)
+enum case for MBControlCenterItemHighlight.Color.systemAccent(_:)
+static MBControlCenterItemHighlight.Color.== infix(_:_:)
+enum case for MBControlCenterItemHighlight.Color.blue(_:)
+MBControlCenterItemHighlight.Color.init(from:)
+MBControlCenterItemHighlight.Color.hash(into:)
+enum case for MBControlCenterItemHighlight.Color.green(_:)
+MBControlCenterItemHighlight.Color.encode(to:)
+enum case for MBControlCenterItemHighlight.Color.indigo(_:)
+enum case for MBControlCenterItemHighlight.Color.orange(_:)
+enum case for MBControlCenterItemHighlight.Color.darkGray(_:)
+MBControlCenterItemHighlight.Color.hashValue.getter
+property descriptor for MBControlCenterItemHighlight.Color.hashValue
+type metadata accessor for MBControlCenterItemHighlight.Color
+nominal type descriptor for MBControlCenterItemHighlight.Color
+type metadata for MBControlCenterItemHighlight.Color
+protocol conformance descriptor for MBControlCenterItemHighlight.Color
+protocol conformance descriptor for MBControlCenterItemHighlight.Color
+protocol conformance descriptor for MBControlCenterItemHighlight.Color
+protocol conformance descriptor for MBControlCenterItemHighlight.Color
+MBControlCenterItemHighlight.encode(to:)
+enum case for MBControlCenterItemHighlight.colored(_:)
+MBControlCenterItemHighlight.encoded()
+enum case for MBControlCenterItemHighlight.regular(_:)
+type metadata accessor for MBControlCenterItemHighlight
+nominal type descriptor for MBControlCenterItemHighlight
+type metadata for MBControlCenterItemHighlight
+protocol conformance descriptor for MBControlCenterItemHighlight
+protocol conformance descriptor for MBControlCenterItemHighlight
+protocol conformance descriptor for MBControlCenterItemHighlight
+MBControlCenterItemHighlight.init(_:)
+VisibilityRestrictionMonitor.stopMonitoring()
+VisibilityRestrictionMonitor.startMonitoring()
+VisibilityRestrictionMonitor.delegate.modify
+VisibilityRestrictionMonitor.delegate.getter
+property descriptor for VisibilityRestrictionMonitor.delegate
+VisibilityRestrictionMonitor.delegate.setter
+VisibilityRestrictionMonitor.__allocating_init()
+dispatch thunk of VisibilityRestrictionMonitor.__allocating_init()
+method descriptor for VisibilityRestrictionMonitor.__allocating_init()
+VisibilityRestrictionMonitor.init()
+type metadata accessor for VisibilityRestrictionMonitor
+metaclass for VisibilityRestrictionMonitor
+nominal type descriptor for VisibilityRestrictionMonitor
+class metadata base offset for VisibilityRestrictionMonitor
+method lookup function for VisibilityRestrictionMonitor
+type metadata for VisibilityRestrictionMonitor
+VisibilityRestrictionMonitor.__deallocating_deinit
+VisibilityRestrictionMonitor.deinit
+enum case for MBCampoTakeoverOwnershipState.client(_:)
+enum case for MBCampoTakeoverOwnershipState.server(_:)
+MBCampoTakeoverOwnershipState.init(rawValue:)
+MBCampoTakeoverOwnershipState.rawValue.getter
+property descriptor for MBCampoTakeoverOwnershipState.rawValue
+type metadata accessor for MBCampoTakeoverOwnershipState
+nominal type descriptor for MBCampoTakeoverOwnershipState
+type metadata for MBCampoTakeoverOwnershipState
+protocol conformance descriptor for MBCampoTakeoverOwnershipState
+protocol conformance descriptor for MBCampoTakeoverOwnershipState
+protocol conformance descriptor for MBCampoTakeoverOwnershipState
+protocol conformance descriptor for MBCampoTakeoverOwnershipState
+protocol conformance descriptor for MBCampoTakeoverOwnershipState
+MBControlCenterDragAssertionID.description.getter
+property descriptor for MBControlCenterDragAssertionID.description
+static MBControlCenterDragAssertionID.== infix(_:_:)
+MBControlCenterDragAssertionID.init(from:)
+MBControlCenterDragAssertionID.hash(into:)
+MBControlCenterDragAssertionID.encode(to:)
+MBControlCenterDragAssertionID.rawValue.modify
+MBControlCenterDragAssertionID.rawValue.getter
+property descriptor for MBControlCenterDragAssertionID.rawValue
+MBControlCenterDragAssertionID.rawValue.setter
+MBControlCenterDragAssertionID.hashValue.getter
+property descriptor for MBControlCenterDragAssertionID.hashValue
+MBControlCenterDragAssertionID.init()
+type metadata accessor for MBControlCenterDragAssertionID
+nominal type descriptor for MBControlCenterDragAssertionID
+type metadata for MBControlCenterDragAssertionID
+protocol conformance descriptor for MBControlCenterDragAssertionID
+protocol conformance descriptor for MBControlCenterDragAssertionID
+protocol conformance descriptor for MBControlCenterDragAssertionID
+protocol conformance descriptor for MBControlCenterDragAssertionID
+protocol conformance descriptor for MBControlCenterDragAssertionID
+MBControlCenterDragAssertionID.init(_:)
+MBControlCenterDragViewProvider.init<A, B>(menuBarView:bentoBoxView:)
+MBControlCenterDragViewProvider.init<A>(bentoBoxView:)
+type metadata accessor for MBControlCenterDragViewProvider
+nominal type descriptor for MBControlCenterDragViewProvider
+type metadata for MBControlCenterDragViewProvider
+MBControlCenterItemViewProvider.init<A, B>(menuBarView:bentoBoxView:)
+MBControlCenterItemViewProvider.init<A>(menuBarView:)
+type metadata accessor for MBControlCenterItemViewProvider
+nominal type descriptor for MBControlCenterItemViewProvider
+type metadata for MBControlCenterItemViewProvider
+protocol descriptor for MBSystemBannerAssertionDelegate
+dispatch thunk of MBSystemBannerAssertionDelegate.bannerAssertion(_:didAppearWith:)
+method descriptor for MBSystemBannerAssertionDelegate.bannerAssertion(_:didAppearWith:)
+dispatch thunk of MBSystemBannerAssertionDelegate.bannerAssertion(_:performDismiss:completion:)
+method descriptor for MBSystemBannerAssertionDelegate.bannerAssertion(_:performDismiss:completion:)
+protocol requirements base descriptor for MBSystemBannerAssertionDelegate
+protocol conformance descriptor for MBSystemBannerServiceDefinition
+static MBSystemBannerServiceDefinition.entitlement.getter
+property descriptor for static MBSystemBannerServiceDefinition.entitlement
+static MBSystemBannerServiceDefinition.serviceName.getter
+property descriptor for static MBSystemBannerServiceDefinition.serviceName
+static MBSystemBannerServiceDefinition.domain.getter
+property descriptor for static MBSystemBannerServiceDefinition.domain
+MBSystemBannerServiceDefinition.init()
+type metadata accessor for MBSystemBannerServiceDefinition
+nominal type descriptor for MBSystemBannerServiceDefinition
+type metadata for MBSystemBannerServiceDefinition
+dispatch thunk of HostedControlCenterDragComponent.dragID.getter
+method descriptor for HostedControlCenterDragComponent.dragID.getter
+property descriptor for HostedControlCenterDragComponent.dragID
+HostedControlCenterDragComponent.__allocating_init()
+HostedControlCenterDragComponent.init()
+type metadata accessor for HostedControlCenterDragComponent
+nominal type descriptor for HostedControlCenterDragComponent
+class metadata base offset for HostedControlCenterDragComponent
+method lookup function for HostedControlCenterDragComponent
+type metadata for HostedControlCenterDragComponent
+HostedControlCenterDragComponent.__deallocating_deinit
+HostedControlCenterDragExtension.__allocating_init()
+HostedControlCenterDragExtension.init()
+type metadata accessor for HostedControlCenterDragExtension
+nominal type descriptor for HostedControlCenterDragExtension
+class metadata base offset for HostedControlCenterDragExtension
+type metadata for HostedControlCenterDragExtension
+HostedControlCenterDragExtension.__deallocating_deinit
+dispatch thunk of HostedControlCenterItemComponent.isHighlighted.modify
+method descriptor for HostedControlCenterItemComponent.isHighlighted.modify
+dispatch thunk of HostedControlCenterItemComponent.isHighlighted.getter
+method descriptor for HostedControlCenterItemComponent.isHighlighted.getter
+property descriptor for HostedControlCenterItemComponent.isHighlighted
+dispatch thunk of HostedControlCenterItemComponent.isHighlighted.setter
+method descriptor for HostedControlCenterItemComponent.isHighlighted.setter
+dispatch thunk of HostedControlCenterItemComponent.isLiveInstance.getter
+method descriptor for HostedControlCenterItemComponent.isLiveInstance.getter
+property descriptor for HostedControlCenterItemComponent.isLiveInstance
+dispatch thunk of HostedControlCenterItemComponent.isOnCurrentSpace.getter
+method descriptor for HostedControlCenterItemComponent.isOnCurrentSpace.getter
+property descriptor for HostedControlCenterItemComponent.isOnCurrentSpace
+dispatch thunk of HostedControlCenterItemComponent.hasActiveAppearance.getter
+method descriptor for HostedControlCenterItemComponent.hasActiveAppearance.getter
+property descriptor for HostedControlCenterItemComponent.hasActiveAppearance
+dispatch thunk of HostedControlCenterItemComponent.frame.getter
+method descriptor for HostedControlCenterItemComponent.frame.getter
+property descriptor for HostedControlCenterItemComponent.frame
+dispatch thunk of HostedControlCenterItemComponent.itemID.getter
+method descriptor for HostedControlCenterItemComponent.itemID.getter
+property descriptor for HostedControlCenterItemComponent.itemID
+dispatch thunk of HostedControlCenterItemComponent.displayID.getter
+method descriptor for HostedControlCenterItemComponent.displayID.getter
+property descriptor for HostedControlCenterItemComponent.displayID
+dispatch thunk of HostedControlCenterItemComponent.isPressed.getter
+method descriptor for HostedControlCenterItemComponent.isPressed.getter
+property descriptor for HostedControlCenterItemComponent.isPressed
+HostedControlCenterItemComponent.__allocating_init()
+HostedControlCenterItemComponent.init()
+type metadata accessor for HostedControlCenterItemComponent
+nominal type descriptor for HostedControlCenterItemComponent
+class metadata base offset for HostedControlCenterItemComponent
+method lookup function for HostedControlCenterItemComponent
+type metadata for HostedControlCenterItemComponent
+HostedControlCenterItemComponent.__deallocating_deinit
+HostedControlCenterItemExtension.__allocating_init()
+HostedControlCenterItemExtension.init()
+type metadata accessor for HostedControlCenterItemExtension
+nominal type descriptor for HostedControlCenterItemExtension
+class metadata base offset for HostedControlCenterItemExtension
+type metadata for HostedControlCenterItemExtension
+HostedControlCenterItemExtension.__deallocating_deinit
+protocol descriptor for MBCampoTakeoverAssertionDelegate
+dispatch thunk of MBCampoTakeoverAssertionDelegate.campoTakeoverAssertion(_:didInvalidateWith:)
+method descriptor for MBCampoTakeoverAssertionDelegate.campoTakeoverAssertion(_:didInvalidateWith:)
+dispatch thunk of MBCampoTakeoverAssertionDelegate.campoTakeoverAssertion(_:didChangeOwnershipState:)
+method descriptor for MBCampoTakeoverAssertionDelegate.campoTakeoverAssertion(_:didChangeOwnershipState:)
+protocol requirements base descriptor for MBCampoTakeoverAssertionDelegate
+MBControlCenterDragConfiguration.menuBarItemOffset.modify
+MBControlCenterDragConfiguration.menuBarItemOffset.getter
+property descriptor for MBControlCenterDragConfiguration.menuBarItemOffset
+MBControlCenterDragConfiguration.menuBarItemOffset.setter
+MBControlCenterDragConfiguration.menuBarItemSize.modify
+MBControlCenterDragConfiguration.menuBarItemSize.getter
+property descriptor for MBControlCenterDragConfiguration.menuBarItemSize
+MBControlCenterDragConfiguration.menuBarItemSize.setter
+MBControlCenterDragConfiguration.bentoBoxSize.modify
+MBControlCenterDragConfiguration.bentoBoxSize.getter
+property descriptor for MBControlCenterDragConfiguration.bentoBoxSize
+MBControlCenterDragConfiguration.bentoBoxSize.setter
+MBControlCenterDragConfiguration.init(viewProvider:displayableID:persistenceID:bentoBoxSize:menuBarItemSize:initialLocation:bentoBoxItemOffset:menuBarItemOffset:source:displayID:bentoGridFrame:)
+MBControlCenterDragConfiguration.viewProvider.modify
+MBControlCenterDragConfiguration.viewProvider.getter
+property descriptor for MBControlCenterDragConfiguration.viewProvider
+MBControlCenterDragConfiguration.viewProvider.setter
+MBControlCenterDragConfiguration.displayableID.modify
+MBControlCenterDragConfiguration.displayableID.getter
+property descriptor for MBControlCenterDragConfiguration.displayableID
+MBControlCenterDragConfiguration.displayableID.setter
+MBControlCenterDragConfiguration.persistenceID.modify
+MBControlCenterDragConfiguration.persistenceID.getter
+property descriptor for MBControlCenterDragConfiguration.persistenceID
+MBControlCenterDragConfiguration.persistenceID.setter
+MBControlCenterDragConfiguration.bentoGridFrame.modify
+MBControlCenterDragConfiguration.bentoGridFrame.getter
+property descriptor for MBControlCenterDragConfiguration.bentoGridFrame
+MBControlCenterDragConfiguration.bentoGridFrame.setter
+MBControlCenterDragConfiguration.initialLocation.modify
+MBControlCenterDragConfiguration.initialLocation.getter
+property descriptor for MBControlCenterDragConfiguration.initialLocation
+MBControlCenterDragConfiguration.initialLocation.setter
+MBControlCenterDragConfiguration.bentoBoxItemOffset.modify
+MBControlCenterDragConfiguration.bentoBoxItemOffset.getter
+property descriptor for MBControlCenterDragConfiguration.bentoBoxItemOffset
+MBControlCenterDragConfiguration.bentoBoxItemOffset.setter
+MBControlCenterDragConfiguration.source.modify
+MBControlCenterDragConfiguration.source.getter
+property descriptor for MBControlCenterDragConfiguration.source
+MBControlCenterDragConfiguration.source.setter
+MBControlCenterDragConfiguration.displayID.modify
+MBControlCenterDragConfiguration.displayID.getter
+property descriptor for MBControlCenterDragConfiguration.displayID
+MBControlCenterDragConfiguration.displayID.setter
+type metadata accessor for MBControlCenterDragConfiguration
+nominal type descriptor for MBControlCenterDragConfiguration
+type metadata for MBControlCenterDragConfiguration
+MBControlCenterItemConfiguration.init(behavior:sortOrder:isPrimary:isSpringLoaded:canDropOnBentoBox:highlight:displayableID:persistenceID:viewProvider:systemIdentifier:)
+MBControlCenterItemConfiguration.init(behavior:sortOrder:isPrimary:highlight:displayableID:persistenceID:viewProvider:systemIdentifier:)
+MBControlCenterItemConfiguration.init(behavior:sortOrder:isPrimary:highlight:persistenceID:viewProvider:systemIdentifier:)
+MBControlCenterItemConfiguration.init(behavior:sortOrder:isPrimary:highlight:persistenceID:viewProvider:)
+type metadata accessor for MBControlCenterItemConfiguration
+nominal type descriptor for MBControlCenterItemConfiguration
+type metadata for MBControlCenterItemConfiguration
+MBSystemBannerKeepAliveAssertion.invalidate()
+type metadata accessor for MBSystemBannerKeepAliveAssertion
+metaclass for MBSystemBannerKeepAliveAssertion
+nominal type descriptor for MBSystemBannerKeepAliveAssertion
+class metadata base offset for MBSystemBannerKeepAliveAssertion
+method lookup function for MBSystemBannerKeepAliveAssertion
+type metadata for MBSystemBannerKeepAliveAssertion
+MBSystemBannerKeepAliveAssertion.__deallocating_deinit
+MBSystemBannerKeepAliveAssertion.deinit
+protocol conformance descriptor for AVModuleProviderSceneViewRegistry
+static AVModuleProviderSceneViewRegistry.shared.getter
+property descriptor for static AVModuleProviderSceneViewRegistry.shared
+type metadata accessor for AVModuleProviderSceneViewRegistry
+metaclass for AVModuleProviderSceneViewRegistry
+nominal type descriptor for AVModuleProviderSceneViewRegistry
+class metadata base offset for AVModuleProviderSceneViewRegistry
+method lookup function for AVModuleProviderSceneViewRegistry
+type metadata for AVModuleProviderSceneViewRegistry
+AVModuleProviderSceneViewRegistry.__deallocating_deinit
+AVModuleProviderSceneViewRegistry.deinit
+enum case for MBCampoTakeoverInvalidationReason.unentitled(_:)
+enum case for MBCampoTakeoverInvalidationReason.connectionLost(_:)
+enum case for MBCampoTakeoverInvalidationReason.displayRemoved(_:)
+enum case for MBCampoTakeoverInvalidationReason.controllerInvalidated(_:)
+MBCampoTakeoverInvalidationReason.init(rawValue:)
+MBCampoTakeoverInvalidationReason.rawValue.getter
+property descriptor for MBCampoTakeoverInvalidationReason.rawValue
+type metadata accessor for MBCampoTakeoverInvalidationReason
+nominal type descriptor for MBCampoTakeoverInvalidationReason
+type metadata for MBCampoTakeoverInvalidationReason
+protocol conformance descriptor for MBCampoTakeoverInvalidationReason
+protocol conformance descriptor for MBCampoTakeoverInvalidationReason
+protocol conformance descriptor for MBCampoTakeoverInvalidationReason
+protocol conformance descriptor for MBCampoTakeoverInvalidationReason
+protocol conformance descriptor for MBCampoTakeoverInvalidationReason
+MBControlCenterDragSessionRequest.assertionID.getter
+property descriptor for MBControlCenterDragSessionRequest.assertionID
+MBControlCenterDragSessionRequest.displayableID.getter
+property descriptor for MBControlCenterDragSessionRequest.displayableID
+MBControlCenterDragSessionRequest.topLeftOffset.getter
+property descriptor for MBControlCenterDragSessionRequest.topLeftOffset
+MBControlCenterDragSessionRequest.screenLocation.getter
+property descriptor for MBControlCenterDragSessionRequest.screenLocation
+MBControlCenterDragSessionRequest.draggedItemSize.getter
+property descriptor for MBControlCenterDragSessionRequest.draggedItemSize
+MBControlCenterDragSessionRequest.displayID.getter
+property descriptor for MBControlCenterDragSessionRequest.displayID
+type metadata accessor for MBControlCenterDragSessionRequest
+nominal type descriptor for MBControlCenterDragSessionRequest
+type metadata for MBControlCenterDragSessionRequest
+protocol conformance descriptor for MBAVModuleProviderServiceDefinition
+static MBAVModuleProviderServiceDefinition.entitlement.getter
+property descriptor for static MBAVModuleProviderServiceDefinition.entitlement
+static MBAVModuleProviderServiceDefinition.serviceName.getter
+property descriptor for static MBAVModuleProviderServiceDefinition.serviceName
+static MBAVModuleProviderServiceDefinition.domain.getter
+property descriptor for static MBAVModuleProviderServiceDefinition.domain
+MBAVModuleProviderServiceDefinition.init()
+type metadata accessor for MBAVModuleProviderServiceDefinition
+nominal type descriptor for MBAVModuleProviderServiceDefinition
+type metadata for MBAVModuleProviderServiceDefinition
+MBCenterHUDPrimaryTakeoverAssertion.invalidate()
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAssertion
+MBCenterHUDPrimaryTakeoverAssertion.clientProperties.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAssertion.clientProperties
+MBCenterHUDPrimaryTakeoverAssertion.acquisitionUrgency.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAssertion.acquisitionUrgency
+MBCenterHUDPrimaryTakeoverAssertion.ownershipUpdateHandler.modify
+MBCenterHUDPrimaryTakeoverAssertion.ownershipUpdateHandler.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAssertion.ownershipUpdateHandler
+MBCenterHUDPrimaryTakeoverAssertion.ownershipUpdateHandler.setter
+MBCenterHUDPrimaryTakeoverAssertion.id.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAssertion.id
+MBCenterHUDPrimaryTakeoverAssertion.update(clientProperties:fence:)
+MBCenterHUDPrimaryTakeoverAssertion.display.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAssertion.display
+MBCenterHUDPrimaryTakeoverAssertion.activate()
+MBCenterHUDPrimaryTakeoverAssertion.ownership.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAssertion.ownership
+type metadata accessor for MBCenterHUDPrimaryTakeoverAssertion
+metaclass for MBCenterHUDPrimaryTakeoverAssertion
+nominal type descriptor for MBCenterHUDPrimaryTakeoverAssertion
+class metadata base offset for MBCenterHUDPrimaryTakeoverAssertion
+method lookup function for MBCenterHUDPrimaryTakeoverAssertion
+type metadata for MBCenterHUDPrimaryTakeoverAssertion
+MBCenterHUDPrimaryTakeoverAssertion.__deallocating_deinit
+MBCenterHUDPrimaryTakeoverAssertion.deinit
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAssertion
+enum case for MBCenterHUDPrimaryTakeoverOwnership.invalidated(_:)
+static MBCenterHUDPrimaryTakeoverOwnership.== infix(_:_:)
+enum case for MBCenterHUDPrimaryTakeoverOwnership.owned(_:)
+enum case for MBCenterHUDPrimaryTakeoverOwnership.refused(_:)
+enum case for MBCenterHUDPrimaryTakeoverOwnership.deferred(_:)
+MBCenterHUDPrimaryTakeoverOwnership.isPending.getter
+property descriptor for MBCenterHUDPrimaryTakeoverOwnership.isPending
+enum case for MBCenterHUDPrimaryTakeoverOwnership.preparing(_:)
+type metadata accessor for MBCenterHUDPrimaryTakeoverOwnership
+nominal type descriptor for MBCenterHUDPrimaryTakeoverOwnership
+type metadata for MBCenterHUDPrimaryTakeoverOwnership
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverOwnership
+enum case for MBControlCenterSystemItemIdentifier.primaryBentoBox(_:)
+enum case for MBControlCenterSystemItemIdentifier.screenMirroring(_:)
+enum case for MBControlCenterSystemItemIdentifier.addNewBentoBoxButton(_:)
+enum case for MBControlCenterSystemItemIdentifier.wifi(_:)
+enum case for MBControlCenterSystemItemIdentifier.clock(_:)
+enum case for MBControlCenterSystemItemIdentifier.volume(_:)
+enum case for MBControlCenterSystemItemIdentifier.battery(_:)
+static MBControlCenterSystemItemIdentifier.allCases.getter
+property descriptor for static MBControlCenterSystemItemIdentifier.allCases
+enum case for MBControlCenterSystemItemIdentifier.bentoBox(_:)
+enum case for MBControlCenterSystemItemIdentifier.displays(_:)
+enum case for MBControlCenterSystemItemIdentifier.keyboard(_:)
+MBControlCenterSystemItemIdentifier.init(rawValue:)
+MBControlCenterSystemItemIdentifier.rawValue.getter
+property descriptor for MBControlCenterSystemItemIdentifier.rawValue
+enum case for MBControlCenterSystemItemIdentifier.bluetooth(_:)
+type metadata accessor for MBControlCenterSystemItemIdentifier
+nominal type descriptor for MBControlCenterSystemItemIdentifier
+type metadata for MBControlCenterSystemItemIdentifier
+protocol conformance descriptor for MBControlCenterSystemItemIdentifier
+protocol conformance descriptor for MBControlCenterSystemItemIdentifier
+protocol conformance descriptor for MBControlCenterSystemItemIdentifier
+protocol conformance descriptor for MBControlCenterSystemItemIdentifier
+dispatch thunk of HostedIntegratedObstructionComponent.anchorStyle.getter
+method descriptor for HostedIntegratedObstructionComponent.anchorStyle.getter
+property descriptor for HostedIntegratedObstructionComponent.anchorStyle
+dispatch thunk of HostedIntegratedObstructionComponent.cornerRadius.getter
+method descriptor for HostedIntegratedObstructionComponent.cornerRadius.getter
+property descriptor for HostedIntegratedObstructionComponent.cornerRadius
+dispatch thunk of HostedIntegratedObstructionComponent.rectCoordinateSpace.getter
+method descriptor for HostedIntegratedObstructionComponent.rectCoordinateSpace.getter
+property descriptor for HostedIntegratedObstructionComponent.rectCoordinateSpace
+dispatch thunk of HostedIntegratedObstructionComponent.rect.getter
+method descriptor for HostedIntegratedObstructionComponent.rect.getter
+property descriptor for HostedIntegratedObstructionComponent.rect
+HostedIntegratedObstructionComponent.__allocating_init()
+HostedIntegratedObstructionComponent.init()
+type metadata accessor for HostedIntegratedObstructionComponent
+nominal type descriptor for HostedIntegratedObstructionComponent
+class metadata base offset for HostedIntegratedObstructionComponent
+method lookup function for HostedIntegratedObstructionComponent
+type metadata for HostedIntegratedObstructionComponent
+HostedIntegratedObstructionComponent.__deallocating_deinit
+HostedIntegratedObstructionExtension.__allocating_init()
+HostedIntegratedObstructionExtension.init()
+type metadata accessor for HostedIntegratedObstructionExtension
+nominal type descriptor for HostedIntegratedObstructionExtension
+class metadata base offset for HostedIntegratedObstructionExtension
+type metadata for HostedIntegratedObstructionExtension
+HostedIntegratedObstructionExtension.__deallocating_deinit
+protocol descriptor for VisibilityRestrictionMonitorDelegate
+dispatch thunk of VisibilityRestrictionMonitorDelegate.visibilityRestrictionMonitor(_:didChangeState:)
+method descriptor for VisibilityRestrictionMonitorDelegate.visibilityRestrictionMonitor(_:didChangeState:)
+protocol requirements base descriptor for VisibilityRestrictionMonitorDelegate
+static MBCenterHUDPrimaryTakeoverAssertionID.== infix(_:_:)
+MBCenterHUDPrimaryTakeoverAssertionID.init(from:)
+MBCenterHUDPrimaryTakeoverAssertionID.hash(into:)
+MBCenterHUDPrimaryTakeoverAssertionID.encode(to:)
+MBCenterHUDPrimaryTakeoverAssertionID.rawValue.modify
+MBCenterHUDPrimaryTakeoverAssertionID.rawValue.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAssertionID.rawValue
+MBCenterHUDPrimaryTakeoverAssertionID.rawValue.setter
+MBCenterHUDPrimaryTakeoverAssertionID.init(rawValue:)
+MBCenterHUDPrimaryTakeoverAssertionID.hashValue.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAssertionID.hashValue
+MBCenterHUDPrimaryTakeoverAssertionID.init()
+type metadata accessor for MBCenterHUDPrimaryTakeoverAssertionID
+nominal type descriptor for MBCenterHUDPrimaryTakeoverAssertionID
+type metadata for MBCenterHUDPrimaryTakeoverAssertionID
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAssertionID
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAssertionID
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAssertionID
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAssertionID
+protocol conformance descriptor for MBControlCenterItemsServiceDefinition
+static MBControlCenterItemsServiceDefinition.entitlement.getter
+property descriptor for static MBControlCenterItemsServiceDefinition.entitlement
+static MBControlCenterItemsServiceDefinition.serviceName.getter
+property descriptor for static MBControlCenterItemsServiceDefinition.serviceName
+static MBControlCenterItemsServiceDefinition.domain.getter
+property descriptor for static MBControlCenterItemsServiceDefinition.domain
+MBControlCenterItemsServiceDefinition.init()
+type metadata accessor for MBControlCenterItemsServiceDefinition
+nominal type descriptor for MBControlCenterItemsServiceDefinition
+type metadata for MBControlCenterItemsServiceDefinition
+enum case for MBCenterHUDPrimaryTakeoverOwnershipXPC.displayRemoved(_:)
+enum case for MBCenterHUDPrimaryTakeoverOwnershipXPC.owned(_:)
+enum case for MBCenterHUDPrimaryTakeoverOwnershipXPC.refused(_:)
+enum case for MBCenterHUDPrimaryTakeoverOwnershipXPC.deferred(_:)
+MBCenterHUDPrimaryTakeoverOwnershipXPC.init(rawValue:)
+MBCenterHUDPrimaryTakeoverOwnershipXPC.rawValue.getter
+property descriptor for MBCenterHUDPrimaryTakeoverOwnershipXPC.rawValue
+enum case for MBCenterHUDPrimaryTakeoverOwnershipXPC.preparing(_:)
+type metadata accessor for MBCenterHUDPrimaryTakeoverOwnershipXPC
+nominal type descriptor for MBCenterHUDPrimaryTakeoverOwnershipXPC
+type metadata for MBCenterHUDPrimaryTakeoverOwnershipXPC
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverOwnershipXPC
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverOwnershipXPC
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverOwnershipXPC
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverServiceDefinition
+static MBCenterHUDPrimaryTakeoverServiceDefinition.entitlement.getter
+property descriptor for static MBCenterHUDPrimaryTakeoverServiceDefinition.entitlement
+static MBCenterHUDPrimaryTakeoverServiceDefinition.serviceName.getter
+property descriptor for static MBCenterHUDPrimaryTakeoverServiceDefinition.serviceName
+static MBCenterHUDPrimaryTakeoverServiceDefinition.legacyEntitlement.getter
+property descriptor for static MBCenterHUDPrimaryTakeoverServiceDefinition.legacyEntitlement
+static MBCenterHUDPrimaryTakeoverServiceDefinition.domain.getter
+property descriptor for static MBCenterHUDPrimaryTakeoverServiceDefinition.domain
+MBCenterHUDPrimaryTakeoverServiceDefinition.init()
+type metadata accessor for MBCenterHUDPrimaryTakeoverServiceDefinition
+nominal type descriptor for MBCenterHUDPrimaryTakeoverServiceDefinition
+type metadata for MBCenterHUDPrimaryTakeoverServiceDefinition
+MBCenterHUDPrimaryTakeoverAcquisitionUrgency.init(rawValue:)
+MBCenterHUDPrimaryTakeoverAcquisitionUrgency.rawValue.getter
+property descriptor for MBCenterHUDPrimaryTakeoverAcquisitionUrgency.rawValue
+enum case for MBCenterHUDPrimaryTakeoverAcquisitionUrgency.immediate(_:)
+enum case for MBCenterHUDPrimaryTakeoverAcquisitionUrgency.whenReady(_:)
+type metadata accessor for MBCenterHUDPrimaryTakeoverAcquisitionUrgency
+nominal type descriptor for MBCenterHUDPrimaryTakeoverAcquisitionUrgency
+type metadata for MBCenterHUDPrimaryTakeoverAcquisitionUrgency
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAcquisitionUrgency
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAcquisitionUrgency
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAcquisitionUrgency
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAcquisitionUrgency
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverAcquisitionUrgency
+enum case for MBCenterHUDPrimaryTakeoverInvalidationReason.connectionLost(_:)
+enum case for MBCenterHUDPrimaryTakeoverInvalidationReason.displayRemoved(_:)
+enum case for MBCenterHUDPrimaryTakeoverInvalidationReason.controllerInvalidated(_:)
+MBCenterHUDPrimaryTakeoverInvalidationReason.init(rawValue:)
+MBCenterHUDPrimaryTakeoverInvalidationReason.rawValue.getter
+property descriptor for MBCenterHUDPrimaryTakeoverInvalidationReason.rawValue
+type metadata accessor for MBCenterHUDPrimaryTakeoverInvalidationReason
+nominal type descriptor for MBCenterHUDPrimaryTakeoverInvalidationReason
+type metadata for MBCenterHUDPrimaryTakeoverInvalidationReason
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverInvalidationReason
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverInvalidationReason
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverInvalidationReason
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverInvalidationReason
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverInvalidationReason
+enum case for MBCenterHUDPrimaryTakeoverPresentationSource.directGesture(_:)
+static MBCenterHUDPrimaryTakeoverPresentationSource.== infix(_:_:)
+MBCenterHUDPrimaryTakeoverPresentationSource.init(from:)
+MBCenterHUDPrimaryTakeoverPresentationSource.hash(into:)
+MBCenterHUDPrimaryTakeoverPresentationSource.encode(to:)
+enum case for MBCenterHUDPrimaryTakeoverPresentationSource.indirect(_:)
+MBCenterHUDPrimaryTakeoverPresentationSource.hashValue.getter
+property descriptor for MBCenterHUDPrimaryTakeoverPresentationSource.hashValue
+type metadata accessor for MBCenterHUDPrimaryTakeoverPresentationSource
+nominal type descriptor for MBCenterHUDPrimaryTakeoverPresentationSource
+type metadata for MBCenterHUDPrimaryTakeoverPresentationSource
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverPresentationSource
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverPresentationSource
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverPresentationSource
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverPresentationSource
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.init(obstruction:inertPill:)
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.obstruction.modify
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.obstruction.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfiguration.obstruction
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.obstruction.setter
+static MBCenterHUDPrimaryTakeoverDisplayConfiguration.== infix(_:_:)
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.resizeAnimation.modify
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.resizeAnimation.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.resizeAnimation
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.resizeAnimation.setter
+static MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.== infix(_:_:)
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.init(frame:resizeAnimation:)
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.frame.modify
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.frame.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.frame
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region.frame.setter
+type metadata accessor for MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region
+nominal type descriptor for MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region
+type metadata for MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverDisplayConfiguration.Region
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.inertPill.modify
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.inertPill.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfiguration.inertPill
+MBCenterHUDPrimaryTakeoverDisplayConfiguration.inertPill.setter
+type metadata accessor for MBCenterHUDPrimaryTakeoverDisplayConfiguration
+nominal type descriptor for MBCenterHUDPrimaryTakeoverDisplayConfiguration
+type metadata for MBCenterHUDPrimaryTakeoverDisplayConfiguration
+protocol conformance descriptor for MBCenterHUDPrimaryTakeoverDisplayConfiguration
+EdgeInsets.init(_:)
+EnvironmentValues.hostedMetrics.modify
+EnvironmentValues.hostedMetrics.getter
+property descriptor for EnvironmentValues.hostedMetrics
+EnvironmentValues.hostedMetrics.setter
+EnvironmentValues.hostedObstruction.modify
+EnvironmentValues.hostedObstruction.getter
+property descriptor for EnvironmentValues.hostedObstruction
+EnvironmentValues.hostedObstruction.setter
+EnvironmentValues.controlCenterItemID.modify
+EnvironmentValues.controlCenterItemID.getter
+property descriptor for EnvironmentValues.controlCenterItemID
+EnvironmentValues.controlCenterItemID.setter
+EnvironmentValues.campoObstructionRect.modify
+EnvironmentValues.campoObstructionRect.getter
+property descriptor for EnvironmentValues.campoObstructionRect
+EnvironmentValues.campoObstructionRect.setter
+EnvironmentValues.campoResizeAnimation.modify
+EnvironmentValues.campoResizeAnimation.getter
+property descriptor for EnvironmentValues.campoResizeAnimation
+EnvironmentValues.campoResizeAnimation.setter
+EnvironmentValues.controlCenterItemFrame.modify
+EnvironmentValues.controlCenterItemFrame.getter
+property descriptor for EnvironmentValues.controlCenterItemFrame
+EnvironmentValues.controlCenterItemFrame.setter
+EnvironmentValues.hostedSceneIsForeground.modify
+EnvironmentValues.hostedSceneIsForeground.getter
+property descriptor for EnvironmentValues.hostedSceneIsForeground
+EnvironmentValues.hostedSceneIsForeground.setter
+EnvironmentValues.controlCenterItemIsPressed.modify
+EnvironmentValues.controlCenterItemIsPressed.getter
+property descriptor for EnvironmentValues.controlCenterItemIsPressed
+EnvironmentValues.controlCenterItemIsPressed.setter
+EnvironmentValues.controlCenterItemIsLiveInstance.modify
+EnvironmentValues.controlCenterItemIsLiveInstance.getter
+property descriptor for EnvironmentValues.controlCenterItemIsLiveInstance
+EnvironmentValues.controlCenterItemIsLiveInstance.setter
+EnvironmentValues.controlCenterItemIsOnCurrentSpace.modify
+EnvironmentValues.controlCenterItemIsOnCurrentSpace.getter
+property descriptor for EnvironmentValues.controlCenterItemIsOnCurrentSpace
+EnvironmentValues.controlCenterItemIsOnCurrentSpace.setter
+EnvironmentValues.controlCenterItemHasActiveAppearance.modify
+EnvironmentValues.controlCenterItemHasActiveAppearance.getter
+property descriptor for EnvironmentValues.controlCenterItemHasActiveAppearance
+EnvironmentValues.controlCenterItemHasActiveAppearance.setter
+View.controlCenterMenuBarItemOpenHandler(_:)
+opaque type descriptor for <<opaque return type of View.controlCenterMenuBarItemOpenHandler(_:)>>
+View.controlCenterMenuBarItemOpenHandler(_:)
+opaque type descriptor for <<opaque return type of View.controlCenterMenuBarItemOpenHandler(_:)>>
+View.controlCenterMenuBarItemCloseHandler(_:)
+opaque type descriptor for <<opaque return type of View.controlCenterMenuBarItemCloseHandler(_:)>>
+View.controlCenterMenuBarItemToggleHandler(_:)
+opaque type descriptor for <<opaque return type of View.controlCenterMenuBarItemToggleHandler(_:)>>
+View.controlCenterMenuBarItemToggleHandler(_:)
+opaque type descriptor for <<opaque return type of View.controlCenterMenuBarItemToggleHandler(_:)>>
+View.controlCenterMenuBarItemOpenContextMenuHandler(_:)
+opaque type descriptor for <<opaque return type of View.controlCenterMenuBarItemOpenContextMenuHandler(_:)>>
+View.onControlCenterMenuBarItemDrag(_:)
+opaque type descriptor for <<opaque return type of View.onControlCenterMenuBarItemDrag(_:)>>
+View.hostedKeyLineTint(_:)
+opaque type descriptor for <<opaque return type of View.hostedKeyLineTint(_:)>>
+View.preferredContainerShape(_:)
+opaque type descriptor for <<opaque return type of View.preferredContainerShape(_:)>>
+View.hostedControlCenterItemHighlighted(_:)
+opaque type descriptor for <<opaque return type of View.hostedControlCenterItemHighlighted(_:)>>
+MBCampoSessionState.description.getter
+property descriptor for MBCampoSessionState.description
+protocol conformance descriptor for MBCampoSessionState
+MBControlCenterItemAssertionXPC.assertionID.getter
+property descriptor for MBControlCenterItemAssertionXPC.assertionID
+direct field offset for MBControlCenterItemAssertionXPC.assertionID
+MBControlCenterItemAssertionXPC.displayableID.getter
+property descriptor for MBControlCenterItemAssertionXPC.displayableID
+direct field offset for MBControlCenterItemAssertionXPC.displayableID
+MBControlCenterItemAssertionXPC.persistenceID.getter
+property descriptor for MBControlCenterItemAssertionXPC.persistenceID
+direct field offset for MBControlCenterItemAssertionXPC.persistenceID
+MBControlCenterItemAssertionXPC.isSpringLoaded.getter
+property descriptor for MBControlCenterItemAssertionXPC.isSpringLoaded
+direct field offset for MBControlCenterItemAssertionXPC.isSpringLoaded
+MBControlCenterItemAssertionXPC.encodedHighlight.getter
+property descriptor for MBControlCenterItemAssertionXPC.encodedHighlight
+direct field offset for MBControlCenterItemAssertionXPC.encodedHighlight
+MBControlCenterItemAssertionXPC.systemIdentifier.getter
+property descriptor for MBControlCenterItemAssertionXPC.systemIdentifier
+direct field offset for MBControlCenterItemAssertionXPC.systemIdentifier
+MBControlCenterItemAssertionXPC.canDropOnBentoBox.getter
+property descriptor for MBControlCenterItemAssertionXPC.canDropOnBentoBox
+direct field offset for MBControlCenterItemAssertionXPC.canDropOnBentoBox
+MBControlCenterItemAssertionXPC.accessibilityToken.getter
+property descriptor for MBControlCenterItemAssertionXPC.accessibilityToken
+direct field offset for MBControlCenterItemAssertionXPC.accessibilityToken
+static MBControlCenterItemAssertionXPC.supportsSecureCoding.getter
+property descriptor for static MBControlCenterItemAssertionXPC.supportsSecureCoding
+MBControlCenterItemAssertionXPC.init(id:behavior:isPrimary:isSpringLoaded:canDropOnBentoBox:encodedHighlight:sortOrder:persistenceID:displayableID:systemIdentifier:accessibilityToken:)
+MBControlCenterItemAssertionXPC.init(id:behavior:isPrimary:isSpringLoaded:canDropOnBentoBox:encodedHighlight:sortOrder:persistenceID:displayableID:systemIdentifier:accessibilityToken:)
+MBControlCenterItemAssertionXPC.init(coder:)
+MBControlCenterItemAssertionXPC.init(coder:)
+MBControlCenterItemAssertionXPC.encode(with:)
+MBControlCenterItemAssertionXPC.behavior.getter
+property descriptor for MBControlCenterItemAssertionXPC.behavior
+direct field offset for MBControlCenterItemAssertionXPC.behavior
+MBControlCenterItemAssertionXPC.isPrimary.getter
+property descriptor for MBControlCenterItemAssertionXPC.isPrimary
+direct field offset for MBControlCenterItemAssertionXPC.isPrimary
+MBControlCenterItemAssertionXPC.sortOrder.getter
+property descriptor for MBControlCenterItemAssertionXPC.sortOrder
+direct field offset for MBControlCenterItemAssertionXPC.sortOrder
+MBControlCenterItemAssertionXPC.init()
+MBControlCenterItemAssertionXPC.init()
+type metadata accessor for MBControlCenterItemAssertionXPC
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.init(displayUUID:obstructionFrame:obstructionResizeSpring:inertPillFrame:inertPillResizeSpring:)
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.init(displayUUID:obstructionFrame:obstructionResizeSpring:inertPillFrame:inertPillResizeSpring:)
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.displayUUID.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.displayUUID
+direct field offset for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.displayUUID
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.inertPillFrame.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.inertPillFrame
+direct field offset for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.inertPillFrame
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.obstructionFrame.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.obstructionFrame
+direct field offset for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.obstructionFrame
+static MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.supportsSecureCoding.getter
+property descriptor for static MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.supportsSecureCoding
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.inertPillResizeSpring.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.inertPillResizeSpring
+direct field offset for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.inertPillResizeSpring
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.obstructionResizeSpring.getter
+property descriptor for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.obstructionResizeSpring
+direct field offset for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.obstructionResizeSpring
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.init(coder:)
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.init(coder:)
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.encode(with:)
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.init()
+MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC.init()
+type metadata accessor for MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC
+FBScene.addCampoHostedExtensions()
+FBScene.addSystemBannerExtensions(for:)
+FBScene.addAVModuleHostedExtensions()
+FBScene.addControlCenterDragExtensions(for:)
+FBScene.addControlCenterItemExtensions(for:)
+FBSScene.mb_hostedMenuBarItem.getter
+property descriptor for FBSScene.mb_hostedMenuBarItem
+FBSScene.mb_hostedMetrics.getter
+property descriptor for FBSScene.mb_hostedMetrics
+FBSScene.mb_hostedAVModule.getter
+property descriptor for FBSScene.mb_hostedAVModule
+FBSScene.mb_hostedComponent<A>(_:from:)
+FBSScene.mb_hostedSystemBanner.getter
+property descriptor for FBSScene.mb_hostedSystemBanner
+FBSScene.mb_hostedControlCenterDrag.getter
+property descriptor for FBSScene.mb_hostedControlCenterDrag
+FBSScene.mb_hostedControlCenterItem.getter
+property descriptor for FBSScene.mb_hostedControlCenterItem
+FBSScene.mb_hostedIntegratedObstruction.getter
+property descriptor for FBSScene.mb_hostedIntegratedObstruction
+_OBJC_CLASS_$_MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC
+_OBJC_CLASS_$_MBControlCenterBeginDragRequest
+_OBJC_CLASS_$_MBControlCenterItemAssertionXPC
+_OBJC_CLASS_$_HostedMetricsComponent
+_OBJC_CLASS_$_HostedMetricsExtension
+_OBJC_CLASS_$_HostedAVModuleComponent
+_OBJC_CLASS_$_HostedAVModuleExtension
+_OBJC_CLASS_$_HostedMenuBarItemComponent
+_OBJC_CLASS_$_HostedMenuBarItemExtension
+_OBJC_CLASS_$_HostedSystemBannerComponent
+_OBJC_CLASS_$_HostedSystemBannerExtension
+_OBJC_CLASS_$_HostedControlCenterDragComponent
+_OBJC_CLASS_$_HostedControlCenterDragExtension
+_OBJC_CLASS_$_HostedControlCenterItemComponent
+_OBJC_CLASS_$_HostedControlCenterItemExtension
+_OBJC_CLASS_$_HostedIntegratedObstructionComponent
+_OBJC_CLASS_$_HostedIntegratedObstructionExtension
+_OBJC_METACLASS_$_MBCenterHUDPrimaryTakeoverDisplayConfigurationXPC
+_OBJC_METACLASS_$_MBControlCenterBeginDragRequest
+_OBJC_METACLASS_$_MBControlCenterItemAssertionXPC
+_OBJC_METACLASS_$_HostedMetricsComponent
+_OBJC_METACLASS_$_HostedMetricsExtension
+_OBJC_METACLASS_$_HostedAVModuleComponent
+_OBJC_METACLASS_$_HostedAVModuleExtension
+_OBJC_METACLASS_$_HostedMenuBarItemComponent
+_OBJC_METACLASS_$_HostedMenuBarItemExtension
+_OBJC_METACLASS_$_HostedSystemBannerComponent
+_OBJC_METACLASS_$_HostedSystemBannerExtension
+_OBJC_METACLASS_$_HostedControlCenterDragComponent
+_OBJC_METACLASS_$_HostedControlCenterDragExtension
+_OBJC_METACLASS_$_HostedControlCenterItemComponent
+_OBJC_METACLASS_$_HostedControlCenterItemExtension
+_OBJC_METACLASS_$_HostedIntegratedObstructionComponent
+_OBJC_METACLASS_$_HostedIntegratedObstructionExtension

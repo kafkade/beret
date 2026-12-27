@@ -1,0 +1,529 @@
+symbol
+associated type descriptor for XPCInterfaceDefinition.ClientInterface
+associated type descriptor for XPCInterfaceDefinition.ServerInterface
+MBAssessmentModeMenuBarItems.init(systemItems:bundleIdentifiers:)
+static MBAssessmentModeMenuBarItems.== infix(_:_:)
+type metadata accessor for MBAssessmentModeMenuBarItems
+nominal type descriptor for MBAssessmentModeMenuBarItems
+type metadata for MBAssessmentModeMenuBarItems
+protocol conformance descriptor for MBAssessmentModeMenuBarItems
+static MBMenuBarItemServiceDefinition.serviceName.getter
+property descriptor for static MBMenuBarItemServiceDefinition.serviceName
+static MBMenuBarItemServiceDefinition.domain.getter
+property descriptor for static MBMenuBarItemServiceDefinition.domain
+protocol conformance descriptor for MBMenuBarItemServiceDefinition
+protocol witness table for MBMenuBarItemServiceDefinition
+MBMenuBarItemServiceDefinition.init()
+type metadata accessor for MBMenuBarItemServiceDefinition
+nominal type descriptor for MBMenuBarItemServiceDefinition
+type metadata for MBMenuBarItemServiceDefinition
+enum case for MenuBarItemServerResponse.trackingSessionStarted(_:)
+MenuBarItemServerResponse.init(from:)
+enum case for MenuBarItemServerResponse.error(_:)
+MenuBarItemServerResponse.encode(to:)
+enum case for MenuBarItemServerResponse.success(_:)
+type metadata accessor for MenuBarItemServerResponse
+nominal type descriptor for MenuBarItemServerResponse
+type metadata for MenuBarItemServerResponse
+protocol conformance descriptor for MenuBarItemServerResponse
+protocol conformance descriptor for MenuBarItemServerResponse
+static MenuBarItemClientResponse.== infix(_:_:)
+MenuBarItemClientResponse.init(from:)
+MenuBarItemClientResponse.hash(into:)
+MenuBarItemClientResponse.encode(to:)
+enum case for MenuBarItemClientResponse.success(_:)
+MenuBarItemClientResponse.hashValue.getter
+property descriptor for MenuBarItemClientResponse.hashValue
+type metadata accessor for MenuBarItemClientResponse
+nominal type descriptor for MenuBarItemClientResponse
+type metadata for MenuBarItemClientResponse
+protocol conformance descriptor for MenuBarItemClientResponse
+protocol conformance descriptor for MenuBarItemClientResponse
+protocol conformance descriptor for MenuBarItemClientResponse
+protocol conformance descriptor for MenuBarItemClientResponse
+MBUtilities.listMenuBarItems(spaceID:)
+async function pointer to MBUtilities.listMenuBarItems(spaceID:)
+MBUtilities.getDiagnosticState()
+async function pointer to MBUtilities.getDiagnosticState()
+MBUtilities.stopPerformanceTest()
+async function pointer to MBUtilities.stopPerformanceTest()
+MBUtilities.startPerformanceTest()
+async function pointer to MBUtilities.startPerformanceTest()
+MBUtilities.getPreferredTrailingItemPositions()
+async function pointer to MBUtilities.getPreferredTrailingItemPositions()
+MBUtilities.clearPreferredTrailingItemPositions()
+async function pointer to MBUtilities.clearPreferredTrailingItemPositions()
+MBUtilities.ping()
+async function pointer to MBUtilities.ping()
+MBUtilities.__allocating_init()
+dispatch thunk of MBUtilities.__allocating_init()
+method descriptor for MBUtilities.__allocating_init()
+MBUtilities.init()
+type metadata accessor for MBUtilities
+metaclass for MBUtilities
+nominal type descriptor for MBUtilities
+class metadata base offset for MBUtilities
+method lookup function for MBUtilities
+type metadata for MBUtilities
+MBUtilities.__deallocating_deinit
+MBUtilities.deinit
+ServiceQueueState.performAssertingQueue(_:)
+ServiceQueueState.__allocating_init(initialState:queue:)
+dispatch thunk of ServiceQueueState.__allocating_init(initialState:queue:)
+method descriptor for ServiceQueueState.__allocating_init(initialState:queue:)
+ServiceQueueState.init(initialState:queue:)
+ServiceQueueState.performAsync(_:)
+ServiceQueueState.performAsyncAndWait(_:)
+type metadata accessor for ServiceQueueState
+nominal type descriptor for ServiceQueueState
+class metadata base offset for ServiceQueueState
+method lookup function for ServiceQueueState
+ServiceQueueState.__deallocating_deinit
+ServiceQueueState.deinit
+static XPCInterfaceDomain.menuBarAgent.getter
+XPCInterfaceDomain.init(domain:machName:)
+XPCInterfaceDomain.domain.getter
+property descriptor for XPCInterfaceDomain.domain
+XPCInterfaceDomain.machName.getter
+property descriptor for XPCInterfaceDomain.machName
+type metadata accessor for XPCInterfaceDomain
+nominal type descriptor for XPCInterfaceDomain
+type metadata for XPCInterfaceDomain
+MBSystemItemIdentifier.init(stringValue:)
+MBSystemItemIdentifier.stringValue.getter
+property descriptor for MBSystemItemIdentifier.stringValue
+static MBSystemItemIdentifier.allCases.getter
+property descriptor for static MBSystemItemIdentifier.allCases
+MBSystemItemIdentifier.init(rawValue:)
+MBSystemItemIdentifier.rawValue.getter
+property descriptor for MBSystemItemIdentifier.rawValue
+type metadata accessor for MBSystemItemIdentifier
+nominal type descriptor for MBSystemItemIdentifier
+type metadata for MBSystemItemIdentifier
+protocol conformance descriptor for MBSystemItemIdentifier
+protocol conformance descriptor for MBSystemItemIdentifier
+protocol conformance descriptor for MBSystemItemIdentifier
+protocol conformance descriptor for MBSystemItemIdentifier
+protocol descriptor for XPCInterfaceDefinition
+dispatch thunk of static XPCInterfaceDefinition.serviceName.getter
+method descriptor for static XPCInterfaceDefinition.serviceName.getter
+dispatch thunk of static XPCInterfaceDefinition.domain.getter
+method descriptor for static XPCInterfaceDefinition.domain.getter
+protocol requirements base descriptor for XPCInterfaceDefinition
+enum case for VisibilityRestrictionOrigin.assessmentMode(_:)
+enum case for VisibilityRestrictionOrigin.userSessionTransition(_:)
+VisibilityRestrictionOrigin.init(rawValue:)
+VisibilityRestrictionOrigin.rawValue.getter
+property descriptor for VisibilityRestrictionOrigin.rawValue
+enum case for VisibilityRestrictionOrigin.campoDrag(_:)
+type metadata accessor for VisibilityRestrictionOrigin
+nominal type descriptor for VisibilityRestrictionOrigin
+type metadata for VisibilityRestrictionOrigin
+protocol conformance descriptor for VisibilityRestrictionOrigin
+protocol conformance descriptor for VisibilityRestrictionOrigin
+protocol conformance descriptor for VisibilityRestrictionOrigin
+static MBUtilitiesServiceDefinition.entitlement.getter
+property descriptor for static MBUtilitiesServiceDefinition.entitlement
+static MBUtilitiesServiceDefinition.serviceName.getter
+property descriptor for static MBUtilitiesServiceDefinition.serviceName
+static MBUtilitiesServiceDefinition.domain.getter
+property descriptor for static MBUtilitiesServiceDefinition.domain
+protocol conformance descriptor for MBUtilitiesServiceDefinition
+protocol witness table for MBUtilitiesServiceDefinition
+MBUtilitiesServiceDefinition.init()
+type metadata accessor for MBUtilitiesServiceDefinition
+nominal type descriptor for MBUtilitiesServiceDefinition
+type metadata for MBUtilitiesServiceDefinition
+static MBVisibilityRestrictionState.== infix(_:_:)
+MBVisibilityRestrictionState.hash(into:)
+enum case for MBVisibilityRestrictionState.active(_:)
+enum case for MBVisibilityRestrictionState.inactive(_:)
+MBVisibilityRestrictionState.hashValue.getter
+property descriptor for MBVisibilityRestrictionState.hashValue
+type metadata accessor for MBVisibilityRestrictionState
+nominal type descriptor for MBVisibilityRestrictionState
+type metadata for MBVisibilityRestrictionState
+protocol conformance descriptor for MBVisibilityRestrictionState
+protocol conformance descriptor for MBVisibilityRestrictionState
+SecuredPreferencesController.__allocating_init(group:keys:logger:)
+dispatch thunk of SecuredPreferencesController.__allocating_init(group:keys:logger:)
+method descriptor for SecuredPreferencesController.__allocating_init(group:keys:logger:)
+SecuredPreferencesController.init(group:keys:logger:)
+protocol conformance descriptor for SecuredPreferencesController
+dispatch thunk of SecuredPreferencesController.subscript.modify
+method descriptor for SecuredPreferencesController.subscript.modify
+dispatch thunk of SecuredPreferencesController.subscript.getter
+method descriptor for SecuredPreferencesController.subscript.getter
+property descriptor for SecuredPreferencesController.subscript<A>(viaCache:)
+dispatch thunk of SecuredPreferencesController.subscript.setter
+method descriptor for SecuredPreferencesController.subscript.setter
+type metadata accessor for SecuredPreferencesController
+metaclass for SecuredPreferencesController
+nominal type descriptor for SecuredPreferencesController
+class metadata base offset for SecuredPreferencesController
+method lookup function for SecuredPreferencesController
+type metadata for SecuredPreferencesController
+SecuredPreferencesController.__deallocating_deinit
+SecuredPreferencesController.deinit
+dispatch thunk of SecuredPreferencesController.subscript.modify
+method descriptor for SecuredPreferencesController.subscript.modify
+dispatch thunk of SecuredPreferencesController.subscript.getter
+method descriptor for SecuredPreferencesController.subscript.getter
+property descriptor for SecuredPreferencesController.subscript<A>(_:)
+dispatch thunk of SecuredPreferencesController.subscript.setter
+method descriptor for SecuredPreferencesController.subscript.setter
+TrackedApplicationsPreferences.trackedApplications.modify
+TrackedApplicationsPreferences.trackedApplications.getter
+property descriptor for TrackedApplicationsPreferences.trackedApplications
+TrackedApplicationsPreferences.trackedApplications.setter
+TrackedApplicationsPreferences.TrackedApplication.menuItemLocations.modify
+TrackedApplicationsPreferences.TrackedApplication.menuItemLocations.getter
+property descriptor for TrackedApplicationsPreferences.TrackedApplication.menuItemLocations
+TrackedApplicationsPreferences.TrackedApplication.menuItemLocations.setter
+TrackedApplicationsPreferences.TrackedApplication.init(from:)
+TrackedApplicationsPreferences.TrackedApplication.encode(to:)
+TrackedApplicationsPreferences.TrackedApplication.init(location:menuItemLocation:)
+TrackedApplicationsPreferences.TrackedApplication.location.modify
+TrackedApplicationsPreferences.TrackedApplication.location.getter
+property descriptor for TrackedApplicationsPreferences.TrackedApplication.location
+TrackedApplicationsPreferences.TrackedApplication.location.setter
+TrackedApplicationsPreferences.TrackedApplication.isAllowed.modify
+TrackedApplicationsPreferences.TrackedApplication.isAllowed.getter
+property descriptor for TrackedApplicationsPreferences.TrackedApplication.isAllowed
+TrackedApplicationsPreferences.TrackedApplication.isAllowed.setter
+type metadata accessor for TrackedApplicationsPreferences.TrackedApplication
+nominal type descriptor for TrackedApplicationsPreferences.TrackedApplication
+type metadata for TrackedApplicationsPreferences.TrackedApplication
+protocol conformance descriptor for TrackedApplicationsPreferences.TrackedApplication
+protocol conformance descriptor for TrackedApplicationsPreferences.TrackedApplication
+TrackedApplicationsPreferences.TrackedApplicationLocation.description.getter
+property descriptor for TrackedApplicationsPreferences.TrackedApplicationLocation.description
+static TrackedApplicationsPreferences.TrackedApplicationLocation.== infix(_:_:)
+TrackedApplicationsPreferences.TrackedApplicationLocation.init(from:)
+TrackedApplicationsPreferences.TrackedApplicationLocation.hash(into:)
+TrackedApplicationsPreferences.TrackedApplicationLocation.encode(to:)
+TrackedApplicationsPreferences.TrackedApplicationLocation.hashValue.getter
+property descriptor for TrackedApplicationsPreferences.TrackedApplicationLocation.hashValue
+type metadata accessor for TrackedApplicationsPreferences.TrackedApplicationLocation
+nominal type descriptor for TrackedApplicationsPreferences.TrackedApplicationLocation
+type metadata for TrackedApplicationsPreferences.TrackedApplicationLocation
+protocol conformance descriptor for TrackedApplicationsPreferences.TrackedApplicationLocation
+protocol conformance descriptor for TrackedApplicationsPreferences.TrackedApplicationLocation
+protocol conformance descriptor for TrackedApplicationsPreferences.TrackedApplicationLocation
+protocol conformance descriptor for TrackedApplicationsPreferences.TrackedApplicationLocation
+protocol conformance descriptor for TrackedApplicationsPreferences.TrackedApplicationLocation
+TrackedApplicationsPreferences.__allocating_init(group:keys:logger:)
+TrackedApplicationsPreferences.init(group:keys:logger:)
+static TrackedApplicationsPreferences.shared.getter
+property descriptor for static TrackedApplicationsPreferences.shared
+type metadata accessor for TrackedApplicationsPreferences
+metaclass for TrackedApplicationsPreferences
+nominal type descriptor for TrackedApplicationsPreferences
+class metadata base offset for TrackedApplicationsPreferences
+method lookup function for TrackedApplicationsPreferences
+type metadata for TrackedApplicationsPreferences
+TrackedApplicationsPreferences.__deallocating_deinit
+TrackedApplicationsPreferences.deinit
+MBHideAttachedAVModuleAssertion.invalidate(_:)
+MBHideAttachedAVModuleAssertion.activate(_:)
+MBHideAttachedAVModuleAssertion.__allocating_init()
+MBHideAttachedAVModuleAssertion.init()
+type metadata accessor for MBHideAttachedAVModuleAssertion
+nominal type descriptor for MBHideAttachedAVModuleAssertion
+class metadata base offset for MBHideAttachedAVModuleAssertion
+type metadata for MBHideAttachedAVModuleAssertion
+MBHideAttachedAVModuleAssertion.__deallocating_deinit
+VisibilityRestrictionMonitorSession.setVisibilityRestrictionsDidChangeHandler(_:)
+VisibilityRestrictionMonitorSession.invalidate()
+VisibilityRestrictionMonitorSession.visibilityRestrictionsDidChange(_:)
+VisibilityRestrictionMonitorSession.activate()
+VisibilityRestrictionMonitorSession.__allocating_init()
+VisibilityRestrictionMonitorSession.init()
+type metadata accessor for VisibilityRestrictionMonitorSession
+nominal type descriptor for VisibilityRestrictionMonitorSession
+class metadata base offset for VisibilityRestrictionMonitorSession
+type metadata for VisibilityRestrictionMonitorSession
+VisibilityRestrictionMonitorSession.__deallocating_deinit
+enum case for MBHideAttachedAVModuleAssertionError.noConnection(_:)
+enum case for MBHideAttachedAVModuleAssertionError.activationFailure(_:)
+enum case for MBHideAttachedAVModuleAssertionError.invalidationFailure(_:)
+static MBHideAttachedAVModuleAssertionError.== infix(_:_:)
+MBHideAttachedAVModuleAssertionError.hash(into:)
+MBHideAttachedAVModuleAssertionError.hashValue.getter
+property descriptor for MBHideAttachedAVModuleAssertionError.hashValue
+type metadata accessor for MBHideAttachedAVModuleAssertionError
+nominal type descriptor for MBHideAttachedAVModuleAssertionError
+type metadata for MBHideAttachedAVModuleAssertionError
+protocol conformance descriptor for MBHideAttachedAVModuleAssertionError
+protocol conformance descriptor for MBHideAttachedAVModuleAssertionError
+protocol conformance descriptor for MBHideAttachedAVModuleAssertionError
+static MBHideAttachedAVModuleServiceDefinition.entitlement.getter
+property descriptor for static MBHideAttachedAVModuleServiceDefinition.entitlement
+static MBHideAttachedAVModuleServiceDefinition.serviceName.getter
+property descriptor for static MBHideAttachedAVModuleServiceDefinition.serviceName
+static MBHideAttachedAVModuleServiceDefinition.domain.getter
+property descriptor for static MBHideAttachedAVModuleServiceDefinition.domain
+protocol conformance descriptor for MBHideAttachedAVModuleServiceDefinition
+protocol witness table for MBHideAttachedAVModuleServiceDefinition
+MBHideAttachedAVModuleServiceDefinition.init()
+type metadata accessor for MBHideAttachedAVModuleServiceDefinition
+nominal type descriptor for MBHideAttachedAVModuleServiceDefinition
+type metadata for MBHideAttachedAVModuleServiceDefinition
+static MBVisibilityRestrictionServiceDefinition.serviceName.getter
+property descriptor for static MBVisibilityRestrictionServiceDefinition.serviceName
+static MBVisibilityRestrictionServiceDefinition.domain.getter
+property descriptor for static MBVisibilityRestrictionServiceDefinition.domain
+protocol conformance descriptor for MBVisibilityRestrictionServiceDefinition
+protocol witness table for MBVisibilityRestrictionServiceDefinition
+MBVisibilityRestrictionServiceDefinition.init()
+type metadata accessor for MBVisibilityRestrictionServiceDefinition
+nominal type descriptor for MBVisibilityRestrictionServiceDefinition
+type metadata for MBVisibilityRestrictionServiceDefinition
+TrackedLiveActivityApplicationPreferences.addPresentedLocalApplication(_:)
+TrackedLiveActivityApplicationPreferences.removePresentedLocalApplication(_:)
+static TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.== infix(_:_:)
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.init(from:)
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.encode(to:)
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.init(bundleID:isAllowed:)
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.bundleID.modify
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.bundleID.getter
+property descriptor for TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.bundleID
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.bundleID.setter
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.isAllowed.modify
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.isAllowed.getter
+property descriptor for TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.isAllowed
+TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication.isAllowed.setter
+type metadata accessor for TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication
+nominal type descriptor for TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication
+type metadata for TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication
+protocol conformance descriptor for TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication
+protocol conformance descriptor for TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication
+protocol conformance descriptor for TrackedLiveActivityApplicationPreferences.TrackedRemoteApplication
+TrackedLiveActivityApplicationPreferences.trackedRemoteApplications.modify
+TrackedLiveActivityApplicationPreferences.trackedRemoteApplications.getter
+property descriptor for TrackedLiveActivityApplicationPreferences.trackedRemoteApplications
+TrackedLiveActivityApplicationPreferences.trackedRemoteApplications.setter
+TrackedLiveActivityApplicationPreferences.presentedLocalApplications.modify
+TrackedLiveActivityApplicationPreferences.presentedLocalApplications.getter
+property descriptor for TrackedLiveActivityApplicationPreferences.presentedLocalApplications
+TrackedLiveActivityApplicationPreferences.presentedLocalApplications.setter
+TrackedLiveActivityApplicationPreferences.__allocating_init(group:keys:logger:)
+TrackedLiveActivityApplicationPreferences.init(group:keys:logger:)
+static TrackedLiveActivityApplicationPreferences.shared.getter
+property descriptor for static TrackedLiveActivityApplicationPreferences.shared
+type metadata accessor for TrackedLiveActivityApplicationPreferences
+metaclass for TrackedLiveActivityApplicationPreferences
+nominal type descriptor for TrackedLiveActivityApplicationPreferences
+class metadata base offset for TrackedLiveActivityApplicationPreferences
+method lookup function for TrackedLiveActivityApplicationPreferences
+type metadata for TrackedLiveActivityApplicationPreferences
+TrackedLiveActivityApplicationPreferences.__deallocating_deinit
+TrackedLiveActivityApplicationPreferences.deinit
+protocol conformance descriptor for MBImageType
+protocol conformance descriptor for MBImageType
+protocol conformance descriptor for MBContentType
+protocol conformance descriptor for MBContentType
+static MBMenuBarItem.supportsSecureCoding.getter
+property descriptor for static MBMenuBarItem.supportsSecureCoding
+MBMenuBarItem.init(id:content:tags:)
+MBMenuBarItem.init(id:content:tags:)
+MBMenuBarItem.init(id:content:)
+MBMenuBarItem.init(id:content:)
+MBMenuBarItem.hash.getter
+MBMenuBarItem.tags.getter
+property descriptor for MBMenuBarItem.tags
+direct field offset for MBMenuBarItem.tags
+MBMenuBarItem.init(coder:)
+MBMenuBarItem.init(coder:)
+MBMenuBarItem.encode(with:)
+MBMenuBarItem.itemID.getter
+property descriptor for MBMenuBarItem.itemID
+direct field offset for MBMenuBarItem.itemID
+MBMenuBarItem.content.getter
+property descriptor for MBMenuBarItem.content
+direct field offset for MBMenuBarItem.content
+MBMenuBarItem.isEqual(_:)
+MBMenuBarItem.init()
+MBMenuBarItem.init()
+type metadata accessor for MBMenuBarItem
+protocol conformance descriptor for MBMenuBarItemTags
+protocol conformance descriptor for MBMenuBarItemTags
+MBMenuBarItemImage.bitmapImage.getter
+property descriptor for MBMenuBarItemImage.bitmapImage
+direct field offset for MBMenuBarItemImage.bitmapImage
+MBMenuBarItemImage.symbolName.getter
+property descriptor for MBMenuBarItemImage.symbolName
+direct field offset for MBMenuBarItemImage.symbolName
+static MBMenuBarItemImage.withBitmap(_:size:)
+static MBMenuBarItemImage.withBitmap(_:)
+MBMenuBarItemImage.init(symbolNamed:)
+MBMenuBarItemImage.init(symbolNamed:)
+static MBMenuBarItemImage.withSymbolNamed(_:)
+static MBMenuBarItemImage.supportsSecureCoding.getter
+property descriptor for static MBMenuBarItemImage.supportsSecureCoding
+MBMenuBarItemImage.hash.getter
+MBMenuBarItemImage.size.getter
+property descriptor for MBMenuBarItemImage.size
+direct field offset for MBMenuBarItemImage.size
+MBMenuBarItemImage.type.getter
+property descriptor for MBMenuBarItemImage.type
+direct field offset for MBMenuBarItemImage.type
+MBMenuBarItemImage.init(coder:)
+MBMenuBarItemImage.init(coder:)
+MBMenuBarItemImage.init(bitmap:size:)
+MBMenuBarItemImage.init(bitmap:size:)
+MBMenuBarItemImage.init(bitmap:)
+MBMenuBarItemImage.init(bitmap:)
+MBMenuBarItemImage.encode(with:)
+MBMenuBarItemImage.isEqual(_:)
+MBMenuBarItemImage.init()
+MBMenuBarItemImage.init()
+type metadata accessor for MBMenuBarItemImage
+static MBMenuBarItemContent.supportsSecureCoding.getter
+property descriptor for static MBMenuBarItemContent.supportsSecureCoding
+MBMenuBarItemContent.hash.getter
+MBMenuBarItemContent.type.getter
+property descriptor for MBMenuBarItemContent.type
+direct field offset for MBMenuBarItemContent.type
+MBMenuBarItemContent.init(coder:)
+MBMenuBarItemContent.init(coder:)
+MBMenuBarItemContent.init(image:)
+MBMenuBarItemContent.init(image:)
+MBMenuBarItemContent.image.getter
+property descriptor for MBMenuBarItemContent.image
+direct field offset for MBMenuBarItemContent.image
+MBMenuBarItemContent.init(title:)
+MBMenuBarItemContent.init(title:)
+MBMenuBarItemContent.title.getter
+property descriptor for MBMenuBarItemContent.title
+direct field offset for MBMenuBarItemContent.title
+MBMenuBarItemContent.encode(with:)
+MBMenuBarItemContent.isEqual(_:)
+static MBMenuBarItemContent.withImage(_:)
+static MBMenuBarItemContent.withTitle(_:)
+MBMenuBarItemContent.init()
+MBMenuBarItemContent.init()
+type metadata accessor for MBMenuBarItemContent
+MBMenuBarItemManager.setItemWithID(_:isHighlighted:completionHandler:)
+MBMenuBarItemManager.setItemWithID(_:isHighlighted:fence:completionHandler:)
+MBMenuBarItemManager.lockMenuPosition(withToken:completionHandler:)
+MBMenuBarItemManager.stopMenuTracking(forSession:completionHandler:)
+MBMenuBarItemManager.startMenuTracking(forItemID:completionHandler:)
+MBMenuBarItemManager.unlockMenuPosition(withToken:completionHandler:)
+MBMenuBarItemManager.requestMenuBarVisibility(_:lockToken:completionHandler:)
+MBMenuBarItemManager.setRightToLeft(_:completionHandler:)
+MBMenuBarItemManager.setGloballyHidden(_:completionHandler:)
+MBMenuBarItemManager.setFullScreenHidden(_:forSpaceID:completionHandler:)
+MBMenuBarItemManager.clearFullScreenSpace(forSpaceID:completionHandler:)
+MBMenuBarItemManager.setAccessibilityToken(_:completionHandler:)
+MBMenuBarItemManager.setGlobalAutoShowEnabled(_:completionHandler:)
+MBMenuBarItemManager.setFullScreenAutohideHeight(_:forSpaceID:completionHandler:)
+MBMenuBarItemManager.setFullScreenAutoShowDisabled(_:forSpaceID:completionHandler:)
+MBMenuBarItemManager.setFullScreenToolbarContextIDs(_:forSpaceID:completionHandler:)
+MBMenuBarItemManager.setUseFullScreenAppearanceOnUserSpace(_:completionHandler:)
+MBMenuBarItemManager.delegate.getter
+property descriptor for MBMenuBarItemManager.delegate
+direct field offset for MBMenuBarItemManager.delegate
+MBMenuBarItemManager.delegate.setter
+MBMenuBarItemManager.navigate(in:completionHandler:)
+MBMenuBarItemManager.setItems(_:completionHandler:)
+MBMenuBarItemManager.init()
+MBMenuBarItemManager.init()
+type metadata accessor for MBMenuBarItemManager
+protocol conformance descriptor for MBNavigationDirection
+protocol conformance descriptor for MBNavigationDirection
+MBTrackingSessionToken.init(identifier:)
+MBTrackingSessionToken.init(identifier:)
+type metadata accessor for MBTrackingSessionToken
+MBTriggerActionContext.contextIDs.getter
+property descriptor for MBTriggerActionContext.contextIDs
+direct field offset for MBTriggerActionContext.contextIDs
+MBTriggerActionContext.originatingEventLocation.getter
+property descriptor for MBTriggerActionContext.originatingEventLocation
+direct field offset for MBTriggerActionContext.originatingEventLocation
+MBTriggerActionContext.init(source:contextIDs:originatingEventLocation:)
+MBTriggerActionContext.init(source:contextIDs:originatingEventLocation:)
+MBTriggerActionContext.source.getter
+property descriptor for MBTriggerActionContext.source
+direct field offset for MBTriggerActionContext.source
+MBTriggerActionContext.init()
+MBTriggerActionContext.init()
+type metadata accessor for MBTriggerActionContext
+MBTriggerActionResponse.init(contextIDs:windowIDs:)
+MBTriggerActionResponse.init(contextIDs:windowIDs:)
+MBTriggerActionResponse.contextIDs.getter
+property descriptor for MBTriggerActionResponse.contextIDs
+direct field offset for MBTriggerActionResponse.contextIDs
+static MBTriggerActionResponse.supportsSecureCoding.getter
+property descriptor for static MBTriggerActionResponse.supportsSecureCoding
+MBTriggerActionResponse.init(coder:)
+MBTriggerActionResponse.init(coder:)
+MBTriggerActionResponse.encode(with:)
+MBTriggerActionResponse.windowIDs.getter
+property descriptor for MBTriggerActionResponse.windowIDs
+direct field offset for MBTriggerActionResponse.windowIDs
+MBTriggerActionResponse.init()
+MBTriggerActionResponse.init()
+type metadata accessor for MBTriggerActionResponse
+MBAssessmentModeAssertion.invalidate()
+MBAssessmentModeAssertion.activate(completionHandler:)
+MBAssessmentModeAssertion.activate(with:completionHandler:)
+MBAssessmentModeAssertion.init()
+MBAssessmentModeAssertion.init()
+type metadata accessor for MBAssessmentModeAssertion
+BSServiceConnectionEndpoint.init<A>(definition:instance:)
+BSServiceInitiatingConnection.init<A>(definition:instance:multiplexer:)
+MBAssessmentModeConfiguration.init(__unrestrictedMenuBarItems:)
+MBAssessmentModeConfiguration.init(__unrestrictedMenuBarItems:)
+MBAssessmentModeConfiguration.menuBarItems.getter
+property descriptor for MBAssessmentModeConfiguration.menuBarItems
+direct field offset for MBAssessmentModeConfiguration.menuBarItems
+MBAssessmentModeConfiguration.init(menuBarItems:)
+MBAssessmentModeConfiguration.init(allowedSystemItems:allowedBundleIdentifiers:)
+MBAssessmentModeConfiguration.init(allowedSystemItems:allowedBundleIdentifiers:)
+MBAssessmentModeConfiguration.allowedSystemItems.getter
+property descriptor for MBAssessmentModeConfiguration.allowedSystemItems
+MBAssessmentModeConfiguration.allowedBundleIdentifiers.getter
+property descriptor for MBAssessmentModeConfiguration.allowedBundleIdentifiers
+MBAssessmentModeConfiguration.init()
+MBAssessmentModeConfiguration.init()
+type metadata accessor for MBAssessmentModeConfiguration
+MBLockScreenMenuBarConfiguration.setLockScreenTrailingAreaWidth(_:)
+MBLockScreenMenuBarConfiguration.invalidate()
+MBLockScreenMenuBarConfiguration.visibilityRestrictionsDidChange(_:)
+MBLockScreenMenuBarConfiguration.init()
+MBLockScreenMenuBarConfiguration.init()
+type metadata accessor for MBLockScreenMenuBarConfiguration
+MBUserSessionTransitionAssertion.invalidate()
+MBUserSessionTransitionAssertion.activate(completionHandler:)
+MBUserSessionTransitionAssertion.init()
+MBUserSessionTransitionAssertion.init()
+type metadata accessor for MBUserSessionTransitionAssertion
+BSServiceConnectionListenerConfiguring.setDomain(_:)
+BSServiceConnectionListenerConfiguration.init<A>(definition:)
+_OBJC_CLASS_$_MBAssessmentModeAssertion
+_OBJC_CLASS_$_MBAssessmentModeConfiguration
+_OBJC_CLASS_$_MBLockScreenMenuBarConfiguration
+_OBJC_CLASS_$_MBMenuBarItem
+_OBJC_CLASS_$_MBMenuBarItemContent
+_OBJC_CLASS_$_MBMenuBarItemImage
+_OBJC_CLASS_$_MBMenuBarItemManager
+_OBJC_CLASS_$_MBTrackingSessionToken
+_OBJC_CLASS_$_MBTriggerActionContext
+_OBJC_CLASS_$_MBTriggerActionResponse
+_OBJC_CLASS_$_MBUserSessionTransitionAssertion
+_OBJC_CLASS_$_MBHideAttachedAVModuleAssertion
+_OBJC_CLASS_$_VisibilityRestrictionMonitorSession
+_OBJC_METACLASS_$_MBAssessmentModeAssertion
+_OBJC_METACLASS_$_MBAssessmentModeConfiguration
+_OBJC_METACLASS_$_MBLockScreenMenuBarConfiguration
+_OBJC_METACLASS_$_MBMenuBarItem
+_OBJC_METACLASS_$_MBMenuBarItemContent
+_OBJC_METACLASS_$_MBMenuBarItemImage
+_OBJC_METACLASS_$_MBMenuBarItemManager
+_OBJC_METACLASS_$_MBTrackingSessionToken
+_OBJC_METACLASS_$_MBTriggerActionContext
+_OBJC_METACLASS_$_MBTriggerActionResponse
+_OBJC_METACLASS_$_MBUserSessionTransitionAssertion
+_OBJC_METACLASS_$_MBHideAttachedAVModuleAssertion
+_OBJC_METACLASS_$_VisibilityRestrictionMonitorSession

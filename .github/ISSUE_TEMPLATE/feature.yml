@@ -1,0 +1,38 @@
+name: Feature request
+description: Describe a menu bar or notch problem and an improvement.
+labels: [enhancement, triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What's out of reach or missing at the top of your screen today?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change and alternatives
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Privacy, permissions and cost
+      description: Does it need Screen Recording, another permission, the network, or work while idle? Is it another app's job? Say why if so.
+  - type: checkboxes
+    id: needs-spec
+    attributes:
+      label: Needs a spec?
+      description: >-
+        Tick any that apply. Any tick means the change gets a Spec Kit spec in
+        `specs/` before implementation (see AGENTS.md, "Spec-Driven Workflow");
+        none means the issue is enough. Maintainers confirm this during triage.
+      options:
+        - label: Touches saved layouts or their format and migrations
+        - label: Touches encryption or recovery
+        - label: Changes the Rust–Swift (UniFFI) boundary
+        - label: Changes how beret finds, hides, moves, or presses menu bar items (ItemController)
+        - label: Adds a user journey
+        - label: Spans several pull requests
+        - label: Has open decisions with real trade-offs
