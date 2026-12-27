@@ -1,0 +1,101 @@
+# beret's Xcode project. Generate it with `xcodegen --spec apple/project.yml`; the
+# .xcodeproj is ignored by Git (plan: Project Structure, research R2).
+name: beret
+options:
+  bundleIdPrefix: com.kafkade
+  deploymentTarget:
+    macOS: "27.0"
+  createIntermediateGroups: true
+configFiles:
+  Debug: Config/Beret.xcconfig
+  Release: Config/Beret.xcconfig
+packages:
+  BeretKit:
+    path: BeretKit
+targets:
+  beret:
+    type: application
+    platform: macOS
+    sources:
+      - path: beret
+    dependencies:
+      - package: BeretKit
+      - target: beret-mover
+        embed: true
+        copy:
+          destination: wrapper
+          subpath: Contents/Helpers
+    info:
+      path: beret/Info.plist
+      properties:
+        CFBundleDisplayName: beret
+        CFBundleName: beret
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        LSUIElement: true
+        LSMinimumSystemVersion: "27.0"
+        NSHumanReadableCopyright: "© 2026 kafkade. AGPL-3.0-only."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kafkade.beret
+        PRODUCT_NAME: beret
+  beret-mover:
+    type: tool
+    platform: macOS
+    sources:
+      - path: beret-mover
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kafkade.beret.mover
+        PRODUCT_NAME: beret-mover
+        SKIP_INSTALL: YES
+  beretTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: beretTests
+    dependencies:
+      - target: beret
+      - package: BeretKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kafkade.beret.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/beret.app/Contents/MacOS/beret
+        BUNDLE_LOADER: $(TEST_HOST)
+  # Development only: never embedded in the app.
+  BeretTestItems:
+    type: application
+    platform: macOS
+    sources:
+      - path: Tools/BeretTestItems
+    info:
+      path: Tools/BeretTestItems/Info.plist
+      properties:
+        CFBundleDisplayName: beret test items
+        LSUIElement: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kafkade.beret.testitems
+        PRODUCT_NAME: BeretTestItems
+  beret-diagnostics:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Tools/beret-diagnostics
+      - path: beret/MenuBar/AXNode.swift
+      - path: beret/MenuBar/LiveAXTreeSource.swift
+      - path: beret/MenuBar/BarParser.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kafkade.beret.diagnostics
+        PRODUCT_NAME: beret-diagnostics
+schemes:
+  beret:
+    build:
+      targets:
+        beret: all
+        beretTests: [test]
+    test:
+      targets:
+        - beretTests

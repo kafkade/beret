@@ -1,0 +1,156 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  markdown:
+    name: Markdown
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install pinned Node
+        env:
+          NODE_VERSION: 22.23.5
+          NODE_SHA256: cdeb8670a0c81f51b4dc4ac61919f9b1ad917b304bf8221eb939570663d240f8
+        run: |
+          archive="node-v${NODE_VERSION}-linux-x64.tar.xz"
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/$archive" "https://nodejs.org/dist/v${NODE_VERSION}/$archive"
+          echo "${NODE_SHA256}  $RUNNER_TEMP/$archive" | sha256sum -c -
+          tar -xJf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/node-v${NODE_VERSION}-linux-x64/bin" >> "$GITHUB_PATH"
+      - run: node --version
+      - run: npm ci --ignore-scripts --no-fund --no-audit
+      - run: npm run lint:markdown
+
+  rust:
+    name: Rust
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # The runner's rustup installs the toolchain pinned in rust-toolchain.toml.
+      - run: rustup show
+      - run: bash scripts/check-rust.sh
+
+  runner:
+    name: Choose the macOS runner
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      # The self-hosted Mac's labels for this run, or empty for GitHub's macOS image.
+      local-mac: ${{ steps.runner.outputs.labels }}
+    steps:
+      # beret needs Xcode 27 (docs/ci-self-hosted-mac.md). With the repository variable
+      # MACOS_RUNNER set to a JSON list of runner labels (`mac-runners on beret` sets it),
+      # the Apple job runs on the maintainer's Mac for pushes to main, runs started by
+      # hand, and pull requests from this repository's own branches. A fork's pull
+      # request runs its code on GitHub's machines, never on the maintainer's Mac.
+      - name: Choose the macOS runner
+        id: runner
+        env:
+          MACOS_RUNNER: ${{ vars.MACOS_RUNNER }}
+          TRUSTED: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
+        run: |
+          if [ -z "$MACOS_RUNNER" ]; then
+            exit 0
+          fi
+          if ! labels=$(jq -ce 'select(type == "array" and length > 0 and all(.[]; type == "string"))' <<<"$MACOS_RUNNER"); then
+            echo "::error::MACOS_RUNNER must be a JSON list of runner labels, for example [\"self-hosted\", \"beret-mac\"]"
+            exit 1
+          fi
+          if [ "$TRUSTED" != true ]; then
+            echo "::notice::A fork's pull request: the Apple job runs on GitHub's runners."
+            exit 0
+          fi
+          echo "::notice::The Apple job runs on the self-hosted runner $labels."
+          echo "labels=$labels" >> "$GITHUB_OUTPUT"
+
+  apple:
+    name: Apple
+    needs: runner
+    runs-on: ${{ fromJSON(needs.runner.outputs.local-mac || '"macos-latest"') }}
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Select Xcode 27
+        run: |
+          for app in /Applications/Xcode_27*.app /Applications/Xcode.app; do
+            [[ -d "$app" ]] || continue
+            version=$(DEVELOPER_DIR="$app/Contents/Developer" xcodebuild -version | awk 'NR==1 {print $2}')
+            if [[ "$version" == 27.* ]]; then
+              echo "DEVELOPER_DIR=$app/Contents/Developer" >> "$GITHUB_ENV"
+              echo "Using $app ($version)"
+              exit 0
+            fi
+          done
+          echo "::error::No Xcode 27 on this runner; set MACOS_RUNNER to a Mac that has one."
+          exit 1
+      - name: Install pinned XcodeGen
+        env:
+          XCODEGEN_VERSION: 2.49.1
+          XCODEGEN_SHA256: 85a9fc411a8d0c1679093b9cd56f6cc4d6b360758eb8a0819cc730e10730f63b
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/xcodegen.zip" \
+            "https://github.com/yonaskolb/XcodeGen/releases/download/${XCODEGEN_VERSION}/xcodegen.zip"
+          echo "${XCODEGEN_SHA256}  $RUNNER_TEMP/xcodegen.zip" | shasum -a 256 -c -
+          unzip -q "$RUNNER_TEMP/xcodegen.zip" -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/xcodegen/bin" >> "$GITHUB_PATH"
+      - name: Show toolchains
+        run: |
+          xcodebuild -version
+          rustup show
+          xcodegen --version
+      - run: bash scripts/build-beretkit.sh
+      - run: bash scripts/test-beretkit.sh
+      - run: xcodegen --spec apple/project.yml
+      - name: Wait for other test runs (self-hosted Mac)
+        if: runner.environment == 'self-hosted'
+        run: bash .github/scripts/wait-for-xcodebuild.sh
+      - name: Build and test the app (unsigned)
+        run: |
+          xcodebuild test -project apple/beret.xcodeproj -scheme beret \
+            -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO
+          for scheme in BeretTestItems beret-diagnostics; do
+            xcodebuild build -project apple/beret.xcodeproj -scheme "$scheme" \
+              -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO
+          done
+
+  ci-pass:
+    name: CI Pass
+    if: always()
+    needs: [markdown, rust, runner, apple]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fail unless every needed job succeeded
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "results: $RESULTS"
+          [[ -n "$RESULTS" ]] || exit 1
+          for result in $RESULTS; do
+            [[ "$result" == "success" ]] || exit 1
+          done

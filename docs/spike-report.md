@@ -263,3 +263,30 @@ Private-framework export lists: `spike/notes/`.
 Minimise it: beret warns when the Shown icons won't fit, and its own panel does the
 overflow button's job (opening and closing it without cursor movement where needed), so
 the button is rarely seen and never needed. Removing it is not pursued for v1.
+
+## Finding after Phase 0: macOS 27.3 renames beret's permission (2026-12-27)
+
+Found while running the app itself (spec 001, T043); the spike's tools ran from a terminal
+that already had the old Accessibility grant, so Phase 0 didn't see it.
+
+- macOS 27.3 split the old Accessibility permission in two
+  ([Apple, 16 Nov 2026](https://developer.apple.com/news/?id=oqng0zjk)). For an app
+  **without** the assistive-technology entitlement (`com.apple.developer.assistive-technology`),
+  `AXIsProcessTrustedWithOptions` now leads to **System & App Protection Override**: a
+  full-screen warning that the app can read, change and export all your data, see
+  everything you type, and control the Mac, with a per-item "Undo" list. Apps already
+  granted before 27.3 keep their access.
+- Apple encourages granting it only for specific apps, and shows a **menu bar
+  transparency indicator** (a Live Activity with a count, or a small icon) whenever an
+  app uses it to control another app.
+- Observed on the maintainer's Mac: `universalAccessAuthWarn` logged `phase=notEntitled`
+  for beret; after one dismissed prompt it logged `phase=recentlyDenied` and suppressed
+  further prompts and the Settings entry (stored in `com.apple.universalaccess`
+  › `axAuthWarnRecentlyDeniedApplications`, protected by Full Disk Access).
+- Apple says the entitlement is for apps that "provide assistive technologies", and that
+  details are still to come.
+
+**Impact on beret, untested:** whether a per-app grant limited to MenuBarAgent (and the
+apps whose items beret presses) is enough; whether reading the bar or `AXPress` shows the
+transparency indicator in the menu bar beret manages; and whether Apple would grant beret
+the entitlement. Escalated to the owner.

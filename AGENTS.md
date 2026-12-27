@@ -15,10 +15,12 @@ materially affect scope, architecture, privacy, or how beret touches the menu ba
 
 ## Current state
 
-- Concept stage. The Phase 0 feasibility spike passed on macOS 27.3 stable with the
-  limits the maintainer ruled on ([docs/spike-report.md](docs/spike-report.md)); no
-  beta has been tested. There is no app, Xcode project or Rust workspace yet. The
-  first spec is [specs/001-v1-in-reach/](specs/001-v1-in-reach/spec.md).
+- Foundations in progress. The Phase 0 feasibility spike passed on macOS 27.3 stable
+  with the limits the maintainer ruled on ([docs/spike-report.md](docs/spike-report.md));
+  no beta has been tested. Spec [001](specs/001-v1-in-reach/spec.md) is accepted and
+  being implemented phase by phase ([tasks](specs/001-v1-in-reach/tasks.md)): the Rust
+  workspace (`crates/`), `apple/BeretKit`, and an XcodeGen project (`apple/project.yml`)
+  exist; the app reads the bar but hides and moves nothing yet.
 - `spike/` is a **throwaway prototype kept as reference** until v1 replaces it. Don't
   build product code on it or import it; write the product fresh. Its `logs/` and
   `snapshots/` list the maintainer's own menu bar and stay local (`.gitignore`).
@@ -95,7 +97,8 @@ See [docs/concept.md](docs/concept.md#architecture). Planned, not built yet.
 ## Spec-Driven Workflow
 
 beret uses [Spec Kit](https://github.com/github/spec-kit) v1.5.0 with the kafkade
-preset (`presets/kafkade` in `kafkade/agentkit`, v1.2.1), adopted 2026-12-26.
+preset (`presets/kafkade` in `kafkade/agentkit`, v1.4.0, with Spec Kit's Git extension),
+adopted 2026-12-26.
 `.specify/memory/constitution.md` points back to this file; this file stays
 authoritative. The Claude integration's skills in `.claude/skills/` serve both Claude
 Code and Copilot CLI.
@@ -126,12 +129,19 @@ implementation. Record an approval in an artifact's Approval table only when the
 maintainer states it. Optional `/speckit-clarify`, `/speckit-analyze`, and
 `/speckit-checklist` runs do not replace approval.
 
-Spec Kit's Git extension is not installed; do not install it. Do not edit generated
-files under `.specify/` or `.claude/skills/` by hand; change the preset in agentkit
-and update it with `specify preset update`. Spec Kit's scripts need a Python with
-PyYAML: if a command reports that PyYAML is required, set `SPECKIT_PYTHON_EXECUTABLE`
-as the preset README describes rather than installing packages into the system
-Python.
+Each Spec Kit feature lives on its own branch. `/speckit-specify` creates
+it through Spec Kit's Git extension, from the default branch, with the same
+`NNN-short-name` as its spec directory. Use `/speckit-kafkade-switch` to move
+between features: it stashes unfinished work under the branch's name,
+switches, fast-forwards, restores that branch's stash, and points
+`.specify/feature.json`, which Git ignores, at the branch's spec. The preset
+replaces the extension's auto-commit with `/speckit-git-commit`, which stages
+the work and proposes a commit without making it. Do not edit
+generated files under `.specify/` or `.claude/skills/` by hand; change the
+preset in agentkit and update it with `specify preset update`. Spec Kit's
+scripts need a Python with PyYAML: if a command reports that PyYAML is
+required, set `SPECKIT_PYTHON_EXECUTABLE` as the preset README describes
+rather than installing packages into the system Python.
 
 ## Specs and releases
 
@@ -149,15 +159,31 @@ Release notes name the specs they include and call out persisted format changes 
 older builds can't read. The saved-layout schema version, once it exists, stays
 independent of the app version.
 
-## Git policy
+## Git Policy
 
-- **Agents never commit, push, branch, merge, rebase, reset, revert, cherry-pick,
-  tag, or drop stashes.** This applies to all agents and sub-agents, including
-  cleanup work. Don't use Git worktrees.
-- Read-only Git is fine (`status`, `diff`, `log`, `show`, `branch --list`), and so is
-  staging (`git add`, `git mv`, `git stash push`).
-- Present changes and let the maintainer commit. The initial `git init` was a
-  one-time maintainer-approved exception.
+**Agents never create a commit; the maintainer makes every one.** Within
+that rule, agents may:
+
+- read Git state, and `git fetch`;
+- stage with `git add`;
+- create and switch branches with `git switch`, `/speckit-specify`, and
+  `/speckit-kafkade-switch`;
+- `git stash push` with a message, and `git stash pop` or `git stash apply`;
+- update with `git pull --ff-only`;
+- push a feature branch the maintainer has committed to, with
+  `git push -u origin <branch>` the first time.
+
+Agents never commit or amend, merge, rebase, cherry-pick, revert, reset,
+restore or check out files over changes, clean, tag, drop or clear stashes,
+delete branches, force-push, or push the default branch. They don't create or
+change pull requests, issues, or milestones unless the maintainer asks.
+
+After each change, stage it and propose a commit as `/speckit-git-commit`
+describes: show the staged files and a ready `git commit -m '…'` command with
+a message in this repository's commit style, then stop. The maintainer
+reviews, edits, and runs it.
+
+Don't use Git worktrees: work in this folder, one feature branch at a time.
 
 ## Pull requests and changelog
 
@@ -169,14 +195,21 @@ independent of the app version.
 ## CI and branch protection
 
 Repository settings, labels, the milestone, and branch protection are managed with
-OpenTofu in `kafkade/github-infra` (`repos/beret/`). There is no CI workflow yet, so
-no check is required. When `.github/workflows/ci.yml` is added, give it an aggregate
-**`CI Pass`** job and require it in github-infra only after it is proven (see that
-root's README); renaming it later needs the matching github-infra change, or PRs are
-blocked. Always flag it.
+OpenTofu in `kafkade/github-infra` (`repos/beret/`). `.github/workflows/ci.yml` has the
+child jobs `Markdown`, `Rust` (Linux) and `Apple` (macOS with Xcode 27), and the
+aggregate **`CI Pass`**. It is not required yet: require it in github-infra only after
+it is proven (see that root's README). Renaming `CI Pass` later needs the matching
+github-infra change, or PRs are blocked. Always flag it. The `Apple` job needs a runner
+with Xcode 27: the repository variable `MACOS_RUNNER` sends it to the maintainer's Mac
+(runner `beret-mac`, switched with `mac-runners on|off beret`) for pushes, manual runs
+and pull requests from this repository's branches, never for forks
+([docs/ci-self-hosted-mac.md](docs/ci-self-hosted-mac.md)). Without it the job uses
+GitHub's `macos-latest` and fails clearly if that has no Xcode 27. The jobs are
+`Markdown`, `Rust`, `Choose the macOS runner` and `Apple`, all in `CI Pass`'s `needs`.
 
-Node is pinned in `.node-version` and `package.json`; a workflow must pin the same
-version. `package.json` overrides `katex` to `^0.18.2` (a low-severity advisory below
+Node is pinned in `.node-version`, `package.json` and the workflow (with its checksum);
+change all three together. Rust is pinned by `rust-toolchain.toml` and `Cargo.lock`;
+XcodeGen by version and checksum in the workflow. `package.json` overrides `katex` to `^0.18.2` (a low-severity advisory below
 0.18.2) because `markdownlint-cli2` reaches an older KaTeX through
 `micromark-extension-math`; remove the override once that package accepts a patched
 KaTeX. Workflows SHA-pin actions and use only the allowlist (`actions/checkout`); run
@@ -192,7 +225,23 @@ Architecture decisions live in `docs/adr/NNNN-short-title.md` with a status
 ```sh
 npm ci --ignore-scripts --no-fund --no-audit
 npm run lint:markdown
+bash scripts/check-rust.sh            # fmt, clippy -D warnings, tests (any host)
+bash scripts/build-beretkit.sh        # Apple silicon macOS: bindings + BeretFFI.xcframework
+bash scripts/test-beretkit.sh         # BeretKit tests
+xcodegen --spec apple/project.yml     # generates apple/beret.xcodeproj (ignored)
+xcodebuild test -project apple/beret.xcodeproj -scheme beret -destination 'platform=macOS'
 ```
+
+Put your team id in the ignored `apple/Config/Local.xcconfig`
+(`DEVELOPMENT_TEAM = …`) so the app is signed with a stable identity and keeps its
+Accessibility grant across rebuilds. Run the app with `bash scripts/run-beret.sh`
+(`--reset` clears its Accessibility record first): it installs the one registered copy
+in `~/Applications`, because macOS attaches the permission prompt and the Settings entry
+to whichever copy of `com.kafkade.beret` it finds first. The unit tests use the app as their host but never
+touch the menu bar. Generated bindings, `BeretFFI.xcframework`, the `.xcodeproj` and
+`target/` are ignored; never commit them. `apple/Tools/` holds development-only tools
+(`BeretTestItems`, `beret-diagnostics`); `beret-diagnostics snapshot` lists the real
+menu bar, so its output stays on the Mac.
 
 The spike builds with `cd spike && swift build -c release` (Xcode with the macOS 27
 SDK; Rust via rustup for `spike/rustcore`). It's reference code: build it to rerun a

@@ -1,0 +1,361 @@
+{
+  "role": "AXWindow",
+  "subrole": "AXDialog",
+  "pid": 100,
+  "bundleID": "com.apple.MenuBarAgent",
+  "frame": [
+    [
+      0,
+      0
+    ],
+    [
+      1728,
+      33
+    ]
+  ],
+  "actions": [
+    "AXRaise"
+  ],
+  "children": [
+    {
+      "role": "AXGroup",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          1600,
+          0
+        ],
+        [
+          110,
+          33
+        ]
+      ],
+      "actions": [],
+      "children": [
+        {
+          "role": "AXGroup",
+          "subrole": "AXHostingView",
+          "pid": 100,
+          "bundleID": "com.apple.MenuBarAgent",
+          "frame": [
+            [
+              1600,
+              4
+            ],
+            [
+              110,
+              24
+            ]
+          ],
+          "children": [
+            {
+              "role": "AXMenuBarItem",
+              "identifier": "com.apple.menuextra.clock",
+              "title": "Clock",
+              "pid": 100,
+              "bundleID": "com.apple.MenuBarAgent",
+              "frame": [
+                [
+                  1600,
+                  4
+                ],
+                [
+                  110,
+                  24
+                ]
+              ],
+              "actions": [
+                "AXPress",
+                "AXShowMenu"
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "AXButton",
+      "identifier": "menu-bar-overflow-indicator",
+      "description": "Show Hidden Menu Bar Items",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          1060,
+          1
+        ],
+        [
+          18,
+          30
+        ]
+      ],
+      "actions": [
+        "AXPress"
+      ],
+      "children": []
+    },
+    {
+      "role": "AXMenuBarItem",
+      "subrole": "AXLiveActivity",
+      "identifier": "live-activity-pill-com.example.pill",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          996,
+          4
+        ],
+        [
+          49,
+          24
+        ]
+      ],
+      "actions": [
+        "AXPress"
+      ],
+      "children": []
+    },
+    {
+      "role": "AXGroup",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          1040,
+          0
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "actions": [
+        "AXPress"
+      ],
+      "children": [
+        {
+          "role": "AXButton",
+          "title": "Multi B",
+          "pid": 201,
+          "bundleID": "com.example.multi",
+          "frame": [
+            [
+              1040,
+              4
+            ],
+            [
+              32,
+              24
+            ]
+          ],
+          "actions": [
+            "AXPress"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "role": "AXGroup",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          1042,
+          0
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "actions": [
+        "AXPress"
+      ],
+      "children": [
+        {
+          "role": "AXButton",
+          "title": "Multi C",
+          "pid": 201,
+          "bundleID": "com.example.multi",
+          "frame": [
+            [
+              1042,
+              4
+            ],
+            [
+              32,
+              24
+            ]
+          ],
+          "actions": [
+            "AXPress"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "role": "AXGroup",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          1100,
+          0
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "actions": [
+        "AXPress"
+      ],
+      "children": [
+        {
+          "role": "AXButton",
+          "title": "Multi A",
+          "pid": 201,
+          "bundleID": "com.example.multi",
+          "frame": [
+            [
+              1100,
+              4
+            ],
+            [
+              32,
+              24
+            ]
+          ],
+          "actions": [
+            "AXPress"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "role": "AXGroup",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          1150,
+          0
+        ],
+        [
+          40,
+          33
+        ]
+      ],
+      "actions": [
+        "AXPress"
+      ],
+      "children": [
+        {
+          "role": "AXButton",
+          "identifier": "named.item",
+          "pid": 202,
+          "bundleID": "com.example.named",
+          "frame": [
+            [
+              1150,
+              4
+            ],
+            [
+              40,
+              24
+            ]
+          ],
+          "actions": [
+            "AXPress"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "role": "AXGroup",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          1300,
+          0
+        ],
+        [
+          26,
+          33
+        ]
+      ],
+      "actions": [
+        "AXPress"
+      ],
+      "children": [
+        {
+          "role": "AXButton",
+          "identifier": "com.kafkade.beret.item",
+          "description": "beret",
+          "pid": 300,
+          "bundleID": "com.kafkade.beret",
+          "frame": [
+            [
+              1300,
+              4
+            ],
+            [
+              26,
+              24
+            ]
+          ],
+          "actions": [
+            "AXPress"
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "role": "AXGroup",
+      "pid": 100,
+      "bundleID": "com.apple.MenuBarAgent",
+      "frame": [
+        [
+          1400,
+          0
+        ],
+        [
+          20,
+          33
+        ]
+      ],
+      "actions": [
+        "AXPress"
+      ],
+      "children": [
+        {
+          "role": "AXUnknown",
+          "pid": 150,
+          "bundleID": "com.apple.systemuiserver",
+          "frame": [
+            [
+              1400,
+              4
+            ],
+            [
+              20,
+              24
+            ]
+          ],
+          "actions": [
+            "AXPress"
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

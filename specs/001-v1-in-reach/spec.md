@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-26
 
-**Status**: Draft
+**Status**: Accepted
 
 **Input**: Maintainer request (2026-12-26): the first spec, "v1: in reach", from
 [docs/concept.md](../../docs/concept.md#v1-in-reach) and the Phase 0 decisions in
@@ -331,8 +331,9 @@ Data
   reset, recovery) from [docs/concept.md](../../docs/concept.md#v1-in-reach), and the
   Phase 0 must-pass tests P0-1 to P0-8 as release gates. There is no
   `docs/release-alpha.md` yet ([AGENTS.md](../../AGENTS.md#spec-driven-workflow)).
-- **Issue**: none yet; the repository doesn't exist on GitHub. Milestone: "Alpha — v1:
-  in reach".
+- **Issue**: [#5](https://github.com/kafkade/beret/issues/5) (decisions and acceptance);
+  tracking issue [#30](https://github.com/kafkade/beret/issues/30), milestone "Alpha —
+  v1: in reach", summarised in [docs/roadmap.md](../../docs/roadmap.md).
 - **Related ADRs**: None yet. Candidates while planning: the macOS 27.3 item mechanism
   (`ItemController`), and the Rust core boundary
   ([docs/concept.md](../../docs/concept.md#architecture)).
@@ -393,7 +394,7 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
 - **Recommendation**: B. The pointer moves once per deliberate edit instead of on every
   drag, the plan can be undone as a whole, and a failure stops one batch. Cost: the bar
   doesn't change live while dragging.
-- **Status**: Open
+- **Status**: Decided 2026-12-26 (maintainer): B. Edits are batched and applied on Apply.
 
 ### D2: When the bar drifts from the saved layout
 
@@ -402,7 +403,7 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
   happen only when the person accepts. C: adopt the bar as the new layout silently.
 - **Recommendation**: B. It keeps the owner's rule that the pointer moves only during
   deliberate edits, and never loses the saved layout.
-- **Status**: Open
+- **Status**: Decided 2026-12-26 (maintainer): B. Keep hiding, offer "Restore your layout" once; move only when accepted.
 
 ### D3: Panel triggers and the default hotkey
 
@@ -411,7 +412,7 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
   C: also open on hovering the notch (the concept puts hover in v1.1).
 - **Recommendation**: A. One hotkey is in V1-4 and should work after setup; hover stays
   in v1.1.
-- **Status**: Open
+- **Status**: Decided 2026-12-26 (maintainer): A. Hotkey and beret's menu bar item, with a suggested hotkey confirmed during setup; hover stays in v1.1.
 
 ### D4: Encrypted storage before kafkade-core's Phase 4
 
@@ -421,7 +422,7 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
   then. C: beret-specific encryption meanwhile.
 - **Recommendation**: A. B drops V1-5 and C breaks the owner's rule. beret also needs
   adding to kafkade-core's roadmap and names policy as an adopting app.
-- **Status**: Open
+- **Status**: Decided 2026-12-26 (maintainer): A. Build on kafkade-store with test data only; the alpha waits for kafkade-core's encrypted storage, and beret joins kafkade-core's adopting apps.
 
 ## Approval
 
@@ -434,3 +435,4 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
 
 | Date | Gate | Decision |
 | --- | --- | --- |
+| 2026-12-26 | Spec | Accepted by the maintainer, with D1–D4 as recommended |

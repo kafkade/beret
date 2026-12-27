@@ -395,10 +395,11 @@ Done: concept, PRODUCT.md, name and brand (`brand/`), velvet registered in
    `TRADEMARKS.md`, CONTRIBUTING, SECURITY, AGENTS.md/CLAUDE.md, markdown lint,
    CHANGELOG, `.gitignore` keeping `spike/` sources as reference) and `git init`. The
    owner makes the first commit.
-4. Done, awaiting approval: Spec Kit 1.5.0 with the kafkade preset 1.2.1, the
-   constitution, and the first spec, `specs/001-v1-in-reach/` (Draft).
-5. Brand rollout once the repo exists: social preview upload, brand issues, the app-sites
-   milestone, beret's tile on kafkade.com.
+4. Done: Spec Kit 1.5.0 with the kafkade preset 1.2.1, the constitution, and the first
+   spec, `specs/001-v1-in-reach/`, accepted 2026-12-26 with D1–D4 as recommended.
+5. Brand rollout: tracked in kafkade/beret#4 (social preview, kafkade/brand, name
+   clearance, the app-sites milestone, beret's tile on kafkade.com). The alpha roadmap
+   is in [roadmap.md](roadmap.md).
 6. Untested from Phase 0: panel and typing latency, macOS betas, an in-place upgrade with
    a saved layout, and a cursor-free way to reorder.
 
@@ -419,6 +420,10 @@ is pressing the intended icon and release buttons and modifiers on any failure.
 Later the same day: the name beret, the mark 2D arched brim on velvet, paper on night
 in dark; no code copied from other projects; investigate a Rust core with
 a Swift layer, and GPUI (see Architecture). No notes feature in this app. Encrypt all data at rest through kafkade-core.
+Spec 001 accepted (2026-12-26): layout edits batch on Apply; when the bar drifts, beret
+offers "Restore your layout" and moves nothing unasked; the panel opens from a hotkey
+and beret's menu bar item (hover in v1.1); the alpha builds on test data and waits for
+kafkade-core's encrypted storage.
 
 ## Revision log
 

@@ -1,0 +1,30 @@
+[workspace]
+resolver = "3"
+members = ["crates/beret-core", "crates/beret-store", "crates/beret-ffi"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "AGPL-3.0-only"
+repository = "https://github.com/kafkade/beret"
+publish = false
+
+[workspace.dependencies]
+beret-core = { path = "crates/beret-core" }
+thiserror = "2"
+uniffi = "0.33.0"
+proptest = "1"
+# kafkade-store (git tag v0.1.0) joins with beret-store (tasks T080–T081).
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+# Keep the default `panic = "unwind"`: UniFFI turns a panic into a Swift error only
+# when it unwinds (ADR 0002).
+[profile.release]
+opt-level = "s"
+lto = "thin"
