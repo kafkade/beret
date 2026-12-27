@@ -31,7 +31,12 @@ again in 27.4 for other managers, so whatever beret uses must be replaceable per
    first window holds one `AXGroup` per item, wrapping the app's `AXButton`, an Apple
    module's `AXGroup`/`AXHostingView` around an `AXMenuBarItem`, or one systemuiserver
    extra reporting `AXUnknown`; the overflow button, live-activity pills and indicators
-   sit outside the wrappers (verified read-only on the live bar, 2026-12-26).
+   sit outside the wrappers (verified read-only on the live bar, 2026-12-26). The one
+   exception: while an app uses Location Services, the location arrow (`AXImage`
+   `location.fill`) sits inside Control Center's `AXHostingView` beside its item. A
+   hosting view may hold such `AXImage` indicators beside its one item; they count as
+   indicators, and any other extra child still fails the check (found in T043, approved
+   2026-12-27).
 7. **Never** write other apps' or MenuBarAgent's preferences, use "Remove from Menu
    Bar", or use private frameworks or entitlements.
 

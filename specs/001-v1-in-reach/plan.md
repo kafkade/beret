@@ -187,20 +187,20 @@ implementation.
 
 | Criterion | Command or procedure | Result | Evidence |
 | --- | --- | --- | --- |
-| FR-001 | `codesign -d --entitlements - beret.app` and Info.plist review: no Screen Recording use; Q1 | Pending | |
-| FR-002 | Q1: no permission → explanation, Settings link, bar snapshot unchanged | Pending | |
+| FR-001 | `codesign -d --entitlements - beret.app` and Info.plist review: no Screen Recording use; Q1 | Pass | 2026-12-27, macOS 27.3 (26C62), debug build: entitlements only `get-task-allow` (debug); Info.plist has `LSUIElement` and no usage strings; Q1 asks for Accessibility only |
+| FR-002 | Q1: no permission → explanation, Settings link, bar snapshot unchanged | Partial | 2026-12-27, macOS 27.3 (26C62), debug build: Q1 run earlier the same day: explanation, Settings link, beret continued without a relaunch once allowed; the before/after bar snapshot wasn't recorded |
 | FR-003 | `nettop -p beret` during Q2–Q5 shows no connections; no analytics or crash SDK among dependencies | Pending | |
-| FR-004 | `nm` on the binary: no `CGWindowListCreateImage` or ScreenCaptureKit symbols; TCC shows no Screen Recording request | Pending | |
+| FR-004 | `nm` on the binary: no `CGWindowListCreateImage` or ScreenCaptureKit symbols; TCC shows no Screen Recording request | Pass | 2026-12-27, macOS 27.3 (26C62), debug build: `nm -u` on `beret` and `beret.debug.dylib` finds no screen-capture symbols; `otool -L` shows no ScreenCaptureKit |
 | FR-005 | `beretTests` fixture tests for item states; Q2 and Q3 lists match the bar | Pending | |
 | FR-006 | `cargo test -p beret-core identity` (proptest); Q3 relaunch of the multi-item test app | Pending | |
 | FR-007 | Fixture test of coalescing; Q2: a test item added and removed shows within 1 s (signpost) | Pending | |
-| FR-008 | Q2 (built-in) and Q5 (external) panel positions | Pending | |
+| FR-008 | Q2 (built-in) and Q5 (external) panel positions | Partial | 2026-12-27, macOS 27.3 (26C62), debug build: built-in display (1728 pt wide): panel at x 704–1024, centred under the notch; external display (Q5) not run |
 | FR-009 | Q2: hidden and overflowed test items listed and marked | Partial | 2026-12-27, macOS 27.3, test items only: overflowed test items listed under Overflowed with the ember dot; nothing is hidden before US2, so Hidden is untested |
 | FR-010 | Q2: a multi-item app's entries distinguishable | Pass | 2026-12-27, macOS 27.3, test items only: one app's six items read T1–T6; repeated titles get their position, e.g. "T1 (6)" |
-| FR-011 | Q2 with `beret-diagnostics pointer-trace`: zero movement | Pass (keyboard) | 2026-12-27, macOS 27.3, test items only: `beret-diagnostics pointer-trace` logged 0 moves across the 32 timed keyboard activations; mouse activation not run |
+| FR-011 | Q2 with `beret-diagnostics pointer-trace`: zero movement | Pass | 2026-12-27, macOS 27.3 (26C62), debug build, test items only: `beret-diagnostics pointer-trace` logged 0 moves across the 32 timed keyboard activations; with the mouse, the pointer stayed where the maintainer clicked |
 | FR-012 | Q2 with the opt-in off and on | Partial | 2026-12-27, macOS 27.3, test items only: ⌥Return with the opt-in off shows the opt-in note and opens nothing; opt-in on waits for simulated clicks |
-| FR-013 | Q2 keyboard only, and with VoiceOver | Partial | 2026-12-27, macOS 27.3, test items only: ↑↓, Return, Esc and ⌥Return driven through System Events; each row exposes its label ("beret test items, T3, overflowed"), AXPress and "Show secondary menu"; the live VoiceOver walkthrough needs the maintainer |
-| FR-014 | Q2: hotkey changed in Settings and used; beret's item opens the panel | Partial | 2026-12-27, macOS 27.3, test items only: ⌃⌘B confirmed at setup opens and closes the panel, TextEdit stays active and gets the next typing; changing it in Settings not rerun |
+| FR-013 | Q2 keyboard only, and with VoiceOver | Pass | 2026-12-27, macOS 27.3 (26C62), debug build, test items only: ↑↓, Return, Esc and ⌥Return work from the keyboard; with VoiceOver the maintainer heard each row as it was selected, the Overflowed heading with VO keys, the opt-in note, and focus back in TextEdit after Esc (after the fix that moves VoiceOver's focus with the selection) |
+| FR-014 | Q2: hotkey changed in Settings and used; beret's item opens the panel | Pass | 2026-12-27, macOS 27.3 (26C62), debug build: ⌃⌘B confirmed at setup opens and closes the panel; changed to ⌃⌥B in Settings and used, then set back (after the fix that sizes the Settings window); beret's item opens the panel |
 | FR-015 | Q3: drag between and within sections; `cargo test -p beret-core planner` | Pending | |
 | FR-016 | Q3: Clock and Control Center marked fixed with the link | Pending | |
 | FR-017 | `cargo test -p beret-core fit`; Q3 fit warning | Pending | |
@@ -219,7 +219,7 @@ implementation.
 | FR-030 | Q5 idle hour with `top` and `powermetrics`; no repeating timers in code review | Pending | |
 | FR-031 | `cargo test -p beret-store` (refuses to open without a key; the file is unreadable without it); `strings` on the database shows no bundle ids | Blocked: the app path needs kafkade-core's keychain package | |
 | FR-032 | Schema review; `beret-store` test that only identities, order and sections are stored | Pending | |
-| SC-001 | Q2 over every reachable test item | Partial | 2026-12-27, macOS 27.3, test items only: every reachable test item (5 menus, 1 popover) opened from the panel; mouse not run |
+| SC-001 | Q2 over every reachable test item | Pass | 2026-12-27, macOS 27.3 (26C62), debug build, test items only: every reachable test item (5 menus, 1 popover) opened from the panel by keyboard and by mouse |
 | SC-002 | Q2 signposts over 20 runs, median and worst | Pass | 2026-12-27, macOS 27.3, test items only, 20 runs: `panel.open` median 8 ms, worst 12 ms (hotkey handler to window shown); choice to menu open median 112 ms, worst 158 ms (beret's `Item chosen` to the test app's `menu opened`, one log stream) |
 | SC-003 | Q5 idle hour; typing and scrolling baseline in #27 | Pending | |
 | SC-004 | A day of use with pointer-trace logging: zero beret-caused moves outside applies | Pending | |
@@ -250,16 +250,15 @@ implementation.
   contracts/item-controller.md. Reviewed by GPT-6.2 Sol (plan, then six implementation
   rounds) until no blocking issues remained.
 
-- **Proposed 2026-12-27 (T043), awaiting the maintainer: an indicator inside an Apple
+- **Approved 2026-12-27 by the maintainer (T043): an indicator inside an Apple
   module's hosting view.** While an app uses Location Services, macOS 27.3 draws the
   location arrow inside Control Center's `AXHostingView`, next to its `AXMenuBarItem`,
   as an `AXImage` with identifier `location.fill`. The parser required exactly one child
   there, so beret fell into safe mode whenever the arrow appeared (twice in one hour of
   T043, each time for seconds; captured live with a throwaway AX watcher). Proposal:
   accept `AXImage` children beside the one item, count them as system elements, and
-  keep refusing any other extra child. Implemented in `BarParser` with two fixture tests
-  so T043 could continue; drop it before committing if not approved. ADR 0001's
-  self-check list is updated once approved.
+  keep refusing any other extra child. Implemented in `BarParser` with two fixture
+  tests; ADR 0001's self-check list updated to match.
 - **Fixed 2026-12-27 (T043): recovery after a failed read.** Live runs found that the
   safe-mode notice was a modal `NSAlert` shown inside the read chain, so no read (not
   the 1 s retry, not change-driven checks) ran until someone dismissed it; that a
@@ -286,3 +285,4 @@ implementation.
 | 2026-12-26 | Implementation | Authorized by the maintainer (`/speckit-implement`); delivered phase by phase with a stop at each checkpoint |
 | 2026-12-26 | Plan revisions | Both 2026-12-26 revisions (development signing, the deeper 27.3 tree) approved by the maintainer |
 | 2026-12-27 | ADRs | ADRs 0001–0003 accepted by the maintainer |
+| 2026-12-27 | Plan revision | The location indicator in Control Center's hosting view (T043) approved by the maintainer |

@@ -31,3 +31,6 @@ All notable changes to this project are documented here. The format follows
 - beret no longer falls back to showing everything when macOS shows the location arrow
   next to Control Center, or when it checks the bar at launch before macOS lists
   beret's own icon.
+- The Settings window opens with its content, instead of as a bare title bar.
+- VoiceOver reads each panel item as the arrow keys select it, and speaks the panel's
+  notes.

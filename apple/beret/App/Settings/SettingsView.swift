@@ -71,11 +71,14 @@ final class SettingsWindow {
 
     func show(hotkey: Hotkey, store: LayoutStore, hotkeyChanged: @escaping (KeyCombo?) -> Void) {
         if window == nil {
-            let window = NSWindow(
-                contentViewController: NSHostingController(
-                    rootView: SettingsView(hotkey: hotkey, store: store, hotkeyChanged: hotkeyChanged)))
+            let host = NSHostingController(
+                rootView: SettingsView(hotkey: hotkey, store: store, hotkeyChanged: hotkeyChanged))
+            let window = NSWindow(contentViewController: host)
             window.title = "beret Settings"
             window.styleMask = [.titled, .closable]
+            // A grouped Form scrolls, so it has no height of its own: without this the
+            // window opens as a bare title bar.
+            window.setContentSize(host.view.fittingSize)
             window.isReleasedWhenClosed = false
             window.center()
             self.window = window

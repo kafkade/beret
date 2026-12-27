@@ -9,6 +9,8 @@ final class PanelState {
     var selection = 0
     /// A short note shown in the panel ("…needs the right-click setting").
     var message: String?
+    /// Counts openings, so VoiceOver's focus moves to the selection on each one.
+    var opened = 0
 
     var selected: PanelEntry? {
         entries.indices.contains(selection) ? entries[selection] : nil
