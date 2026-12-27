@@ -6,6 +6,9 @@ import SwiftUI
 struct PanelView: View {
     @Bindable var state: PanelState
     var activate: (PanelEntry, Bool) -> Void
+    /// The panel handles the arrow keys itself, so VoiceOver's cursor follows the
+    /// selection explicitly; otherwise nothing is spoken as the person moves.
+    @AccessibilityFocusState private var voiceOverFocus: Int?
 
     static let width: CGFloat = 320
     static let rowHeight: CGFloat = 30
@@ -37,13 +40,19 @@ struct PanelView: View {
                                 }
                                 row(entry, selected: index == state.selection)
                                     .id(index)
+                                    .accessibilityFocused($voiceOverFocus, equals: index)
                                     .onTapGesture { activate(entry, false) }
                             }
                         }
                     }
                     .scrollIndicators(.never)
                     // Keep the keyboard selection in view when the list is taller than the panel.
-                    .onChange(of: state.selection) { _, selection in scroller.scrollTo(selection) }
+                    .onChange(of: state.selection) { _, selection in
+                        scroller.scrollTo(selection)
+                        voiceOverFocus = selection
+                    }
+                    .onChange(of: state.opened) { voiceOverFocus = state.selection }
+                    .onAppear { voiceOverFocus = state.selection }
                 }
                 hints
             }
@@ -60,6 +69,12 @@ struct PanelView: View {
         .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
         .accessibilityElement(children: .contain)
         .accessibilityLabel("Menu bar items out of reach")
+        .onChange(of: state.message) { _, message in
+            // Notes appear without moving focus, so VoiceOver is told explicitly.
+            if let message {
+                AccessibilityNotification.Announcement(message).post()
+            }
+        }
     }
 
     private func header(_ kind: PanelEntry.Kind) -> some View {
