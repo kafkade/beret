@@ -3,7 +3,10 @@
 Stages come from [docs/concept.md](concept.md#product). Each stage is a GitHub
 milestone with an ordered tracking issue, and each item below is one PR-sized issue,
 in the order to build it: risky platform behaviour first, then features, then proof.
-GitHub is the source of truth for status; this file is a summary. ✓ marks done issues.
+GitHub is the source of truth for status; this file is a summary. ✓ marks done issues;
+**spec** marks an issue that needs its own Spec Kit feature before it's built (label
+`spec`). The whole alpha is spec 001. Each stage ends in a release (label `release` on
+its tracking issue).
 
 **North star:** everything at the top of your screen, in reach. v1 earns trust as a
 menu bar manager (alpha, then 1.0 for everyone); v1.1 and v2 deepen it; v3 turns the
@@ -11,14 +14,14 @@ notch into a shelf, and v4 brings live information to it. Every notch module shi
 if it's about the top of the screen, doesn't do another kafkade app's job, keeps the
 privacy promise, and costs nothing when off.
 
-| Stage | Milestone | Tracking issue |
-| --- | --- | --- |
-| Alpha | Alpha — v1: in reach | [#30](https://github.com/kafkade/beret/issues/30) |
-| 1.0 | 1.0 — public release | [#62](https://github.com/kafkade/beret/issues/62) |
-| v1.1 | v1.1 — more control | [#63](https://github.com/kafkade/beret/issues/63) |
-| v2 | v2 — search and rules | [#64](https://github.com/kafkade/beret/issues/64) |
-| v3 | v3 — the shelf | [#65](https://github.com/kafkade/beret/issues/65) |
-| v4 | v4 — live at the notch | [#66](https://github.com/kafkade/beret/issues/66) |
+| Stage | Milestone | Tracking issue | Release when done |
+| --- | --- | --- | --- |
+| Alpha | Alpha — v1: in reach | [#30](https://github.com/kafkade/beret/issues/30) | the alpha, 0.x for the maintainer's Mac |
+| 1.0 | 1.0 — public release | [#62](https://github.com/kafkade/beret/issues/62) | 1.0, the first public release |
+| v1.1 | v1.1 — more control | [#63](https://github.com/kafkade/beret/issues/63) | yes |
+| v2 | v2 — search and rules | [#64](https://github.com/kafkade/beret/issues/64) | yes |
+| v3 | v3 — the shelf | [#65](https://github.com/kafkade/beret/issues/65) | yes |
+| v4 | v4 — live at the notch | [#66](https://github.com/kafkade/beret/issues/66) | yes |
 
 ## Alpha: v1: in reach
 
@@ -112,31 +115,31 @@ tile).
 v1 for everyone: signed, notarised and updatable, with the permission flow settled. No
 new features beyond the alpha.
 
-1. [#37](https://github.com/kafkade/beret/issues/37) Settle the permission flow for macOS 27.3 (from [#31](https://github.com/kafkade/beret/issues/31)).
-2. [#33](https://github.com/kafkade/beret/issues/33) Developer ID signing and notarisation.
-3. [#34](https://github.com/kafkade/beret/issues/34) Sparkle updates, the only network use.
+1. [#37](https://github.com/kafkade/beret/issues/37) **spec** · Settle the permission flow for macOS 27.3 (from [#31](https://github.com/kafkade/beret/issues/31)).
+2. [#33](https://github.com/kafkade/beret/issues/33) **spec** · Developer ID signing and notarisation.
+3. [#34](https://github.com/kafkade/beret/issues/34) **spec** · Sparkle updates, the only network use.
 4. [#35](https://github.com/kafkade/beret/issues/35) Homebrew cask.
 5. [#36](https://github.com/kafkade/beret/issues/36) beret.kafkade.com with the privacy notice (and the rest of [#4](https://github.com/kafkade/beret/issues/4)).
 
 ## v1.1: more control
 
-1. [#38](https://github.com/kafkade/beret/issues/38) An Always Hidden section.
+1. [#38](https://github.com/kafkade/beret/issues/38) **spec** · An Always Hidden section.
 2. [#39](https://github.com/kafkade/beret/issues/39) Hover the notch to reveal.
-3. [#40](https://github.com/kafkade/beret/issues/40) Manual profiles.
+3. [#40](https://github.com/kafkade/beret/issues/40) **spec** · Manual profiles.
 
 ## v2: search and rules
 
 1. [#41](https://github.com/kafkade/beret/issues/41) Search.
-2. [#42](https://github.com/kafkade/beret/issues/42) Per-icon hotkeys.
-3. [#43](https://github.com/kafkade/beret/issues/43) Rules: show an item when a condition holds.
-4. [#44](https://github.com/kafkade/beret/issues/44) Automatic profiles per display or setup.
+2. [#42](https://github.com/kafkade/beret/issues/42) **spec** · Per-icon hotkeys.
+3. [#43](https://github.com/kafkade/beret/issues/43) **spec** · Rules: show an item when a condition holds.
+4. [#44](https://github.com/kafkade/beret/issues/44) **spec** · Automatic profiles per display or setup.
 5. [#45](https://github.com/kafkade/beret/issues/45) Spacing and appearance.
 6. [#46](https://github.com/kafkade/beret/issues/46) Badges from hidden items.
 
 ## v3: the shelf
 
-1. [#47](https://github.com/kafkade/beret/issues/47) The shelf: the panel grows into the notch.
-2. [#48](https://github.com/kafkade/beret/issues/48) File tray.
+1. [#47](https://github.com/kafkade/beret/issues/47) **spec** · The shelf: the panel grows into the notch.
+2. [#48](https://github.com/kafkade/beret/issues/48) **spec** · File tray.
 3. [#51](https://github.com/kafkade/beret/issues/51) The shelf on notchless and external displays.
 4. [#49](https://github.com/kafkade/beret/issues/49) Spike: Now Playing, kora first, others without private API.
 5. [#50](https://github.com/kafkade/beret/issues/50) Spike: system HUDs from the notch.
@@ -147,10 +150,10 @@ new features beyond the alpha.
 Ordered by fit with the owner's daily work, then by risk.
 
 1. [#53](https://github.com/kafkade/beret/issues/53) Spike: live activity sources with a supported API.
-2. [#54](https://github.com/kafkade/beret/issues/54) Coding-agent progress at the notch.
+2. [#54](https://github.com/kafkade/beret/issues/54) **spec** · Coding-agent progress at the notch.
 3. [#55](https://github.com/kafkade/beret/issues/55) Batteries.
-4. [#61](https://github.com/kafkade/beret/issues/61) Other kafkade apps at the notch (cork, brega, kite).
-5. [#56](https://github.com/kafkade/beret/issues/56) Clipboard history, local and opt-in.
+4. [#61](https://github.com/kafkade/beret/issues/61) **spec** · Other kafkade apps at the notch (cork, brega, kite).
+5. [#56](https://github.com/kafkade/beret/issues/56) **spec** · Clipboard history, local and opt-in.
 6. [#58](https://github.com/kafkade/beret/issues/58) Stay awake.
 7. [#57](https://github.com/kafkade/beret/issues/57) Transform shelved files.
 8. [#59](https://github.com/kafkade/beret/issues/59) Spike: meeting controls through public APIs.
