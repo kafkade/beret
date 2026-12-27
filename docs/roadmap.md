@@ -23,6 +23,37 @@ privacy promise, and costs nothing when off.
 | v3 | v3 — the shelf | [#65](https://github.com/kafkade/beret/issues/65) | yes |
 | v4 | v4 — live at the notch | [#66](https://github.com/kafkade/beret/issues/66) | yes |
 
+## Order of work
+
+The ordered list of what to build, with priorities, is the GitHub issue
+[Roadmap: from the alpha to the shelf (#69)](https://github.com/kafkade/beret/issues/69).
+Its first item is always the latest session handoff issue (now
+[#68](https://github.com/kafkade/beret/issues/68)): loose ends from the last session and a
+prompt to start the next one. This file keeps the stages, their exits and the settled
+decisions.
+
+## Settled
+
+Decisions the maintainer has made; details in [docs/concept.md](concept.md#decisions-log)
+and the [spec 001 decisions](../specs/001-v1-in-reach/spec.md#decisions).
+
+| Question | Decision |
+| --- | --- |
+| Platform | macOS 27 and later, Apple silicon only; no iPhone app |
+| Permission | Accessibility only, never Screen Recording; the 27.3 flow is spike #31 |
+| Pointer | Moves only during a layout edit the person applies, and is put back |
+| Right-click on other apps' items | Opt-in, off by default; an item's own `AXShowMenu` needs no opt-in |
+| macOS's overflow button | Minimised, not removed: a fit warning, and beret's panel does its job |
+| Apple items macOS won't move | An accepted platform limit, marked fixed with a link to Settings |
+| Layout edits (D1) | Batched and applied with Apply |
+| Drift (D2) | Keep hiding; offer "Restore your layout"; never move unasked |
+| Opening the panel (D3) | One hotkey confirmed at setup, and beret's own icon; hover is v1.1 |
+| Storage (D4) | Encrypted through kafkade-core only; test data until it lands |
+| Code | Swift app, small pure Rust core; no code copied from other projects |
+| Licence | AGPL-3.0-only with the kafkade names policy |
+| Distribution | Developer ID, notarised, Sparkle, Homebrew; not the Mac App Store |
+| Work | Spec Kit with the kafkade preset; agents never commit |
+
 ## Alpha: v1: in reach
 
 beret as the maintainer's daily menu bar manager on a notched Mac running macOS 27.
@@ -39,7 +70,7 @@ must-pass tests (P0-1 to P0-8, [spike report](spike-report.md))
 
 1. ✓ [#5](https://github.com/kafkade/beret/issues/5) Decide D1–D4 and accept spec 001.
    Planning starts only after this.
-2. [#6](https://github.com/kafkade/beret/issues/6) CI: markdown lint and the `CI Pass`
+2. ✓ [#6](https://github.com/kafkade/beret/issues/6) CI: markdown lint and the `CI Pass`
    aggregate job, then the gate in github-infra.
 3. [#7](https://github.com/kafkade/beret/issues/7) ADR: the macOS 27 menu bar mechanism
    (`ItemController`).
@@ -106,11 +137,17 @@ must-pass tests (P0-1 to P0-8, [spike report](spike-report.md))
    with no lost icon, stuck input or unexpected pointer movement, fault injection
    recorded, and Phase 0 re-run on stable and beta.
 
+**Exit:** a week of daily use on the maintainer's notched Mac with no lost icon, stuck
+input or unexpected pointer movement; fault injection recorded; Phase 0 re-run on the
+current stable and beta ([#29](https://github.com/kafkade/beret/issues/29)).
+
 Outside the milestone: [#4](https://github.com/kafkade/beret/issues/4) the brand
 rollout (social preview, kafkade/brand, name clearance, the website, the kafkade.com
 tile).
 
 ## 1.0: public release
+
+**Exit:** a stranger installs beret from the site or Homebrew on a fresh Mac, grants access following only beret's instructions, and updates through Sparkle.
 
 v1 for everyone: signed, notarised and updatable, with the permission flow settled. No
 new features beyond the alpha.
@@ -123,11 +160,15 @@ new features beyond the alpha.
 
 ## v1.1: more control
 
+**Exit:** Always Hidden, hover and profiles in daily use with no regression in the alpha's checks.
+
 1. [#38](https://github.com/kafkade/beret/issues/38) **spec** · An Always Hidden section.
 2. [#39](https://github.com/kafkade/beret/issues/39) Hover the notch to reveal.
 3. [#40](https://github.com/kafkade/beret/issues/40) **spec** · Manual profiles.
 
 ## v2: search and rules
+
+**Exit:** any item reachable by name or its own shortcut, and rules showing items within a second with no idle cost.
 
 1. [#41](https://github.com/kafkade/beret/issues/41) Search.
 2. [#42](https://github.com/kafkade/beret/issues/42) **spec** · Per-icon hotkeys.
@@ -138,6 +179,8 @@ new features beyond the alpha.
 
 ## v3: the shelf
 
+**Exit:** the shelf in daily use with every module off costing nothing more than the v1 panel.
+
 1. [#47](https://github.com/kafkade/beret/issues/47) **spec** · The shelf: the panel grows into the notch.
 2. [#48](https://github.com/kafkade/beret/issues/48) **spec** · File tray.
 3. [#51](https://github.com/kafkade/beret/issues/51) The shelf on notchless and external displays.
@@ -146,6 +189,8 @@ new features beyond the alpha.
 6. [#52](https://github.com/kafkade/beret/issues/52) A few calm shelf styles.
 
 ## v4: live at the notch
+
+**Exit:** each shipped module passes the module rule; every spike has a recorded outcome.
 
 Ordered by fit with the owner's daily work, then by risk.
 
