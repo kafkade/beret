@@ -1,8 +1,24 @@
 # Roadmap
 
 Stages come from [docs/concept.md](concept.md#product). Each stage is a GitHub
-milestone with an ordered tracking issue, and each item below is one PR-sized issue.
-GitHub is the source of truth for status; this file is a summary.
+milestone with an ordered tracking issue, and each item below is one PR-sized issue,
+in the order to build it: risky platform behaviour first, then features, then proof.
+GitHub is the source of truth for status; this file is a summary. ✓ marks done issues.
+
+**North star:** everything at the top of your screen, in reach. v1 earns trust as a
+menu bar manager (alpha, then 1.0 for everyone); v1.1 and v2 deepen it; v3 turns the
+notch into a shelf, and v4 brings live information to it. Every notch module ships only
+if it's about the top of the screen, doesn't do another kafkade app's job, keeps the
+privacy promise, and costs nothing when off.
+
+| Stage | Milestone | Tracking issue |
+| --- | --- | --- |
+| Alpha | Alpha — v1: in reach | [#30](https://github.com/kafkade/beret/issues/30) |
+| 1.0 | 1.0 — public release | [#62](https://github.com/kafkade/beret/issues/62) |
+| v1.1 | v1.1 — more control | [#63](https://github.com/kafkade/beret/issues/63) |
+| v2 | v2 — search and rules | [#64](https://github.com/kafkade/beret/issues/64) |
+| v3 | v3 — the shelf | [#65](https://github.com/kafkade/beret/issues/65) |
+| v4 | v4 — live at the notch | [#66](https://github.com/kafkade/beret/issues/66) |
 
 ## Alpha: v1: in reach
 
@@ -18,7 +34,7 @@ must-pass tests (P0-1 to P0-8, [spike report](spike-report.md))
 
 ### Decide and set up
 
-1. [#5](https://github.com/kafkade/beret/issues/5) Decide D1–D4 and accept spec 001.
+1. ✓ [#5](https://github.com/kafkade/beret/issues/5) Decide D1–D4 and accept spec 001.
    Planning starts only after this.
 2. [#6](https://github.com/kafkade/beret/issues/6) CI: markdown lint and the `CI Pass`
    aggregate job, then the gate in github-infra.
@@ -28,7 +44,7 @@ must-pass tests (P0-1 to P0-8, [spike report](spike-report.md))
    layout.
 5. [#9](https://github.com/kafkade/beret/issues/9) Xcode project: a signed menu bar
    agent and Accessibility onboarding.
-6. [#10](https://github.com/kafkade/beret/issues/10) Rust workspace, UniFFI bindings and
+6. ✓ [#10](https://github.com/kafkade/beret/issues/10) Rust workspace, UniFFI bindings and
    the Swift package.
 
 ### Close the Phase 0 gaps (spikes)
@@ -91,14 +107,66 @@ Outside the milestone: [#4](https://github.com/kafkade/beret/issues/4) the brand
 rollout (social preview, kafkade/brand, name clearance, the website, the kafkade.com
 tile).
 
-## After alpha
+## 1.0: public release
 
-No milestones yet. From [docs/concept.md](concept.md#product):
+v1 for everyone: signed, notarised and updatable, with the permission flow settled. No
+new features beyond the alpha.
 
-- **Distribution:** Sparkle updates and a Homebrew cask for builds that leave the Mac;
-  insider builds later.
-- **v1.1:** Always Hidden, hover to reveal, manual profiles.
-- **v2:** search and per-icon hotkeys, rules, automatic profiles, spacing and
-  appearance, badges.
-- **v3 and v4:** the notch as a place: the shelf, file tray, Now Playing, live
-  activities and coding-agent progress.
+1. [#37](https://github.com/kafkade/beret/issues/37) Settle the permission flow for macOS 27.3 (from [#31](https://github.com/kafkade/beret/issues/31)).
+2. [#33](https://github.com/kafkade/beret/issues/33) Developer ID signing and notarisation.
+3. [#34](https://github.com/kafkade/beret/issues/34) Sparkle updates, the only network use.
+4. [#35](https://github.com/kafkade/beret/issues/35) Homebrew cask.
+5. [#36](https://github.com/kafkade/beret/issues/36) beret.kafkade.com with the privacy notice (and the rest of [#4](https://github.com/kafkade/beret/issues/4)).
+
+## v1.1: more control
+
+1. [#38](https://github.com/kafkade/beret/issues/38) An Always Hidden section.
+2. [#39](https://github.com/kafkade/beret/issues/39) Hover the notch to reveal.
+3. [#40](https://github.com/kafkade/beret/issues/40) Manual profiles.
+
+## v2: search and rules
+
+1. [#41](https://github.com/kafkade/beret/issues/41) Search.
+2. [#42](https://github.com/kafkade/beret/issues/42) Per-icon hotkeys.
+3. [#43](https://github.com/kafkade/beret/issues/43) Rules: show an item when a condition holds.
+4. [#44](https://github.com/kafkade/beret/issues/44) Automatic profiles per display or setup.
+5. [#45](https://github.com/kafkade/beret/issues/45) Spacing and appearance.
+6. [#46](https://github.com/kafkade/beret/issues/46) Badges from hidden items.
+
+## v3: the shelf
+
+1. [#47](https://github.com/kafkade/beret/issues/47) The shelf: the panel grows into the notch.
+2. [#48](https://github.com/kafkade/beret/issues/48) File tray.
+3. [#51](https://github.com/kafkade/beret/issues/51) The shelf on notchless and external displays.
+4. [#49](https://github.com/kafkade/beret/issues/49) Spike: Now Playing, kora first, others without private API.
+5. [#50](https://github.com/kafkade/beret/issues/50) Spike: system HUDs from the notch.
+6. [#52](https://github.com/kafkade/beret/issues/52) A few calm shelf styles.
+
+## v4: live at the notch
+
+Ordered by fit with the owner's daily work, then by risk.
+
+1. [#53](https://github.com/kafkade/beret/issues/53) Spike: live activity sources with a supported API.
+2. [#54](https://github.com/kafkade/beret/issues/54) Coding-agent progress at the notch.
+3. [#55](https://github.com/kafkade/beret/issues/55) Batteries.
+4. [#61](https://github.com/kafkade/beret/issues/61) Other kafkade apps at the notch (cork, brega, kite).
+5. [#56](https://github.com/kafkade/beret/issues/56) Clipboard history, local and opt-in.
+6. [#58](https://github.com/kafkade/beret/issues/58) Stay awake.
+7. [#57](https://github.com/kafkade/beret/issues/57) Transform shelved files.
+8. [#59](https://github.com/kafkade/beret/issues/59) Spike: meeting controls through public APIs.
+9. [#60](https://github.com/kafkade/beret/issues/60) Spike: per-app volume with Core Audio taps.
+
+## Parked
+
+Not planned, because each needs a server, a phone app or private API and would break or
+strain the privacy promise ([concept](concept.md#later-the-notch-as-a-place)): phone sync
+and Beam (waits for kafkade-core's shared sync), cloud sharing, notifications in the
+notch (no public API to read other apps' notifications), the Lock Screen, and an MCP
+server for AI agents (until the shelf exists). Insider builds (a Sparkle beta channel)
+come after 1.0 ships.
+
+## Out of scope
+
+Other apps' jobs, the Bartender lesson: app cleaner, calculator, launcher, Dock
+previews, developer tools, stocks, translation, screenshots, OCR (needs Screen
+Recording), notes, and the rest listed in the [concept](concept.md#later-the-notch-as-a-place).

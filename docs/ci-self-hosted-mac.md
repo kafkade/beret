@@ -37,6 +37,10 @@ mac-runners off beret     # unset MACOS_RUNNER first, then stop the runner
 `on` refuses until the workflow on `main` reads `MACOS_RUNNER` and keeps forks off the
 Mac.
 
+After turning the runner on or off, re-run **all** jobs of a run (`gh run rerun <id>`),
+not only the failed ones: `--failed` reuses the earlier `Choose the macOS runner`
+result, so the Apple job goes back to the runner chosen before the change.
+
 ## Set up (done 2026-12-26)
 
 The runner lives in `~/dev/kafkade/.runners/beret-runner`, registered as `beret-mac` with
