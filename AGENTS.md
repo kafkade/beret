@@ -4,7 +4,11 @@
 
 Read [PRODUCT.md](PRODUCT.md), then [docs/concept.md](docs/concept.md) (its "Fixed
 decisions" and "Decisions log" record what the maintainer has decided) and
-[docs/spike-report.md](docs/spike-report.md) (what macOS 27 allows, measured). This
+[docs/spike-report.md](docs/spike-report.md) (what macOS 27 allows, measured). Then
+open the roadmap issue ([#69](https://github.com/kafkade/beret/issues/69)): the order of
+work, whose first item is the latest session handoff issue. Before a session ends, open
+a new handoff issue (loose ends as a checklist, and a prompt for the next session), put
+it first in the roadmap issue, and close the previous one. This
 file defines how agents work; keep it consistent with those documents when the
 maintainer approves a change. This is the only agent-instruction file; do not add
 tool-specific copies such as `.github/copilot-instructions.md`. `CLAUDE.md` exists only

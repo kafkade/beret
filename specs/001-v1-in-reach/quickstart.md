@@ -50,6 +50,25 @@ the bar is unchanged (snapshots identical). Switch beret on: without relaunching
 hotkey setup appears and the log shows `Self-check passed`. Switch it off again: the log
 says every icon is back and the explanation returns.
 
+### Troubleshooting first run on macOS 27.3
+
+- On 27.3, an app without the assistive-technology entitlement is asked for **System &
+  App Protection Override** rather than Accessibility (spike #31). Review the warning and
+  allow it for development; revoke it in the same pane afterwards.
+- If the button opens Settings but beret isn't listed and no prompt appears, macOS has
+  put beret on its "recently denied" list (log: `universalAccessAuthWarn` …
+  `phase=recentlyDenied`), which silently drops beret's requests. Clear it from a
+  terminal that has Full Disk Access (switch that off again afterwards), then relaunch
+  beret:
+
+  ```sh
+  defaults delete com.apple.universalaccess axAuthWarnRecentlyDeniedApplications
+  osascript -e 'quit app "beret"'; open ~/Applications/beret.app
+  ```
+
+- Avoid running `run-beret.sh --reset` repeatedly: clearing beret's record can put it
+  straight back on the "recently denied" list.
+
 ## Scenario 2: reach everything from the panel (US1)
 
 Launch `BeretTestItems.app --args --items 6 --popover` so some items overflow. Keep
