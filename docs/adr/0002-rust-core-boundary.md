@@ -1,6 +1,6 @@
 # 0002: The Rust core boundary
 
-**Status**: Proposed (2026-12-26). Issue [#8](https://github.com/kafkade/beret/issues/8).
+**Status**: Accepted (2026-12-27; proposed 2026-12-26). Issue [#8](https://github.com/kafkade/beret/issues/8).
 
 ## Context
 

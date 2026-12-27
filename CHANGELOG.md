@@ -18,4 +18,5 @@ All notable changes to this project are documented here. The format follows
 - The panel, in development: beret asks for Accessibility (never Screen Recording) and
   opens a panel beneath the notch, from a shortcut or its own icon, listing every menu
   bar icon that's out of reach; choosing one opens its menu without moving the pointer.
-  Nothing is hidden or moved yet.
+  Nothing is hidden or moved yet. Development builds ask for the shortcut on every
+  launch until kafkade-core's encrypted storage exists.

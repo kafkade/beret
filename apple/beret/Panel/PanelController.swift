@@ -67,10 +67,9 @@ final class PanelController {
         state.entries = PanelModel.entries(from: model.items, appName: ItemIcon.appName(for:))
         state.selection = 0
         state.message = nil
-        let rows = max(state.entries.count, 1)
         let geometry = NotchGeometry.geometry(of: screen)
         let maxHeight = geometry.screenFrame.height * 0.6
-        let height = min(CGFloat(rows) * (PanelView.rowHeight + 2) + 16, maxHeight)
+        let height = min(PanelView.height(for: state.entries), maxHeight)
         window.setFrame(PanelWindow.frame(size: CGSize(width: PanelView.width, height: height), on: geometry), display: false)
         window.orderFrontRegardless()
         window.makeKey()

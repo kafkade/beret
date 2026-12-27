@@ -48,7 +48,9 @@ Run `bash scripts/run-beret.sh --reset` (it keeps one registered copy in
 appears with a button that opens Privacy & Security › Accessibility with beret listed;
 the bar is unchanged (snapshots identical). Switch beret on: without relaunching, the
 hotkey setup appears and the log shows `Self-check passed`. Switch it off again: the log
-says every icon is back and the explanation returns.
+says every icon is back and the explanation returns. Development builds keep settings in
+memory only (D4), so they ask for the hotkey on every launch until kafkade-core's
+encrypted storage exists; that isn't a bug.
 
 ### Troubleshooting first run on macOS 27.3
 

@@ -1,6 +1,6 @@
 # 0003: Signing, sandbox, and distribution
 
-**Status**: Proposed (2026-12-26). Issue [#9](https://github.com/kafkade/beret/issues/9).
+**Status**: Accepted (2026-12-27; proposed 2026-12-26). Issue [#9](https://github.com/kafkade/beret/issues/9).
 
 ## Context
 

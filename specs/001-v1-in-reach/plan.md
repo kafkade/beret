@@ -77,9 +77,9 @@ Checked against the AGENTS.md principle sections listed in
 | 9: open source | AGPL; no personal data | Pass | Pass: fixtures anonymised; diagnostics write locally only |
 | Working on the maintainer's Mac | Snapshot, test items, hands off during moves | Pass | Pass: quickstart's safety rules |
 | Architecture boundaries | `ItemController` sole mechanism owner; pure core; separate store; serial actor | Pass | Pass: the contracts encode each rule |
-| Spec-Driven Workflow | Spec accepted before planning | Pass (accepted 2026-12-26) | Pass: ADRs Proposed |
+| Spec-Driven Workflow | Spec accepted before planning | Pass (accepted 2026-12-26) | Pass: ADRs 0001–0003 accepted 2026-12-27 |
 | Specs and releases; Git; PRs; CI | No commits or releases by agents; `CI Pass` gated only after proof | Pass | Pass |
-| ADRs | Lasting trade-offs as Proposed ADRs | — | Pass: 0001–0003 drafted |
+| ADRs | Lasting trade-offs as Proposed ADRs | — | Pass: 0001–0003 accepted 2026-12-27 |
 
 No violations; Complexity Tracking is empty.
 
@@ -147,12 +147,12 @@ None.
 
 ## Architecture decisions
 
-- [ADR 0001](../../docs/adr/0001-menu-bar-mechanism.md) (Proposed): the macOS 27
+- [ADR 0001](../../docs/adr/0001-menu-bar-mechanism.md) (Accepted): the macOS 27
   mechanism behind `ItemController`: AX read, divider hide, helper Cmd-drag, `AXPress`
   activation, self-check and safe mode.
-- [ADR 0002](../../docs/adr/0002-rust-core-boundary.md) (Proposed): `beret-core`,
+- [ADR 0002](../../docs/adr/0002-rust-core-boundary.md) (Accepted): `beret-core`,
   `beret-store`, `beret-ffi`, `BeretKit`, and the boundary rules.
-- [ADR 0003](../../docs/adr/0003-signing-sandbox-distribution.md) (Proposed): Developer
+- [ADR 0003](../../docs/adr/0003-signing-sandbox-distribution.md) (Accepted): Developer
   ID with the hardened runtime, no App Sandbox, agent app, no network in the alpha.
 
 ## Data, security, and recovery design *(mandatory)*
@@ -262,3 +262,4 @@ implementation.
 | 2026-12-26 | Plan | Accepted by the maintainer; ADRs 0001–0003 stay Proposed; implementation not yet authorized |
 | 2026-12-26 | Implementation | Authorized by the maintainer (`/speckit-implement`); delivered phase by phase with a stop at each checkpoint |
 | 2026-12-26 | Plan revisions | Both 2026-12-26 revisions (development signing, the deeper 27.3 tree) approved by the maintainer |
+| 2026-12-27 | ADRs | ADRs 0001–0003 accepted by the maintainer |
