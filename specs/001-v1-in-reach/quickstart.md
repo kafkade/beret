@@ -88,6 +88,10 @@ zero pointer movement. Esc, the hotkey and an outside click each close the panel
 typing goes back to TextEdit. ⌥Return on an item without a native secondary menu shows
 the opt-in note and moves nothing. Repeat with VoiceOver on.
 
+`bash scripts/test-ui.sh` automates the keyboard part (every overflowed test item, no
+pointer movement, Esc) and the Settings window; latency, the mouse, an outside click and
+VoiceOver stay manual.
+
 ## Scenario 3: choose and order (US2)
 
 Open Edit Layout. Expected: every item in bar order; Clock and Control Center marked

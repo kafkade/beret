@@ -234,7 +234,15 @@ bash scripts/build-beretkit.sh        # Apple silicon macOS: bindings + BeretFFI
 bash scripts/test-beretkit.sh         # BeretKit tests
 xcodegen --spec apple/project.yml     # generates apple/beret.xcodeproj (ignored)
 xcodebuild test -project apple/beret.xcodeproj -scheme beret -destination 'platform=macOS'
+bash scripts/test-ui.sh               # Mac UI tests on the live bar: local only, never in CI
 ```
+
+`scripts/test-ui.sh` runs the `beret-ui` scheme (`apple/beretUITests`): the panel from
+the hotkey, every overflowed test item opened from the keyboard with no pointer
+movement, Esc, and Settings. It uses only beret's own test items, needs beret allowed
+in System & App Protection Override and a bar full enough that the test items overflow
+(otherwise it skips), takes the keyboard for about a minute, and refuses to start while
+another Mac UI test run is active.
 
 Put your team id in the ignored `apple/Config/Local.xcconfig`
 (`DEVELOPMENT_TEAM = …`) so the app is signed with a stable identity and keeps its

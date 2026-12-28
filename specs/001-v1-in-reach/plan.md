@@ -188,7 +188,7 @@ implementation.
 | Criterion | Command or procedure | Result | Evidence |
 | --- | --- | --- | --- |
 | FR-001 | `codesign -d --entitlements - beret.app` and Info.plist review: no Screen Recording use; Q1 | Pass | 2026-12-27, macOS 27.3 (26C62), debug build: entitlements only `get-task-allow` (debug); Info.plist has `LSUIElement` and no usage strings; Q1 asks for Accessibility only |
-| FR-002 | Q1: no permission → explanation, Settings link, bar snapshot unchanged | Partial | 2026-12-27, macOS 27.3 (26C62), debug build: Q1 run earlier the same day: explanation, Settings link, beret continued without a relaunch once allowed; the before/after bar snapshot wasn't recorded |
+| FR-002 | Q1: no permission → explanation, Settings link, bar snapshot unchanged | Pass | 2026-12-27, macOS 27.3 (26C62): after `run-beret.sh --reset`, the explanation and the Settings button appeared; `beret-diagnostics snapshot` before and after listed the same items in the same order and placement (beret's own items aside), with one extra system element (an indicator, not an item); beret continued without a relaunch once allowed |
 | FR-003 | `nettop -p beret` during Q2–Q5 shows no connections; no analytics or crash SDK among dependencies | Pending | |
 | FR-004 | `nm` on the binary: no `CGWindowListCreateImage` or ScreenCaptureKit symbols; TCC shows no Screen Recording request | Pass | 2026-12-27, macOS 27.3 (26C62), debug build: `nm -u` on `beret` and `beret.debug.dylib` finds no screen-capture symbols; `otool -L` shows no ScreenCaptureKit |
 | FR-005 | `beretTests` fixture tests for item states; Q2 and Q3 lists match the bar | Pending | |
