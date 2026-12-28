@@ -63,6 +63,21 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         TEST_HOST: $(BUILT_PRODUCTS_DIR)/beret.app/Contents/MacOS/beret
         BUNDLE_LOADER: $(TEST_HOST)
+  # Mac UI tests: they act on the live menu bar through beret's own test items, so they
+  # run only on request (scripts/test-ui.sh), never in CI or the `beret` scheme.
+  beretUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - path: beretUITests
+    dependencies:
+      - target: beret
+      - target: BeretTestItems
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kafkade.beret.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: beret
   # Development only: never embedded in the app.
   BeretTestItems:
     type: application
@@ -99,3 +114,13 @@ schemes:
     test:
       targets:
         - beretTests
+  # BeretTestItems is built as a dependency of beretUITests. Listing it here would stop
+  # Xcode creating its own scheme, which CI and scripts/run-beret.sh build.
+  beret-ui:
+    build:
+      targets:
+        beret: all
+        beretUITests: [test]
+    test:
+      targets:
+        - beretUITests

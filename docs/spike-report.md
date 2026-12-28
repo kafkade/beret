@@ -303,6 +303,25 @@ wasn't looked for during those runs; it's recorded with the per-app cases below.
 16 November post ("Additional entitlement details will be available soon"), so there is
 nothing to request yet. Checked on Apple's developer news; recheck before each release.
 
+**Per-app cases, first pass (maintainer, 2026-12-27).** Scope MenuBarAgent only: the
+self-check passed. Scope MenuBarAgent plus BeretTestItems: passed. Watching, pressing,
+the indicator and "Ask every time" weren't recorded for these runs; rerun each case
+with `bash scripts/spike-31-case.sh <case>` to record them.
+
+**Tooling.** `scripts/spike-31-case.sh <case>` measures one case after the scope is set
+by hand (macOS doesn't let a script change it): it relaunches beret, records the
+self-check, whether a new test item is noticed, whether a press from the panel opens a
+test item, and every change to the bar's indicators with the step it followed
+(`beret-diagnostics indicators --watch`). Reports go to `target/spike-31/`. A trial on
+2026-12-27 (scope as left by the maintainer) passed all three checks.
+
+**The indicator.** A live-activity pill, `live-activity-pill-com.apple.accessibility.AXVisualSupportAgent`,
+was in the bar throughout the trial, including the 5 s while beret was quit, so it
+wasn't caused by beret then. Another Accessibility client was active (this terminal's
+scripting and the diagnostics watcher among them). Whether it's the transparency
+indicator, and which apps it names, needs a look at the pill itself; record that in the
+next case run.
+
 **Still to run, with the maintainer at the Mac** (beret's test items only; the Apple
 items need the maintainer's go-ahead for that run):
 

@@ -11,6 +11,7 @@ import os
 //             falls back to ordinal identities)
 // --ticking   change the first item's title every second, like a clock
 // --popover   the last item opens a popover instead of a menu
+// --report P  also append each "menu opened" / "popover opened" line to file P (UI tests)
 //
 // Each menu or popover logs when it opens (subsystem com.kafkade.beret.testitems), so
 // `log stream` shows how long a press from beret's panel took to open it.
@@ -38,11 +39,15 @@ final class TestItemsController: NSObject, NSMenuDelegate {
     private let named: Bool
     private let popoverLast: Bool
     private var ticker: Timer?
+    private let report: URL?
     private let popover = NSPopover()
 
     init(arguments: [String]) {
         named = arguments.contains("--named")
         popoverLast = arguments.contains("--popover")
+        report = arguments.firstIndex(of: "--report").flatMap { index in
+            arguments.indices.contains(index + 1) ? URL(fileURLWithPath: arguments[index + 1]) : nil
+        }
         super.init()
         let count = arguments.firstIndex(of: "--items").flatMap { index in
             arguments.indices.contains(index + 1) ? Int(arguments[index + 1]) : nil
@@ -82,11 +87,25 @@ final class TestItemsController: NSObject, NSMenuDelegate {
         } else {
             popover.show(relativeTo: sender.bounds, of: sender, preferredEdge: .minY)
             Self.log.notice("popover opened: \(sender.title, privacy: .public)")
+            record("popover opened: \(sender.title)")
         }
     }
 
     func menuWillOpen(_ menu: NSMenu) {
         Self.log.notice("menu opened: \(menu.title, privacy: .public)")
+        record("menu opened: \(menu.title)")
+    }
+
+    /// Appends a line to the `--report` file, for tests that can't read the log.
+    private func record(_ line: String) {
+        guard let report else { return }
+        if !FileManager.default.fileExists(atPath: report.path) {
+            FileManager.default.createFile(atPath: report.path, contents: nil)
+        }
+        guard let handle = try? FileHandle(forWritingTo: report) else { return }
+        defer { try? handle.close() }
+        _ = try? handle.seekToEnd()
+        try? handle.write(contentsOf: Data((line + "\n").utf8))
     }
 
     @objc func removeItem() {

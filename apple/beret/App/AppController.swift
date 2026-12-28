@@ -74,6 +74,10 @@ final class AppController {
             Log.app.notice("Waiting for the Accessibility permission; nothing in the menu bar is changed.")
             startup.showAccessibilityOnboarding()
         }
+        #if DEBUG
+            // The Mac UI tests open Settings this way: beret's item may sit in the overflow.
+            if ProcessInfo.processInfo.environment["BERET_OPEN_SETTINGS"] == "1" { showSettings() }
+        #endif
     }
 
     func stop() {
