@@ -84,7 +84,8 @@ must-pass tests (P0-1 to P0-8, [spike report](spike-report.md))
 ### Close the Phase 0 gaps (spikes)
 
 1. [#11](https://github.com/kafkade/beret/issues/11) Re-run Phase 0 on the current
-   macOS 27 beta.
+   macOS 27 beta: deferred until the first distributed release (spec 001 D6,
+   2026-12-27).
 2. [#12](https://github.com/kafkade/beret/issues/12) Displays, Spaces, full screen,
    auto-hide, Sound and Spotlight.
 3. [#13](https://github.com/kafkade/beret/issues/13) Recovery gaps: permission loss, a
@@ -135,11 +136,13 @@ must-pass tests (P0-1 to P0-8, [spike report](spike-report.md))
    layout (P0-8).
 3. [#29](https://github.com/kafkade/beret/issues/29) Alpha sign-off: a week of daily use
    with no lost icon, stuck input or unexpected pointer movement, fault injection
-   recorded, and Phase 0 re-run on stable and beta.
+   recorded, and Phase 0 re-run on stable (the beta after the first distributed
+   release, spec 001 D6).
 
 **Exit:** a week of daily use on the maintainer's notched Mac with no lost icon, stuck
 input or unexpected pointer movement; fault injection recorded; Phase 0 re-run on the
-current stable and beta ([#29](https://github.com/kafkade/beret/issues/29)).
+current stable ([#29](https://github.com/kafkade/beret/issues/29)); betas from the first
+distributed release on (spec 001 D6).
 
 Outside the milestone: [#4](https://github.com/kafkade/beret/issues/4) the brand
 rollout (social preview, kafkade/brand, name clearance, the website, the kafkade.com

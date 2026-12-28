@@ -224,8 +224,8 @@ implementation.
 | SC-003 | Q5 idle hour; typing and scrolling baseline in #27 | Pending | |
 | SC-004 | A day of use with pointer-trace logging: zero beret-caused moves outside applies | Pending | |
 | SC-005 | Q4 table, every fault, three runs each | Pending | |
-| SC-006 | Q3 relaunches, Q5 logout, Q6 upgrade on a point release and a beta | Blocked: needs the next point release and a beta | |
-| SC-007 | Phase 0 must-pass re-run on stable and beta (#11, #29) | Pending | |
+| SC-006 | Q3 relaunches, Q5 logout, Q6 upgrade on a point release and a beta | Blocked: needs the next point release (the beta waits for the first distributed release, spec D6) | |
+| SC-007 | Phase 0 must-pass re-run on stable and beta (#11, #29) | Pending (stable only until the first distributed release, spec D6) | |
 
 ## Revisions
 

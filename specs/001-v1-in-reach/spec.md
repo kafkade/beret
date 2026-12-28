@@ -303,9 +303,10 @@ Data
   unchanged.
 - **SC-006**: A saved layout survives the owning app relaunching, beret relaunching,
   logout and login, and an in-place macOS point update and the current beta, recorded
-  per build.
+  per build. (The beta waits for the first distributed release, D6.)
 - **SC-007**: Every Phase 0 must-pass test (P0-1 to P0-8) is re-run and recorded
-  separately on the current stable macOS 27.x and the current beta before alpha.
+  separately on the current stable macOS 27.x and the current beta before alpha. (The
+  beta waits for the first distributed release, D6.)
 
 ## Assumptions
 
@@ -449,7 +450,30 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
 - **Recommendation**: C. It removes the flash for the one failure seen, keeps
   "release when in doubt" for everything else, and bounds the doubt to 1 s.
 - **Status**: Decided 2026-12-27 (maintainer): C. Hold for up to 1 s only for the
-  mid-change signature; any other failure releases at once (T049, #20).
+  mid-change signatures; any other failure releases at once (T049, #20). Extended the
+  same day (maintainer): the hold also covers an `AXApplication` element appearing in
+  the tree while an app adds its items (seen for 0.19 s, and at launch, in spike #31's
+  runs).
+
+### D6: macOS betas before the first distributed release
+
+- **Context**: SC-006 and SC-007 asked for results on the current macOS 27 beta before
+  the alpha, and #11 re-runs Phase 0 on it.
+- **Status**: Decided 2026-12-27 (maintainer): betas aren't covered until beret's first
+  version is distributed. Until then, SC-006 and SC-007 are recorded on stable only;
+  #11 and the beta parts of #29 wait for that release.
+
+### D7: Noticing a lost permission without a notification
+
+- **Context**: spike #13 found that `tccutil reset` posts no notification; beret
+  noticed 20 s later, on its next refused read, so hidden items could stay hidden until
+  the bar changed.
+- **Options**: A: re-check the permission on events beret gets at no idle cost (another
+  app becoming active, the screens waking, the session becoming active or unlocking,
+  opening the panel). B: A plus a slow timer while something is hidden. C: rely on the
+  next read.
+- **Status**: Decided 2026-12-27 (maintainer): A, as recommended. Implemented in
+  `TrustMonitor`.
 
 ## Approval
 
@@ -464,3 +488,5 @@ There is no app. The evidence is the Phase 0 prototype in `spike/` on macOS 27.3
 | --- | --- | --- |
 | 2026-12-26 | Spec | Accepted by the maintainer, with D1–D4 as recommended |
 | 2026-12-27 | Decision | D5 decided by the maintainer: C, as recommended |
+| 2026-12-27 | Decision | D5 extended to the `AXApplication` signature; D6: betas wait for the first distributed release (maintainer) |
+| 2026-12-27 | Decision | D7 decided by the maintainer: A, as recommended |

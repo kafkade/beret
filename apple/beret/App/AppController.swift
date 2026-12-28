@@ -33,6 +33,9 @@ final class AppController {
     private var recovering = false
     /// Ties each scheduled retry to the failure that scheduled it.
     private var recoveryToken = 0
+    /// MenuBarAgent quit and the watcher is waiting for it: show everything, but no notice
+    /// unless it doesn't come back.
+    private var agentAway = false
     /// This session has been ready at least once (so a failed read is likely transient).
     private var wasReady = false
     /// Refusals since macOS last reported a trust change; stops a restart loop. Only a
@@ -50,9 +53,10 @@ final class AppController {
     }
 
     func start() {
-        menu.onOpenPanel = { [weak self] in self?.panel.toggle() }
+        // Opening the panel is also a moment to confirm the permission (D7).
+        menu.onOpenPanel = { [weak self] in self?.openOrClosePanel() }
         menu.onSettings = { [weak self] in self?.showSettings() }
-        hotkey.onPress = { [weak self] in self?.panel.toggle() }
+        hotkey.onPress = { [weak self] in self?.openOrClosePanel() }
         panel.isStatusItemWindow = { [weak self] window in window === self?.statusItems.item.button?.window }
         model.onAccessibilityLost = { [weak self] in self?.accessRefused() }
         panel.onAccessibilityLost = { [weak self] in self?.accessRefused() }
@@ -80,7 +84,13 @@ final class AppController {
         #endif
     }
 
+    private func openOrClosePanel() {
+        if !panel.isOpen { trust.recheck() }
+        panel.toggle()
+    }
+
     func stop() {
+        refusalCheck += 1
         endSession()
         trust.stop()
         hotkey.unregister()
@@ -94,6 +104,7 @@ final class AppController {
         let watcher = BarWatcher()
         watcher.onAccessibilityLost = { [weak self] in self?.accessRefused() }
         watcher.onUnavailable = { [weak self] in self?.watcherUnavailable(in: current) }
+        watcher.onAgentGone = { [weak self] in self?.agentGone(in: current) }
         self.watcher = watcher
         let changes = watcher.start()
         // Read the bar only once changes can be noticed: never ready without a watcher.
@@ -104,6 +115,7 @@ final class AppController {
     /// restarted), the change loop is already running, so only the self-check runs again.
     private func watcherAttached(in current: Int, changes: AsyncStream<Set<BarChange>>) {
         guard session == current, let attachment = watcher?.attachment else { return }
+        agentAway = false
         Task { [weak self] in await self?.read(.selfCheck(attachment: attachment)) }
         guard changesTask == nil else { return }
         changesTask = Task { [weak self] in
@@ -140,6 +152,9 @@ final class AppController {
             guard self?.session == current, !Task.isCancelled else { return }
             switch kind {
             case .selfCheck(let attachment, let retry):
+                // Another check for this attachment already made beret ready: nothing to do
+                // (and `ready → selfCheck` isn't a valid transition).
+                if model.phase == .ready || model.phase == .applying { return }
                 guard self?.attached(attachment) == true else {
                     // The observer changed since the retry was asked for; its own
                     // attachment runs a fresh check. Don't leave the retry pending.
@@ -150,7 +165,13 @@ final class AppController {
                 guard self?.session == current else { return }
                 // The observer went away during the check: never ready without one.
                 if self?.attached(attachment) != true {
-                    self?.enterSafeMode(.watcherUnavailable)
+                    if self?.watcher?.isAttached == true || self?.agentAway == true {
+                        // Superseded (MenuBarAgent restarted): show everything quietly and
+                        // let the current attachment's own check decide.
+                        self?.quietSafeMode()
+                    } else {
+                        self?.enterSafeMode(.watcherUnavailable)
+                    }
                     return
                 }
             case .refresh:
@@ -180,6 +201,7 @@ final class AppController {
         session = nil
         wasReady = false
         recovering = false
+        agentAway = false
         generation.bump()
         changesTask?.cancel()
         changesTask = nil
@@ -200,20 +222,43 @@ final class AppController {
         refusalsInARow += 1
         refusalCheck += 1
         let check = refusalCheck
+        Log.app.notice("Access refused (\(self.refusalsInARow) in a row); checking the permission.")
         trust.verify { [weak self] trusted in
-            guard let self, check == refusalCheck, session == nil else { return }
+            guard let self else { return }
+            guard check == refusalCheck, session == nil else {
+                Log.app.notice("Permission check superseded (a newer check or a new session).")
+                return
+            }
             if trusted, refusalsInARow <= 2 {
+                Log.app.notice("The permission reads granted; starting again.")
                 startSession()
             } else {
                 // Trust reads false, or keeps contradicting the refusals: wait for macOS
                 // to report a change.
+                Log.app.notice("The permission reads \(trusted ? "granted but keeps being refused" : "off"); asking for it.")
                 startup.showAccessibilityOnboarding()
             }
         }
     }
 
+    /// MenuBarAgent quit: show everything without a notice while the watcher waits for it
+    /// to return; its re-attachment runs the self-check again.
+    private func agentGone(in current: Int) {
+        guard session == current else { return }
+        agentAway = true
+        quietSafeMode()
+    }
+
+    /// Show everything without the notice: the situation is expected to resolve itself.
+    private func quietSafeMode() {
+        if case .safeMode = model.phase {} else { model.enterSafeMode(.watcherUnavailable) }
+        releaseForSafeMode()
+        recovering = false
+    }
+
     private func watcherUnavailable(in current: Int) {
         guard session == current else { return }
+        agentAway = false
         enterSafeMode(.watcherUnavailable)
     }
 
@@ -254,9 +299,13 @@ final class AppController {
 
     /// Show everything, close the panel, drop pending presses, say so once.
     private func enterSafeMode(_ reason: SafeModeReason?) {
-        if let reason { model.enterSafeMode(reason) }
+        if let reason {
+            if case .safeMode = model.phase {} else { model.enterSafeMode(reason) }
+        }
         releaseForSafeMode()
         recovering = false
+        // A MenuBarAgent restart is routine: the notice waits until it doesn't come back.
+        guard !agentAway else { return }
         showSafeModeNoticeOnce()
     }
 

@@ -68,6 +68,9 @@ encrypted storage exists; that isn't a bug.
   osascript -e 'quit app "beret"'; open ~/Applications/beret.app
   ```
 
+- If beret isn't listed after its permission was reset (for example by `tccutil`), quit
+  and relaunch it so it asks again, or add `~/Applications/beret.app` with the pane's +
+  button.
 - Avoid running `run-beret.sh --reset` repeatedly: clearing beret's record can put it
   straight back on the "recently denied" list.
 

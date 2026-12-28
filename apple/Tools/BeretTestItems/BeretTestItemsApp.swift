@@ -13,6 +13,9 @@ import os
 // --popover   the last item opens a popover instead of a menu
 // --report P  also append each "menu opened" / "popover opened" line to file P (UI tests)
 //
+// Posting the distributed notification com.kafkade.beret.testitems.addItem adds one
+// item: a layout change with no app launching or quitting (UI tests).
+//
 // Each menu or popover logs when it opens (subsystem com.kafkade.beret.testitems), so
 // `log stream` shows how long a press from beret's panel took to open it.
 //
@@ -34,6 +37,7 @@ enum BeretTestItemsMain {
 @MainActor
 final class TestItemsController: NSObject, NSMenuDelegate {
     private static let log = Logger(subsystem: "com.kafkade.beret.testitems", category: "open")
+    static let addItemNotification = Notification.Name("com.kafkade.beret.testitems.addItem")
     private var items: [NSStatusItem] = []
     private var nextNumber = 1
     private let named: Bool
@@ -60,6 +64,11 @@ final class TestItemsController: NSObject, NSMenuDelegate {
             last.menu = nil
             last.button?.target = self
             last.button?.action = #selector(togglePopover(_:))
+        }
+        DistributedNotificationCenter.default().addObserver(
+            forName: Self.addItemNotification, object: nil, queue: .main
+        ) { [weak self] _ in
+            MainActor.assumeIsolated { self?.addItem() }
         }
         if arguments.contains("--ticking") {
             ticker = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in

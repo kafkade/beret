@@ -1,3 +1,4 @@
+import AppKit
 import BeretKit
 import CoreGraphics
 import Dispatch
@@ -231,6 +232,73 @@ import Testing
         scheduled.removeFirst()()
         #expect(changes == [false])
         #expect(!monitor.isTrusted)
+    }
+
+    final class Readings {
+        var trusted = true
+        var changes: [Bool] = []
+    }
+
+    func started(_ readings: Readings, center: NotificationCenter) -> TrustMonitor {
+        let monitor = TrustMonitor(
+            readTrust: { readings.trusted }, workspaceCenter: center, schedule: { _, work in work() })
+        monitor.onChange = { readings.changes.append($0) }
+        monitor.start()
+        return monitor
+    }
+
+    /// Spike #13: macOS didn't announce a revocation; another app becoming active is the
+    /// next moment beret checks (spec 001 D7).
+    @Test func anotherAppBecomingActiveNoticesALostPermission() async throws {
+        let readings = Readings()
+        let center = NotificationCenter()
+        let monitor = started(readings, center: center)
+        defer { monitor.stop() }
+
+        readings.trusted = false
+        center.post(name: NSWorkspace.didActivateApplicationNotification, object: nil)
+        for _ in 0..<50 where readings.changes.isEmpty { try await Task.sleep(for: .milliseconds(10)) }
+
+        #expect(readings.changes == [false])
+        #expect(!monitor.isTrusted)
+    }
+
+    @Test func stoppingFromTheChangeCallbackCancelsTheFollowUp() {
+        let readings = Readings()
+        var scheduled: [@MainActor () -> Void] = []
+        let monitor = TrustMonitor(
+            readTrust: { readings.trusted }, workspaceCenter: NotificationCenter(),
+            schedule: { _, work in scheduled.append(work) })
+        monitor.onChange = { _ in monitor.stop() }
+
+        readings.trusted = false
+        monitor.recheck()
+        #expect(scheduled.isEmpty)
+    }
+
+    @Test func aCheckPendingAtStopNeverReports() {
+        let readings = Readings()
+        var scheduled: [@MainActor () -> Void] = []
+        let monitor = TrustMonitor(
+            readTrust: { readings.trusted }, workspaceCenter: NotificationCenter(),
+            schedule: { _, work in scheduled.append(work) })
+        var verified = false
+        monitor.verify { _ in verified = true }
+        monitor.stop()
+        scheduled.forEach { $0() }
+        #expect(!verified)
+    }
+
+    @Test func wakingWithThePermissionUnchangedReportsNothing() async throws {
+        let readings = Readings()
+        let center = NotificationCenter()
+        let monitor = started(readings, center: center)
+        defer { monitor.stop() }
+
+        center.post(name: NSWorkspace.screensDidWakeNotification, object: nil)
+        try await Task.sleep(for: .milliseconds(100))
+
+        #expect(readings.changes.isEmpty)
     }
 }
 
