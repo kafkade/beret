@@ -34,3 +34,7 @@ All notable changes to this project are documented here. The format follows
 - The Settings window opens with its content, instead of as a bare title bar.
 - VoiceOver reads each panel item as the arrow keys select it, and speaks the panel's
   notes.
+- beret keeps watching the menu bar when macOS restarts it, showing every icon for the
+  moment that takes, instead of stopping until it's relaunched.
+- beret notices a lost permission when you switch apps, wake or unlock the Mac, or open
+  the panel, even when macOS doesn't announce it, and shows every icon and asks again.
