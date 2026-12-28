@@ -290,3 +290,31 @@ that already had the old Accessibility grant, so Phase 0 didn't see it.
 apps whose items beret presses) is enough; whether reading the bar or `AXPress` shows the
 transparency indicator in the menu bar beret manages; and whether Apple would grant beret
 the entitlement. Escalated to the owner.
+
+## Spike #31: System & App Protection Override on 27.3 (in progress)
+
+**Full override (macOS 27.3, 26C62, 2026-12-27).** With the full override (as granted
+for T043's first run, earlier that day), spec 001's live checks passed (T043): the self-check reads MenuBarAgent, the watcher
+gets events, `AXPress` opens test items' menus and popovers with no pointer movement,
+and the panel takes the keyboard without activating beret. The transparency indicator
+wasn't looked for during those runs; it's recorded with the per-app cases below.
+
+**The entitlement.** As of 2026-12-27 Apple has published no details beyond the
+16 November post ("Additional entitlement details will be available soon"), so there is
+nothing to request yet. Checked on Apple's developer news; recheck before each release.
+
+**Still to run, with the maintainer at the Mac** (beret's test items only; the Apple
+items need the maintainer's go-ahead for that run):
+
+1. In System Settings › Privacy & Security › System & App Protection Override, set
+   beret to specific apps: MenuBarAgent only. Launch beret with
+   `bash scripts/run-beret.sh` and record: self-check passed or failed (log), watcher
+   events (add a test item: a `Read the bar` line within 1 s), and whether `AXPress` on
+   a test item opens its menu with BeretTestItems not in beret's list.
+2. Add BeretTestItems to beret's apps and repeat the press.
+3. With the go-ahead, `AXShowMenu` on Battery and Wi-Fi from the panel (they belong to
+   MenuBarAgent).
+4. In each case, watch the menu bar for the transparency indicator (a Live Activity
+   with a count, or an icon): does reading, watching, or pressing show it, and for how
+   long.
+5. Set beret to "Ask every time" and record what a read, a watch, and a press do.
