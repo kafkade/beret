@@ -5,7 +5,11 @@
 # in System & App Protection Override first, or the panel tests skip.
 #
 #   bash scripts/test-ui.sh
+#   bash scripts/test-ui.sh --with-menubaragent-restart   # also restarts MenuBarAgent once
 set -euo pipefail
+
+RESTART=0
+[[ "${1:-}" == --with-menubaragent-restart ]] && RESTART=1
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
@@ -24,5 +28,7 @@ osascript -e 'quit app "beret"' 2>/dev/null || true
 pgrep -x BeretTestItems | xargs kill 2>/dev/null || true
 sleep 1
 xcodegen --spec apple/project.yml --quiet
-xcodebuild test -project apple/beret.xcodeproj -scheme beret-ui -destination 'platform=macOS' \
+# TEST_RUNNER_-prefixed variables reach the test runner without the prefix.
+TEST_RUNNER_BERET_UI_RESTART_MENUBARAGENT="$RESTART" \
+  xcodebuild test -project apple/beret.xcodeproj -scheme beret-ui -destination 'platform=macOS' \
   -derivedDataPath "$ROOT/target/xcode-ui" -quiet

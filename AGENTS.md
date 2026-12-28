@@ -235,6 +235,7 @@ bash scripts/test-beretkit.sh         # BeretKit tests
 xcodegen --spec apple/project.yml     # generates apple/beret.xcodeproj (ignored)
 xcodebuild test -project apple/beret.xcodeproj -scheme beret -destination 'platform=macOS'
 bash scripts/test-ui.sh               # Mac UI tests on the live bar: local only, never in CI
+bash scripts/test-ui.sh --with-menubaragent-restart   # also restarts MenuBarAgent once
 ```
 
 `scripts/test-ui.sh` runs the `beret-ui` scheme (`apple/beretUITests`): the panel from

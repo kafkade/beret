@@ -322,7 +322,41 @@ scripting and the diagnostics watcher among them). Whether it's the transparency
 indicator, and which apps it names, needs a look at the pill itself; record that in the
 next case run.
 
-**Still to run, with the maintainer at the Mac** (beret's test items only; the Apple
+**Per-app cases, measured (`scripts/spike-31-case.sh`, 2026-12-27, 22:05–22:07).** Scope
+set by the maintainer before each run:
+
+| Case | Self-check | Watching | Press from the panel |
+| --- | --- | --- | --- |
+| MenuBarAgent only | Passed | Yes | Opened a test item's menu |
+| MenuBarAgent plus BeretTestItems | Passed | Yes | Opened a test item's menu |
+| Ask every time | Passed | Yes | Opened a test item's menu |
+
+- The `AXVisualSupportAgent` pill was in the bar from before each run to after it, and
+  also while beret was quit; no indicator change followed any of beret's steps.
+- Each run also showed the short-lived `AXApplication` element while the test items
+  appeared (and once at launch); beret released and recovered within 0.2 s. D5's hold
+  now covers it.
+- Limits: beret can't confirm from its side which scope macOS applied, and the script
+  can't see whether "Ask every time" showed a prompt; none of the script's steps was
+  blocked.
+
+**Reading.** Every status item, other apps' included, is an element of MenuBarAgent's
+window, and `AXPress` acts on that element, so a grant limited to MenuBarAgent covers
+reading, watching and pressing. Still unmeasured: posting CGEvents (the mover's
+Cmd-drag, #14, and the opt-in right-click, #26), which may need more than a per-app
+grant.
+
+**Recommendation (for the maintainer).** Onboarding asks for System & App Protection
+Override limited to MenuBarAgent, explains why in one sentence (beret only touches the
+menu bar), and never asks for "all apps". Revisit once #14 shows what the mover needs,
+and when Apple publishes the entitlement. Spec 001 and the onboarding change only after
+the maintainer decides; mockups of the copy come with that change.
+
+**Still open, with the maintainer at the Mac**: `AXShowMenu` on Battery and Wi-Fi
+(they appear in the panel only when overflowed, and need a go-ahead), and which apps
+the `AXVisualSupportAgent` pill names (click it during a run).
+
+**Original procedure, kept for reruns** (beret's test items only; the Apple
 items need the maintainer's go-ahead for that run):
 
 1. In System Settings › Privacy & Security › System & App Protection Override, set
@@ -337,3 +371,81 @@ items need the maintainer's go-ahead for that run):
    with a count, or an icon): does reading, watching, or pressing show it, and for how
    long.
 5. Set beret to "Ask every time" and record what a read, a watch, and a press do.
+
+## Spike #13: recovery gaps (in progress)
+
+Measured with `scripts/spike-13-case.sh` (macOS 27.3, 26C62, 2026-12-27). beret doesn't
+hide or move yet, so these measure detection and release; with the divider at zero the
+release is beret's own `endSession`, which sets it to zero first.
+
+**App bundle removed while running** (stands in for a failed or half-applied update):
+the moment `~/Applications/beret.app` moved away, macOS refused beret's Accessibility
+calls; beret logged "Accessibility access is off; showing everything" and ended its
+session (every icon back), with no relaunch. It retried three times within a second and
+then waited, as designed. After SIGTERM its items left the bar in 0.58 s. With the
+bundle back, a relaunch passed the self-check. The rest of the bar was unchanged, and
+MenuBarAgent's `TrailingItemPreferredPositions` kept the same fingerprint. Control run
+with the bundle in place: a new test item was noticed (2 reads).
+
+**Permission revoked** (`tccutil reset`, 22:20): beret didn't hear about it. It noticed
+20.2 s later, only because a bar change made it read the bar and the read was refused;
+then it ended its session (every icon back). No trust notification arrived. Today
+nothing is hidden, so nothing was lost; with items hidden, they would stay hidden until
+the bar next changes, which can be never. **Escalated** (#13: "any case where icons
+don't come back is escalated before #20 is built"). Not yet measured: revoking by hand
+in System Settings, which may post the notification `tccutil` doesn't.
+
+Options for the maintainer (constraint 3 rules out a timer while idle):
+
+- A: re-check trust (`AXIsProcessTrusted`, no Accessibility call) on events beret
+  already receives or can receive at no idle cost: another app becoming active, the
+  screen waking or unlocking, and opening the panel. Revoking in System Settings means
+  leaving System Settings, which activates another app, so A catches it within moments;
+  a revocation from a script is caught at the next app switch.
+- B: A, plus a slow re-check (for example every 30 s) only while something is hidden.
+  Bounded, but a timer.
+- C: leave it to the next read (today's behaviour).
+- Recommendation: A. It has no idle cost, and a person revoking the permission is
+  almost always switching apps as they do it.
+- **Decided 2026-12-27 (maintainer): A** (spec 001 D7), implemented in `TrustMonitor`
+  with a unit test. To measure on the next `revoke` run.
+
+Also found: after that revocation the running beret didn't bring back its welcome
+window, so it never asked again and wasn't listed in System & App Protection Override.
+Relaunching beret showed the window and asked. The refusal path now logs each decision
+so the next run shows why. While the spike scripts launch beret from a terminal, macOS
+attributes some of beret's permission checks to the terminal (Ghostty here), so its
+grant can stand in for beret's: treat the per-app scope results of #31 with that
+caveat, and launch beret from Finder for scope tests.
+
+**MenuBarAgent restart** (22:23 and 22:58): the bar was readable again after 0.5–0.6 s,
+with the same items, order and placement, and `TrailingItemPreferredPositions` kept the
+same fingerprint. **beret stopped watching**: at 22:58, with permission, it logged
+nothing after the restart and a new test item produced no read. It re-attached only on
+NSWorkspace's launch and quit notifications, which macOS doesn't post for MenuBarAgent
+(launchd restarts it). Everything stayed visible, but beret was blind to changes.
+**Fixed** (reviewed in five rounds by GPT-6.2 Sol): `BarWatcher` follows MenuBarAgent's
+process through the kernel's exit event (a `DispatchSourceProcess`), the
+`runningApplications` list and every app launch or quit. When the process quits or is
+replaced, beret shows everything quietly (no notice), re-attaches to the new process,
+and runs its self-check; a bounded series of checks over about 16 s covers a relaunch
+nobody reports and a new agent without its window yet, and only then shows the notice.
+The list can briefly omit a running MenuBarAgent, so a quit counts only when the
+process has exited. Measured after the fix: re-attached 0.27–0.64 s after the quit,
+self-check passed, no notice; the bar readable again after 0.57–0.58 s with order,
+placement and `TrailingItemPreferredPositions` unchanged. Covered by the Mac UI test
+`testThePanelWorksAgainAfterMenuBarAgentRestarts` (`scripts/test-ui.sh
+--with-menubaragent-restart`), which also checks that an item added after the restart
+reaches the panel through the new observer.
+
+**Logout:** not measured yet. The run's before and after were 10 s apart with no logout
+in between (the session and beret's process continued). `logout-after` now refuses
+unless the session really restarted.
+
+**Still to run, with the maintainer** (reports in `target/spike-13/`):
+
+- `logout-before`, a real logout and login, then `logout-after`.
+- Revoke by hand in System Settings, watching beret's log, to see whether that path
+  posts the notification.
+- While items are hidden and while a move runs: waits for the divider (#20) and the
+  mover (#21).

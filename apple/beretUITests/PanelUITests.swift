@@ -99,6 +99,95 @@ final class PanelUITests: XCTestCase {
         }
     }
 
+    /// Spike #13: launchd restarts MenuBarAgent without telling apps. beret must show
+    /// everything quietly, re-attach to the new agent, and work again, with no notice.
+    /// Restarts the menu bar, so it runs only on request
+    /// (`scripts/test-ui.sh --with-menubaragent-restart`).
+    func testThePanelWorksAgainAfterMenuBarAgentRestarts() throws {
+        guard ProcessInfo.processInfo.environment["BERET_UI_RESTART_MENUBARAGENT"] == "1" else {
+            throw XCTSkip("restarts the menu bar: run scripts/test-ui.sh --with-menubaragent-restart")
+        }
+        testItems.launchArguments = ["--items", "6", "--report", report.path]
+        testItems.launch()
+        try launchReadyBeret()
+        // The test items must overflow before the restart, or the check after it means nothing.
+        let before = try openPanel()
+        beret.typeKey(.escape, modifierFlags: [])
+        guard before.contains(where: { $0.hasPrefix("beret test items, ") }) else {
+            throw XCTSkip("no test item overflowed: the bar has room for them")
+        }
+
+        let agentID = "com.apple.MenuBarAgent"
+        guard let agent = NSRunningApplication.runningApplications(withBundleIdentifier: agentID).first else {
+            throw XCTSkip("MenuBarAgent isn't running in this session")
+        }
+        let old = agent.processIdentifier
+        guard kill(old, SIGTERM) == 0 else {
+            throw XCTSkip("this test runner can't signal MenuBarAgent (errno \(errno))")
+        }
+        // Watch for the notice the whole time: it may appear and close on recovery.
+        var noticeSeen = false
+        var current: pid_t?
+        let deadline = Date().addingTimeInterval(10)
+        repeat {
+            RunLoop.current.run(until: Date().addingTimeInterval(0.1))
+            current = NSRunningApplication.runningApplications(withBundleIdentifier: agentID).first?.processIdentifier
+            noticeSeen = noticeSeen || beret.windows["beret"].exists
+        } while (current == nil || current == old) && Date() < deadline
+        guard let current, current != old else {
+            XCTFail("MenuBarAgent didn't come back as a new process within 10 s")
+            return
+        }
+        // beret re-attaches within about a second; keep watching for a notice meanwhile.
+        let settle = Date().addingTimeInterval(3)
+        while Date() < settle {
+            RunLoop.current.run(until: Date().addingTimeInterval(0.1))
+            noticeSeen = noticeSeen || beret.windows["beret"].exists
+        }
+        XCTAssertFalse(noticeSeen, "the safe-mode notice appeared for a routine restart")
+
+        // The observer must be live again. The panel lists beret's cached view of the bar,
+        // and a new item with no app launching or quitting reaches it only through the
+        // observer.
+        // (An unrelated app launching meanwhile could also refresh it; the test runs with
+        // nothing else launching.)
+        // The test items start with T1–T6, so the injected one is T7. New items appear at
+        // the left of the bar, so on a full bar it overflows.
+        let injected = ", T7, "
+        let rowsBefore = try openPanel()
+        beret.typeKey(.escape, modifierFlags: [])
+        XCTAssertFalse(rowsBefore.contains { $0.contains(injected) })
+        DistributedNotificationCenter.default().postNotificationName(
+            Notification.Name("com.kafkade.beret.testitems.addItem"), object: nil, userInfo: nil,
+            deliverImmediately: true)
+        var labels: [String] = []
+        let grow = Date().addingTimeInterval(4)
+        repeat {
+            RunLoop.current.run(until: Date().addingTimeInterval(0.4))
+            labels = try openPanel()
+            beret.typeKey(.escape, modifierFlags: [])
+        } while !labels.contains(where: { $0.contains(injected) }) && Date() < grow
+        guard let index = labels.firstIndex(where: { $0.hasPrefix("beret test items, ") && $0.contains(injected) }) else {
+            XCTFail("beret didn't notice the new test item after the restart: its observer isn't live")
+            return
+        }
+
+        // Open exactly that item from the panel.
+        let shown = try openPanel()
+        guard shown.indices.contains(index), shown[index].contains(injected) else {
+            XCTFail("the panel changed; pressed nothing")
+            return
+        }
+        for _ in 0..<index { beret.typeKey(.downArrow, modifierFlags: []) }
+        let opened = openedCount
+        beret.typeKey(.return, modifierFlags: [])
+        let wait = Date().addingTimeInterval(2)
+        while openedCount == opened, Date() < wait { RunLoop.current.run(until: Date().addingTimeInterval(0.05)) }
+        let reported = (try? String(contentsOf: report, encoding: .utf8)) ?? ""
+        XCTAssertTrue(reported.contains("menu opened: Test item 7"), "the injected item's menu didn't open after the restart")
+        testItems.typeKey(.escape, modifierFlags: [])
+    }
+
     func testEscapeClosesThePanel() throws {
         testItems.launchArguments = ["--items", "6"]
         testItems.launch()
