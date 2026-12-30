@@ -145,7 +145,7 @@ current stable ([#29](https://github.com/kafkade/beret/issues/29)); betas from t
 distributed release on (spec 001 D6).
 
 Outside the milestone: [#4](https://github.com/kafkade/beret/issues/4) the brand
-rollout (social preview, kafkade/brand, name clearance, the website, the kafkade.com
+rollout (social preview, the brand rules, name clearance, the website, the kafkade.com
 tile).
 
 ## 1.0: public release

@@ -50,10 +50,12 @@ See `docs/concept.md` for scope, the Phase 0 feasibility spike, and the roadmap.
 
 ## Brand Commitments
 
-- A kafkade app following [kafkade/brand](https://github.com/kafkade/brand): name
-  all lowercase everywhere; the endorsement "by kafkade"; the ember dot (`#AF3029`,
-  `#D14D41` on dark) doing a job in the mark; one tile colour per app from the
-  colour registry, never another app's; the superellipse tile on the 1024 grid.
+- A kafkade app following kafkade's shared brand rules: name all lowercase
+  everywhere; the endorsement "by kafkade"; the ember dot (`#AF3029`, `#D14D41` on
+  dark) doing a job in the mark; one tile colour per app, never another app's; the
+  superellipse tile on the 1024 grid.
+- The mark is drawn in kafkade's private brand repository; `brand/` holds only the
+  shipped files ([brand/brand-guidelines.md](brand/brand-guidelines.md)).
 - Purple is ruled out for this app (owner, 2026-12-26).
 - Owner's taste references, binding for the icon: the Bob Fosse aesthetic, and the
   app icons of Zed, Claude, Affinity, Monarch, Arc (The Browser Company) and Readwise,

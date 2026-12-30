@@ -68,6 +68,14 @@ materially affect scope, architecture, privacy, or how beret touches the menu ba
    code isn't accepted yet. Keep code and docs public-ready; never commit personal
    data (including a real menu bar listing), secrets, or signing material.
 
+## Brand files
+
+Everything in `brand/` except `brand-guidelines.md` is generated upstream, in kafkade's
+private brand repository, and copied in. Never edit, redraw, or add those files here;
+CI checks them with `shasum -a 256 -c brand/SHA256SUMS`. Ask the maintainer for any
+change to the mark, icons, or social preview. Don't link to the brand repository: it
+isn't public.
+
 ## Working on the maintainer's Mac
 
 The menu bar is shared and live. Anything that moves, hides or presses an item acts
@@ -210,6 +218,7 @@ and pull requests from this repository's branches, never for forks
 ([docs/ci-self-hosted-mac.md](docs/ci-self-hosted-mac.md)). Without it the job uses
 GitHub's `macos-latest` and fails clearly if that has no Xcode 27. The jobs are
 `Markdown`, `Rust`, `Choose the macOS runner` and `Apple`, all in `CI Pass`'s `needs`.
+`Markdown` also checks the brand files against `brand/SHA256SUMS`.
 
 Node is pinned in `.node-version`, `package.json` and the workflow (with its checksum);
 change all three together. Rust is pinned by `rust-toolchain.toml` and `Cargo.lock`;
