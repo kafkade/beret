@@ -18,6 +18,9 @@ targets:
     platform: macOS
     sources:
       - path: beret
+      # The app icon, used straight from brand/ (shipped there, never edited here).
+      - path: ../brand/assets/app-icon/beret.icon
+        group: beret
     dependencies:
       - package: BeretKit
       - target: beret-mover
@@ -39,6 +42,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.kafkade.beret
         PRODUCT_NAME: beret
+        ASSETCATALOG_COMPILER_APPICON_NAME: beret
   beret-mover:
     type: tool
     platform: macOS

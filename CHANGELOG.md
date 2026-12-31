@@ -11,7 +11,8 @@ All notable changes to this project are documented here. The format follows
 - Concept, product principles, and roadmap (2026-12-26).
 - Phase 0 feasibility spike on macOS 27.3: report and throwaway prototype.
 - The beret mark and brand assets: a beret tipped in three frames to uncover the ember
-  dot, on velvet.
+  dot, on velvet. Redrawn as cut paper on 2026-12-30, and used as the app's icon in
+  light, dark, tinted and clear.
 - AGPL-3.0-only licence and the names policy.
 - Spec Kit with the kafkade preset, and the first spec, "v1: in reach" (accepted).
 - The alpha roadmap (`docs/roadmap.md`) and its issues.

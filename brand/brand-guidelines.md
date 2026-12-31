@@ -10,13 +10,13 @@ hand. To change the mark, ask the maintainer.
 | Path | Contents |
 | --- | --- |
 | `assets/beret-icon-{light,dark,tinted}.svg` | The app icon on its rounded tile, for documents and websites |
-| `assets/beret-icon-dimensional.svg` | The app icon with a dimensional finish, for marketing only |
 | `assets/beret-glyph.svg` | The single-colour mark |
 | `assets/beret-wordmark.svg` | The wordmark |
 | `assets/beret-lockup-horizontal-{paper,night,velvet}.svg` | Mark and wordmark side by side, for light, dark, and velvet backgrounds |
 | `assets/beret-lockup-stacked-{paper,night}.svg` | Mark above wordmark, for light and dark backgrounds |
-| `assets/app-icon/beret-appicon-{light,dark,tinted}-1024.{svg,png}` | The 1024 px full-bleed app icon masters, one per appearance; macOS applies the mask |
-| `assets/app-icon/layers/` | The foreground layers (three hat frames and the dot) for Icon Composer |
+| `assets/app-icon/beret.icon` | The app icon as an Icon Composer document, for light, dark, tinted, and clear; the app uses it, and the system adds the shadows |
+| `assets/app-icon/beret-appicon-{light,dark,tinted}-1024.{svg,png}` | The 1024 px full-bleed app icon, one per appearance, with the shadows drawn in: for the web and older asset catalogs, never for Icon Composer |
+| `assets/app-icon/layers/` | The layers alone, back to front: `hat-1`, `hat-2`, `hat-3` (the hat in three moments), and `dot` |
 | `social/banner-github-1280x640.{svg,png}` | The repository's social preview |
 | `SHA256SUMS` | The hash of every file above |
 
