@@ -146,7 +146,7 @@ struct PanelView: View {
     }
 }
 
-/// beret's brand colours (brand/brand-guidelines.md), used only for the panel's selection
+/// beret's brand colours (velvet, paper and ember), used only for the panel's selection
 /// and the overflow dot.
 extension Color {
     /// Velvet `#6B1B2D`, lifted to `#7E2338` in dark so it reads on a dark panel.

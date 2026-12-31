@@ -27,8 +27,8 @@ Written under the working name "tray", which some passages below still mention.
 - Apple items that macOS won't let any manager hide (if Phase 0 finds some) are an
   accepted platform limit; the app says so and links to Settings › Menu Bar.
 - Manual profiles ship in v1.1, not v1.
-- Working name. Name and icon follow [kafkade/brand](https://github.com/kafkade/brand)
-  (lowercase, the ember dot, one tile colour). Icon concepts come after the name.
+- Working name. Name and icon follow kafkade's shared brand rules (lowercase, the
+  ember dot, one tile colour). Icon concepts come after the name.
 
 ## The problem
 
@@ -353,8 +353,8 @@ velvet tile `#6B1B2D` is proposed.
 **Chosen 2026-12-26 (pending clearance and round 3):** the name **beret**; the mark
 **02 hat tip**, a half-disc tipped like Fosse's hat to uncover the dot; the tile
 **velvet `#6B1B2D`**; **12 diamond ring** as the backup. The owner kept nine other
-round 2 concepts for future apps; they're archived in `kafkade/brand`
-`explorations/beret/`.
+round 2 concepts for future apps; they're archived in kafkade's
+private brand repository.
 
 Name clearance for **beret** (2026-12-26, GPT-6.2 Sol, not legal advice): **caution,
 keep it.** No Mac App Store app named beret; no Homebrew cask or formula (the token is
@@ -365,15 +365,16 @@ system. Exact-name noise: a 2011 Mac puzzle game (Kiwisauce) and small GitHub re
 registering a domain. Fallbacks if blocked: bonnet, tuft, trilby.
 
 Icon round 3 (Claude Opus 5.6): six hat tip refinements and three diamond rings, paper
-and tints only on velvet; archived in `kafkade/brand` `explorations/beret/03-refine/`.
+and tints only on velvet; archived in kafkade's private brand repository.
 
 **Chosen 2026-12-26: 2D arched brim** on velvet `#6B1B2D`, bright ember dot bare. The
 brim arches over the dot it was covering: three frames of one tip, the hidden icon
 brought into reach. Dark appearance: paper on night (16.7 : 1), the Fosse black and
-white, which needs a recorded exception to the family's dark-glyph rule. Built on 2026-12-26 in `brand/` (`build.py`,
-`brand-guidelines.md`, assets, app icon layers, banner) through `kafkade_brand`; velvet
-is registered in `kafkade/brand`'s colour registry and the dark-glyph exception and
-frames-of-one-shape rule are recorded in its app system.
+white, which needs a recorded exception to the family's dark-glyph rule. Built on 2026-12-26 in `brand/` (assets, app icon layers, banner); velvet is
+registered in kafkade's brand rules, with the dark-glyph exception and the
+frames-of-one-shape rule. Since 2026-12-30 the mark is drawn in kafkade's private brand
+repository and `brand/` holds only the shipped files, checked against
+`brand/SHA256SUMS`.
 
 Colour: purple is ruled out (owner). Velvet `#6B1B2D` is chosen, pending registry checks.
 
@@ -385,7 +386,7 @@ Colour: purple is ruled out (owner). Velvet `#6B1B2D` is chosen, pending registr
 ## Next steps (setup, agreed 2026-12-26)
 
 Done: concept, PRODUCT.md, name and brand (`brand/`), velvet registered in
-`kafkade/brand`, Phase 0 spike on 27.3 (`docs/spike-report.md`, prototype in `spike/`).
+kafkade's brand rules, Phase 0 spike on 27.3 (`docs/spike-report.md`, prototype in `spike/`).
 
 1. Done: this folder renamed from `tray/` to `beret/`.
 2. Prepared, not applied: `repos/beret/` in `kafkade/github-infra` (labels, description,
@@ -397,7 +398,7 @@ Done: concept, PRODUCT.md, name and brand (`brand/`), velvet registered in
    owner makes the first commit.
 4. Done: Spec Kit 1.5.0 with the kafkade preset 1.2.1, the constitution, and the first
    spec, `specs/001-v1-in-reach/`, accepted 2026-12-26 with D1–D4 as recommended.
-5. Brand rollout: tracked in kafkade/beret#4 (social preview, kafkade/brand, name
+5. Brand rollout: tracked in kafkade/beret#4 (social preview, the brand rules, name
    clearance, the app-sites milestone, beret's tile on kafkade.com). The alpha roadmap
    is in [roadmap.md](roadmap.md).
 6. Untested from Phase 0: panel and typing latency, macOS betas, an in-place upgrade with
