@@ -190,7 +190,7 @@ as in the plan's [project structure](plan.md#project-structure).
 
 ## Phase 8: Polish & Cross-Cutting Concerns
 
-- [ ] T084 [P] Brand in the app (#2): Icon Composer `.icon` from `brand/assets/app-icon/layers/` on velvet in `apple/beret/Resources/`, accent colour, lowercase display name; PNGs checked with `sips -g hasAlpha`
+- [ ] T084 [P] Brand in the app (#2): accent colour, lowercase display name. The app icon is `brand/assets/app-icon/beret.icon`, used as shipped from `apple/project.yml` (#80); don't rebuild it from `layers/`
 - [ ] T085 [P] Menu bar symbol (#3): mockups at real size chosen by the maintainer, drawn in kafkade's brand repository and shipped to `brand/`, used by `BeretStatusItems.swift`
 - [x] T086 [P] Ask the maintainer to accept ADRs 0001–0003 in `docs/adr/`, and apply any spike result (#11–#14) that changes them as a Proposed revision (verified: accepted by the maintainer 2026-12-27)
 - [ ] T087 Performance pass (#27), results in `specs/001-v1-in-reach/plan.md`: signposts over 20 runs (SC-002), typing and scrolling against a baseline with beret quit (SC-003), a day of pointer-trace (SC-004)
